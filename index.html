@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prince Sharma | Personal Portfolio</title>
+    <!-- Google Fonts: Outfit (Display) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Ambient glowing backgrounds -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <div class="app-layout">
+        <!-- 1. LEFT SIDEBAR PANEL -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <span class="brand-dot"></span>
+                <span class="brand-text">PRINCE SHARMA</span>
+            </div>
+            
+            <div class="profile-info-sec">
+                <div class="profile-info">
+                    <h4>Prince Sharma</h4>
+                    <p class="profile-role">CS Student & Developer</p>
+                </div>
+            </div>
+
+            <!-- Contacts List -->
+            <div class="sidebar-contacts">
+                <a href="mailto:princesharma0816@gmail.com" class="contact-link">
+                    <span class="contact-icon">✉</span> princesharma0816@gmail.com
+                </a>
+                <a href="tel:8707649551" class="contact-link">
+                    <span class="contact-icon">☏</span> +91 87076 49551
+                </a>
+                
+                <!-- GitHub Trigger Container with Hover Peek Preview Card -->
+                <div class="github-link-container">
+                    <a href="https://github.com/PrinceSharma1608" target="_blank" class="contact-link">
+                        <span class="contact-icon">⌨</span> GitHub Profile
+                    </a>
+                    
+                    <!-- GitHub Profile Peek Preview Card -->
+                    <div class="github-peek-card">
+                        <div class="peek-header">
+                            <div class="peek-avatar">PS</div>
+                            <div class="peek-user-info">
+                                <h5>Prince Sharma</h5>
+                                <span>@PrinceSharma1608</span>
+                            </div>
+                        </div>
+                        <p class="peek-bio">Actively building machine learning models and secure Spring Boot APIs.</p>
+                        <div class="peek-stats">
+                            <div class="peek-stat-item">
+                                <span class="stat-count">24</span>
+                                <span class="stat-name">repos</span>
+                            </div>
+                            <div class="peek-stat-item">
+                                <span class="stat-count">--</span>
+                                <span class="stat-name">followers</span>
+                            </div>
+                        </div>
+                        <div class="peek-footer">
+                            <span class="peek-status-dot"></span> github_verified_active
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LinkedIn Trigger Container with Hover Peek Preview Card -->
+                <div class="linkedin-link-container">
+                    <a href="https://linkedin.com/in/princesharma16" target="_blank" class="contact-link">
+                        <span class="contact-icon">▰</span> LinkedIn Profile
+                    </a>
+                    
+                    <!-- LinkedIn Profile Peek Preview Card -->
+                    <div class="linkedin-peek-card">
+                        <div class="peek-header">
+                            <div class="peek-avatar">PS</div>
+                            <div class="peek-user-info">
+                                <h5>Prince Sharma</h5>
+                                <span>@princesharma16</span>
+                            </div>
+                        </div>
+                        <p class="peek-bio">CS Undergrad at Manipal University | Backend Intern at Tata Motors | Spring Boot & Machine Learning Developer</p>
+                        <div class="peek-stats">
+                            <div class="peek-stat-item">
+                                <span class="stat-count">500+</span>
+                                <span class="stat-name">connections</span>
+                            </div>
+                            <div class="peek-stat-item">
+                                <span class="stat-count">1</span>
+                                <span class="stat-name">internship</span>
+                            </div>
+                        </div>
+                        <div class="peek-footer">
+                            <span class="peek-status-dot" style="background-color: var(--glow-blue); box-shadow: 0 0 6px var(--glow-blue);"></span> linkedin_verified_active
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#hero-sec" class="nav-item active">
+                    <span class="nav-icon">▰</span>
+                    <span class="nav-label">Home</span>
+                </a>
+                <a href="#projects-sec" class="nav-item">
+                    <span class="nav-icon">▱</span>
+                    <span class="nav-label">Projects</span>
+                </a>
+                <a href="#skills-sec" class="nav-item">
+                    <span class="nav-icon">▱</span>
+                    <span class="nav-label">Skills</span>
+                </a>
+                <a href="#contact" class="nav-item">
+                    <span class="nav-icon">▱</span>
+                    <span class="nav-label">Contact</span>
+                </a>
+            </nav>
+        </aside>
+
+        <!-- 2. MAIN CONTENT AREA -->
+        <div class="main-content">
+            <!-- Top Header & Theme Switcher -->
+            <header class="dashboard-header">
+                <div class="header-title">
+                    <h2>Developer Workspace</h2>
+                </div>
+                
+                <div class="header-actions">
+                    <!-- Resume Dropdown Selector (Shifted from Sidebar) -->
+                    <div class="resume-dropdown-container" id="resume-dropdown-container">
+                        <button class="resume-dropdown-trigger" id="resume-dropdown-btn">
+                            <span>📄 Resume</span>
+                            <span class="dropdown-arrow">▼</span>
+                        </button>
+                        <div class="dropdown-menu" id="resume-menu">
+                            <a href="Prince_Sharma_Resume.pdf" target="_blank" class="dropdown-item">👁 View</a>
+                            <a href="Prince_Sharma_Resume.pdf" download="Prince_Sharma_Resume.pdf" class="dropdown-item">↓ Download</a>
+                        </div>
+                    </div>
+
+                    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                        <span class="toggle-icon">☀</span> Light Mode
+                    </button>
+                    <div class="status-badge">
+                        <span class="pulse-dot"></span> Online
+                    </div>
+                </div>
+            </header>
+
+            <!-- Bento Dashboard Grid -->
+            <div class="bento-grid">
+                
+                <!-- Hero Widget -->
+                <section class="bento-card hero-widget" id="hero-sec">
+                    <div class="card-inner">
+                        <div class="hero-main-content">
+                            <div class="hero-text-content">
+                                <span class="eyebrow">// PORTFOLIO MANIFEST</span>
+                                <h1>Prince Sharma <br><span class="text-gradient">Backend & ML Developer</span></h1>
+                                <p class="subtitle">Computer Science undergraduate student at Manipal University. Specializing in secure backend microservices, database schemas, and <span id="typing-text"></span><span class="cursor">|</span></p>
+                            </div>
+                            
+                            <!-- Shifted Profile Photo from Sidebar -->
+                            <div class="hero-avatar-sec">
+                                <div class="avatar-ring">
+                                    <svg viewBox="0 0 100 100" class="avatar-svg">
+                                        <circle cx="50" cy="50" r="45" fill="none" stroke="var(--glow-teal)" stroke-width="2" />
+                                        <path d="M 30 75 Q 50 55, 70 75" fill="none" stroke="var(--glow-blue)" stroke-width="4" stroke-linecap="round" />
+                                        <circle cx="50" cy="40" r="14" fill="none" stroke="var(--glow-magenta)" stroke-width="4" />
+                                    </svg>
+                                    <div class="avatar-text">PS</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-actions">
+                            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Academic Info / Education Widget -->
+                <section class="bento-card stats-widget">
+                    <div class="card-inner">
+                        <div>
+                            <span class="eyebrow">// EDUCATION & QUANTUM</span>
+                            <h3>Manipal University</h3>
+                            <p class="card-desc">B.Tech in Computer Science & Engineering (2024 - 2028)</p>
+                            
+                            <div class="school-edu-details" style="margin-top: 1rem; margin-bottom: 1.2rem; border-top: 1px solid rgba(56, 189, 248, 0.15); padding-top: 0.8rem;">
+                                <h4 style="font-family: var(--font-heading); font-size: 0.95rem; font-weight: 700; color: var(--text-white); margin-bottom: 0.2rem;">St. Dominic Savio College</h4>
+                                <p class="card-desc" style="font-size: 0.8rem; line-height: 1.5; color: var(--text-slate);">
+                                    Class X (ICSE): <strong style="color: var(--glow-teal);">94%</strong> <br>
+                                    Class XII (ISC): <strong style="color: var(--glow-blue);">82%</strong>
+                                </p>
+                            </div>
+                            
+                            <div class="stats-grid">
+                                <div class="stat-item">
+                                    <span class="stat-number" data-target="8.7">8.7</span>
+                                    <span class="stat-label">CGPA</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number" data-target="2">2</span>
+                                    <span class="stat-label">Projects Deployed</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number" data-target="5">5+</span>
+                                    <span class="stat-label">Projects Building</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Projects Widget -->
+                <section class="bento-card projects-widget" id="projects-sec">
+                    <div class="card-inner">
+                        <div>
+                            <span class="eyebrow">// REPOSITORIES</span>
+                            <h3>Featured Projects</h3>
+                            
+                            <div class="projects-list">
+                                <div class="project-item">
+                                    <div class="project-header">
+                                        <h4>Universal API Security System</h4>
+                                        <span class="project-tag" style="background: rgba(55,118,171,0.15); border-color: #3776ab; color: #3776ab;">Python</span>
+                                    </div>
+                                    <p>A proxy-layer solution designed to monitor and secure API traffic in real time. Made with Python libraries to apply anomaly detection and access controls.</p>
+                                    <div class="project-footer">
+                                        <span class="footer-stat">● Python, Security Shield</span>
+                                    </div>
+                                </div>
+
+                                <div class="project-item">
+                                    <div class="project-header">
+                                        <h4>Smart Task Manager</h4>
+                                        <span class="project-tag">Java</span>
+                                    </div>
+                                    <p>Built a structured task manager to organize and prioritize items using deadline levels and task tracking modules.</p>
+                                    <div class="project-footer">
+                                        <span class="footer-stat">● Java, SQL Database</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Technical Skills Widget -->
+                <section class="bento-card skills-widget" id="skills-sec">
+                    <div class="card-inner">
+                        <div>
+                            <span class="eyebrow">// TECHNICAL STACK</span>
+                            <h3>Skill Metrics</h3>
+                            
+                            <div class="skills-matrix">
+                                <div class="skill-bar-container">
+                                    <div class="skill-info">
+                                        <span>Backend APIs & Databases</span>
+                                    </div>
+                                    <div class="skill-track">
+                                        <div class="skill-fill" style="width: 88%; background: var(--glow-teal); box-shadow: 0 0 10px var(--glow-teal);"></div>
+                                    </div>
+                                </div>
+
+                                <div class="skill-bar-container">
+                                    <div class="skill-info">
+                                        <span>Machine Learning (PyTorch)</span>
+                                    </div>
+                                    <div class="skill-track">
+                                        <div class="skill-fill" style="width: 80%; background: var(--glow-blue); box-shadow: 0 0 10px var(--glow-blue);"></div>
+                                    </div>
+                                </div>
+
+                                <div class="skill-bar-container">
+                                    <div class="skill-info">
+                                        <span>Containerization & Messaging</span>
+                                    </div>
+                                    <div class="skill-track">
+                                        <div class="skill-fill" style="width: 75%; background: var(--glow-magenta); box-shadow: 0 0 10px var(--glow-magenta);"></div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="skills-grid-chips">
+                                <span class="skill-chip">C / C++</span>
+                                <span class="skill-chip">Java</span>
+                                <span class="skill-chip">Python</span>
+                                <span class="skill-chip">Spring Boot</span>
+                                <span class="skill-chip">PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Experience Timeline -->
+                <section class="bento-card experience-widget">
+                    <div class="card-inner">
+                        <div>
+                            <span class="eyebrow">// EXPERIENCE LOG</span>
+                            <h3>Tata Motors</h3>
+                            <p class="role-title">Backend Engineering Intern | Lucknow (May 2026 - July 2026)</p>
+                            
+                            <div class="timeline">
+                                <div class="timeline-event">
+                                    <span class="event-date">Secure Workflow Management</span>
+                                    <p>Developed a secure backend system using Spring Boot and PostgreSQL for managing industrial machine maintenance workflows.</p>
+                                </div>
+                                <div class="timeline-event">
+                                    <span class="event-date">Database Operations</span>
+                                    <p>Participated in backend planning, normalization decisions, and API security implementations.</p>
+                                </div>
+                                <div class="timeline-event">
+                                    <span class="event-date">Access Control</span>
+                                    <p>Implemented JWT-based authentication and role-based authorization filters.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- GLORIFIED CREDENTIALS WIDGET -->
+                <section class="bento-card credentials-widget" id="certs-sec">
+                    <div class="card-inner">
+                        <div>
+                            <span class="eyebrow">// SECURITY & COMPILER VERIFIED</span>
+                            <h3>Credentials & Badges</h3>
+                            
+                            <div class="glorified-certs-grid">
+                                <div class="glorified-cert-card" style="--cert-border: var(--glow-teal);">
+                                    <div class="cert-icon-badge">★</div>
+                                    <div class="cert-body">
+                                        <h5>Dean's List</h5>
+                                        <p>Academic Excellence (Sem I & II) • Manipal</p>
+                                    </div>
+                                </div>
+
+                                <div class="glorified-cert-card" style="--cert-border: var(--glow-blue);">
+                                    <div class="cert-icon-badge">🤖</div>
+                                    <div class="cert-body">
+                                        <h5>Machine Learning</h5>
+                                        <p>Stanford / Coursera • Andrew Ng</p>
+                                    </div>
+                                </div>
+
+                                <div class="glorified-cert-card" style="--cert-border: var(--glow-magenta);">
+                                    <div class="cert-icon-badge">📐</div>
+                                    <div class="cert-body">
+                                        <h5>Algorithms (NPTEL)</h5>
+                                        <p>Design & Analysis of Algorithms</p>
+                                    </div>
+                                </div>
+
+                                <div class="glorified-cert-card" style="--cert-border: var(--glow-blue);">
+                                    <div class="cert-icon-badge">☕</div>
+                                    <div class="cert-body">
+                                        <h5>DSA Java (NPTEL)</h5>
+                                        <p>Data Structures & Algorithms</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- COMPREHENSIVE SKILLSET INVENTORY WIDGET -->
+                <section class="bento-card skills-inventory-widget" id="full-skills-sec" style="grid-column: span 12; grid-row: span 3;">
+                    <div class="card-inner">
+                        <div>
+                            <span class="eyebrow">// COMPREHENSIVE TOOLKIT</span>
+                            <h3>Developer Ecosystem</h3>
+                            <div class="skills-icons-grid">
+                                
+                                <div class="icon-box" style="--tag-color: #00599c;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M116.1 29.9L69.6 3c-3.5-2-7.8-2-11.3 0L11.9 29.9c-3.5 2-5.7 5.8-5.7 9.8v53.8c0 4 2.2 7.8 5.7 9.8l46.5 26.9c3.5 2 7.8 2 11.3 0l46.5-26.9c3.5-2 5.7-5.8 5.7-9.8V39.7c0-4-2.2-7.8-5.7-9.8zm-52.1 79.4L23.4 85.1v-34l40.6 23.4v44.8zm0-51.1L23.4 54.8l40.6-23.4 40.6 23.4-40.6 23.4zm46.2 22.8l-40.6 23.4V74.4l40.6-23.4v34.1z"/></svg>
+                                    <span>C++</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #ea2d2e;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M85.7 24.4c.5-5.3-2.1-7.8-5.3-8.8-3.4-1.1-7.1-1.3-10.7-.7-2.3.4-4.8.9-6.3 2.7-1.1 1.4-1.2 3.3-1.6 5-.5 2 1.4 3 2.9 3.5 3.3.9 6.8 1.4 10.3 1.3 3.6 0 7.4.3 10.7-3zm-39 20c.6-1.5 1.5-2.8 2.8-3.8 2.3-1.8 5.3-2.4 8.2-3.1 3-.7 6.1-1 9.2-.9 3.8.1 7.7.8 11.3 2 1.7.6 3.4 1.4 4.3 3 .8 1.3.6 3-.1 4.3-1.1 2.2-3.5 3.6-5.8 4.6-4.5 1.9-9.3 3.2-14.2 3.8-3.7.4-7.5.3-11.2-.5-2.2-.4-4.3-1.5-5.3-3.6-1.1-2.1-1.1-4 1-5.8zm-1.8 40.3c.7-4.4 3.7-7.7 7.5-9.8 4.7-2.6 10-3.9 15.3-4.9 5.3-.9 10.7-1.3 16.1-1 4.4.2 8.9 1.1 12.9 3.1 2.5 1.2 4.7 3.3 5.4 6.1.7 2.9-.3 5.8-2 8.2-3 4.2-7.8 6.9-12.7 8.7-5.7 2.1-11.8 3.1-17.9 3.2-6.5.1-13.1-.7-19.3-3.1-3.6-1.4-7.1-3.7-9.1-7.1-2.3-3.8-2.6-9-.7-13.5z"/></svg>
+                                    <span>Java</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #3776ab;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M64 4c25.4 0 32.1 2 32.1 11.4v13.7H64c-8.8 0-16 7.2-16 16v16h16v-8c0-4.4 3.6-8 8-8h32c4.4 0 8 3.6 8 8V80c0 4.4-3.6 8-8 8H80v16H64c-25.4 0-32.1-2-32.1-11.4V78.9H64c8.8 0 16-7.2 16-16v-16H64v8c0 4.4-3.6 8-8 8H24c-4.4 0-8-3.6-8-8V20c0-4.4 3.6-8 8-8h32c4.4 0 8 3.6 8 8v8h16V4z"/></svg>
+                                    <span>Python</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #6db33f;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M64 4c-33.1 0-60 26.9-60 60s26.9 60 60 60 60-26.9 60-60-26.9-60-60-60zm28.2 81.2c-5.6 5.6-14.7 5.6-20.3 0L54 67.3V50c0-3.3 2.7-6 6-6s6 2.7 6 6v12.3l16.2 16.2c5.6 5.6 5.6 14.7 0 20.3z"/></svg>
+                                    <span>Spring Boot</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #336791;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M120.7 66.8c-1.2-3.8-3.5-7.3-6.6-9.9v-.2c0-.5.1-.9.1-1.4 0-8.6-6-15.6-13.4-15.6H90c-.7-2.6-2.1-4.8-4.1-6.5C82.5 30.3 78 28.5 73.2 28.5c-9.1 0-16.6 6.5-17.6 14.7h-7c-.5 0-1 .1-1.5.1C41.7 44.2 37.4 51.2 37.4 59.5c0 1.2.1 2.3.4 3.4-4.2 1.3-7.5 4.3-9.5 8.1C26.1 75 25 79.5 25 84.1c0 8.6 6.2 15.6 13.9 15.6h68c7.7 0 13.9-7 13.9-15.6 0-6.1-3.2-11.6-8.1-14.2 1.4-2.5 2-5.4 2-8.3-.1 1.7 1.8-1.5 6-4.8z"/></svg>
+                                    <span>PostgreSQL</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #d92b2f;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M116 50H78V12c0-6.6-5.4-12-12-12s-12 5.4-12 12v38H12C5.4 50 0 55.4 0 62s5.4 12 12 12h42v38c0 6.6 5.4 12 12 12s12-5.4 12-12V74h38c6.6 0 12-5.4 12-12s-5.4-12-12-12z"/></svg>
+                                    <span>Redis</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #000000;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M64 0C28.7 0 0 28.7 0 64s28.7 64 64 64 64-28.7 64-64S95.3 0 64 0zm37.9 83.2H87.1c-2.4 0-4.3-1.9-4.3-4.3V49.1c0-2.4 1.9-4.3 4.3-4.3h14.8c2.4 0 4.3 1.9 4.3 4.3v29.8c0 2.4-1.9 4.3-4.3 4.3zm-51.8 0H35.3c-2.4 0-4.3-1.9-4.3-4.3V49.1c0-2.4 1.9-4.3 4.3-4.3h14.8c2.4 0 4.3 1.9 4.3 4.3v29.8c0 2.4-1.9 4.3-4.3 4.3z"/></svg>
+                                    <span>Apache Kafka</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #2496ed;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M123.6 58.7c-.8-4.5-4-8-8.2-9.4-4-1.3-8.3-.9-12 1.2-1.2.7-2.3 1.6-3.1 2.6H84.1c.3-1.1.4-2.2.4-3.4 0-9.8-7.9-17.7-17.7-17.7S49.1 40 49.1 49.8c0 2.9.7 5.7 2 8.1-2.9-1.2-6.1-1.6-9.2-1.1C32.7 58.2 25 65 25 73.2c0 9.8 7.9 17.7 17.7 17.7h63.2c9.8 0 17.7-7.9 17.7-17.7 0-6.1-3.1-11.5-8.1-14.2 1.4-2.5 2-5.4 2-8.3-.1 1.7 1.8-1.5 6.1-4.8 0 0 0 .1 0 0z"/></svg>
+                                    <span>Docker</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #ee0f0f;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M123.8 54.8L73.2 4.2c-5.6-5.6-14.7-5.6-20.3 0L37.2 19.9l13.1 13.1c3.5-1.2 7.7-.4 10.6 2.5 2.9 2.9 3.7 7.1 2.5 10.6l12.9 12.9c3.5-1.2 7.7-.4 10.6 2.5 3.9 3.9 3.9 10.2 0 14.1s-10.2 3.9-14.1 0c-2.9-2.9-3.7-7.1-2.5-10.6L57.5 52.4c-1.2 3.5-.4 7.7 2.5 10.6 2.9 2.9 7.1 3.7 10.6 2.5l13.1 13.1c-1.2 3.5-.4 7.7 2.5 10.6 3.9 3.9 10.2 3.9 14.1 0s3.9-10.2 0-14.1c-2.9-2.9-7.1-3.7-10.6-2.5l-13.1-13.1c1.2-3.5.4-7.7-2.5-10.6-2.9-2.9-7.1-3.7-10.6-2.5L43.6 26.3 4.2 65.7c-5.6 5.6-5.6 14.7 0 20.3l50.6 50.6c5.6 5.6 14.7 5.6 20.3 0l50.6-50.6c5.6-5.6 5.6-14.7-1.9-20.3-.1-.1-.1-.1-.2-.2c0-.1 0-.2-.1-.7z"/></svg>
+                                    <span>Git</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #ee4c2c;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M64 4c33.1 0 60 26.9 60 60S97.1 124 64 124 4 97.1 4 64 30.9 4 64 4zm28.2 81.2c-5.6 5.6-14.7 5.6-20.3 0L54 67.3V50c0-3.3 2.7-6 6-6s6 2.7 6 6v12.3l16.2 16.2c5.6 5.6 5.6 14.7 0 20.3z"/></svg>
+                                    <span>PyTorch</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #150458;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M64 4C30.9 4 4 30.9 4 64s26.9 60 60 60 60-26.9 60-60S97.1 4 64 4z"/></svg>
+                                    <span>Pandas</span>
+                                </div>
+
+                                <div class="icon-box" style="--tag-color: #f37626;">
+                                    <svg viewBox="0 0 128 128" class="skill-icon-svg"><path fill="currentColor" d="M120.2 60L68 7.8c-2.1-2.1-5.5-2.1-7.6 0L8.2 60c-2.1 2.1-2.1 5.5 0 7.6L60.4 120.2c2.1 2.1 5.5 2.1 7.6 0l52.2-52.2c2.1-2.2 2.1-5.6 0-8z"/></svg>
+                                    <span>Jupyter</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CONTACT WIDGET (FULL WIDTH BELOW SKILLS) -->
+                <section class="bento-card contact-widget" id="contact" style="grid-column: span 12; grid-row: span 4;">
+                    <div class="card-inner">
+                        <div>
+                            <span class="eyebrow">// SECURE CONTACT LINK</span>
+                            <h3>Transmit Message</h3>
+                            <form class="simple-contact-form" id="contact-form" action="https://formspree.io/f/xoqgqpqy" method="POST">
+                                <div class="form-group">
+                                    <label for="visitor-name" class="form-label">Name</label>
+                                    <input type="text" id="visitor-name" name="name" class="form-input" placeholder="Your Name" required autocomplete="off">
+                                </div>
+                                <div class="form-group">
+                                    <label for="visitor-email" class="form-label">Email Address</label>
+                                    <input type="email" id="visitor-email" name="email" class="form-input" placeholder="you@example.com" required autocomplete="off">
+                                </div>
+                                <div class="form-group">
+                                    <label for="visitor-msg" class="form-label">Message</label>
+                                    <textarea id="visitor-msg" name="message" class="form-textarea" placeholder="How can I help you?" required autocomplete="off"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary form-submit-btn">Send Message</button>
+                            </form>
+                            <div class="form-status-msg" id="form-output" style="display:none;"></div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- Footer -->
+            <footer class="main-footer">
+                <p>&copy; 2026 Prince Sharma. All rights reserved.</p>
+                <span class="footer-design-tag">// CORE_OCEANIC_UI</span>
+            </footer>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
