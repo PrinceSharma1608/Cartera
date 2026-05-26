@@ -15,145 +15,55 @@
     <div class="ambient-glow glow-1"></div>
     <div class="ambient-glow glow-2"></div>
 
-    <div class="app-layout">
-        <!-- 1. LEFT SIDEBAR PANEL -->
-        <aside class="sidebar">
-            <div class="sidebar-brand">
+    <!-- Sticky Top Navigation Bar -->
+    <header class="top-navbar">
+        <div class="navbar-container">
+            <div class="navbar-brand">
                 <span class="brand-dot"></span>
                 <span class="brand-text">PRINCE SHARMA</span>
             </div>
             
-            <div class="profile-info-sec">
-                <div class="profile-info">
-                    <h4>Prince Sharma</h4>
-                    <p class="profile-role">CS Student & Developer</p>
-                </div>
-            </div>
-
-            <!-- Contacts List -->
-            <div class="sidebar-contacts">
-                <a href="mailto:princesharma0816@gmail.com" class="contact-link">
-                    <span class="contact-icon">✉</span> princesharma0816@gmail.com
-                </a>
-                <a href="tel:8707649551" class="contact-link">
-                    <span class="contact-icon">☏</span> +91 87076 49551
-                </a>
-                
-                <!-- GitHub Trigger Container with Hover Peek Preview Card -->
-                <div class="github-link-container">
-                    <a href="https://github.com/PrinceSharma1608" target="_blank" class="contact-link">
-                        <span class="contact-icon">⌨</span> GitHub Profile
-                    </a>
-                    
-                    <!-- GitHub Profile Peek Preview Card -->
-                    <div class="github-peek-card">
-                        <div class="peek-header">
-                            <div class="peek-avatar">PS</div>
-                            <div class="peek-user-info">
-                                <h5>Prince Sharma</h5>
-                                <span>@PrinceSharma1608</span>
-                            </div>
-                        </div>
-                        <p class="peek-bio">Actively building machine learning models and secure Spring Boot APIs.</p>
-                        <div class="peek-stats">
-                            <div class="peek-stat-item">
-                                <span class="stat-count">24</span>
-                                <span class="stat-name">repos</span>
-                            </div>
-                            <div class="peek-stat-item">
-                                <span class="stat-count">--</span>
-                                <span class="stat-name">followers</span>
-                            </div>
-                        </div>
-                        <div class="peek-footer">
-                            <span class="peek-status-dot"></span> github_verified_active
-                        </div>
-                    </div>
-                </div>
-
-                <!-- LinkedIn Trigger Container with Hover Peek Preview Card -->
-                <div class="linkedin-link-container">
-                    <a href="https://linkedin.com/in/princesharma16" target="_blank" class="contact-link">
-                        <span class="contact-icon">▰</span> LinkedIn Profile
-                    </a>
-                    
-                    <!-- LinkedIn Profile Peek Preview Card -->
-                    <div class="linkedin-peek-card">
-                        <div class="peek-header">
-                            <div class="peek-avatar">PS</div>
-                            <div class="peek-user-info">
-                                <h5>Prince Sharma</h5>
-                                <span>@princesharma16</span>
-                            </div>
-                        </div>
-                        <p class="peek-bio">CS Undergrad at Manipal University | Backend Intern at Tata Motors | Spring Boot & Machine Learning Developer</p>
-                        <div class="peek-stats">
-                            <div class="peek-stat-item">
-                                <span class="stat-count">500+</span>
-                                <span class="stat-name">connections</span>
-                            </div>
-                            <div class="peek-stat-item">
-                                <span class="stat-count">1</span>
-                                <span class="stat-name">internship</span>
-                            </div>
-                        </div>
-                        <div class="peek-footer">
-                            <span class="peek-status-dot" style="background-color: var(--glow-blue); box-shadow: 0 0 6px var(--glow-blue);"></span> linkedin_verified_active
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <nav class="sidebar-nav">
+            <nav class="navbar-menu">
                 <a href="#hero-sec" class="nav-item active">
-                    <span class="nav-icon">▰</span>
-                    <span class="nav-label">Home</span>
+                    <span class="nav-icon">▰</span> Home
                 </a>
                 <a href="#projects-sec" class="nav-item">
-                    <span class="nav-icon">▱</span>
-                    <span class="nav-label">Projects</span>
+                    <span class="nav-icon">▱</span> Projects
                 </a>
-                <a href="#skills-sec" class="nav-item">
-                    <span class="nav-icon">▱</span>
-                    <span class="nav-label">Skills</span>
+                <a href="#full-skills-sec" class="nav-item">
+                    <span class="nav-icon">▱</span> Skills
                 </a>
                 <a href="#contact" class="nav-item">
-                    <span class="nav-icon">▱</span>
-                    <span class="nav-label">Contact</span>
+                    <span class="nav-icon">▱</span> Contact
                 </a>
             </nav>
-        </aside>
-
-        <!-- 2. MAIN CONTENT AREA -->
-        <div class="main-content">
-            <!-- Top Header & Theme Switcher -->
-            <header class="dashboard-header">
-                <div class="header-title">
-                    <h2>Developer Workspace</h2>
-                </div>
-                
-                <div class="header-actions">
-                    <!-- Resume Dropdown Selector (Shifted from Sidebar) -->
-                    <div class="resume-dropdown-container" id="resume-dropdown-container">
-                        <button class="resume-dropdown-trigger" id="resume-dropdown-btn">
-                            <span>📄 Resume</span>
-                            <span class="dropdown-arrow">▼</span>
-                        </button>
-                        <div class="dropdown-menu" id="resume-menu">
-                            <a href="Prince_Sharma_Resume.pdf" target="_blank" class="dropdown-item">👁 View</a>
-                            <a href="Prince_Sharma_Resume.pdf" download="Prince_Sharma_Resume.pdf" class="dropdown-item">↓ Download</a>
-                        </div>
-                    </div>
-
-                    <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
-                        <span class="toggle-icon">☀</span> Light Mode
+            
+            <div class="navbar-actions">
+                <!-- Resume Dropdown Selector -->
+                <div class="resume-dropdown-container" id="resume-dropdown-container">
+                    <button class="resume-dropdown-trigger" id="resume-dropdown-btn">
+                        <span>📄 Resume</span>
+                        <span class="dropdown-arrow">▼</span>
                     </button>
-                    <div class="status-badge">
-                        <span class="pulse-dot"></span> Online
+                    <div class="dropdown-menu" id="resume-menu">
+                        <a href="Prince_Sharma_Resume.pdf" target="_blank" class="dropdown-item">👁 View</a>
+                        <a href="Prince_Sharma_Resume.pdf" download="Prince_Sharma_Resume.pdf" class="dropdown-item">↓ Download</a>
                     </div>
                 </div>
-            </header>
 
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <span class="toggle-icon">☀</span> Light Mode
+                </button>
+                <div class="status-badge">
+                    <span class="pulse-dot"></span> Online
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="app-layout">
+        <!-- MAIN CONTENT AREA -->
+        <div class="main-content">
             <!-- Bento Dashboard Grid -->
             <div class="bento-grid">
                 
@@ -371,7 +281,7 @@
                 </section>
 
                 <!-- COMPREHENSIVE SKILLSET INVENTORY WIDGET -->
-                <section class="bento-card skills-inventory-widget" id="full-skills-sec" style="grid-column: span 12; grid-row: span 3;">
+                <section class="bento-card skills-inventory-widget" id="full-skills-sec">
                     <div class="card-inner">
                         <div>
                             <span class="eyebrow">// COMPREHENSIVE TOOLKIT</span>
@@ -443,8 +353,92 @@
                     </div>
                 </section>
 
+                <!-- CONTACT INFO WIDGET (FULL WIDTH ABOVE CONTACT FORM) -->
+                <section class="bento-card contact-info-widget" id="contact-info">
+                    <div class="card-inner">
+                        <div>
+                            <span class="eyebrow">// DIRECT CHANNELS</span>
+                            <h3>Connect Workspace</h3>
+                            <p class="card-desc" style="margin-bottom: 1.2rem;">Reach out directly via email, phone, or connect with my professional networks.</p>
+                            
+                            <div class="contact-channels-grid">
+                                <a href="mailto:princesharma0816@gmail.com" class="contact-link">
+                                    <span class="contact-icon">✉</span> princesharma0816@gmail.com
+                                </a>
+                                <a href="tel:8707649551" class="contact-link">
+                                    <span class="contact-icon">☏</span> +91 87076 49551
+                                </a>
+                                
+                                <!-- GitHub Link Container with Hover Card -->
+                                <div class="github-link-container">
+                                    <a href="https://github.com/PrinceSharma1608" target="_blank" class="contact-link">
+                                        <span class="contact-icon">⌨</span> GitHub Profile
+                                    </a>
+                                    
+                                    <!-- GitHub Profile Peek Preview Card -->
+                                    <div class="github-peek-card">
+                                        <div class="peek-header">
+                                            <div class="peek-avatar">PS</div>
+                                            <div class="peek-user-info">
+                                                <h5>Prince Sharma</h5>
+                                                <span>@PrinceSharma1608</span>
+                                            </div>
+                                        </div>
+                                        <p class="peek-bio">Actively building machine learning models and secure Spring Boot APIs.</p>
+                                        <div class="peek-stats">
+                                            <div class="peek-stat-item">
+                                                <span class="stat-count">24</span>
+                                                <span class="stat-name">repos</span>
+                                            </div>
+                                            <div class="peek-stat-item">
+                                                <span class="stat-count">--</span>
+                                                <span class="stat-name">followers</span>
+                                            </div>
+                                        </div>
+                                        <div class="peek-footer">
+                                            <span class="peek-status-dot"></span> github_verified_active
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- LinkedIn Link Container with Hover Card -->
+                                <div class="linkedin-link-container">
+                                    <a href="https://linkedin.com/in/princesharma16" target="_blank" class="contact-link">
+                                        <span class="contact-icon">▰</span> LinkedIn Profile
+                                    </a>
+                                    
+                                    <!-- LinkedIn Profile Peek Preview Card -->
+                                    <div class="linkedin-peek-card">
+                                        <div class="peek-header">
+                                            <div class="peek-avatar">PS</div>
+                                            <div class="peek-user-info">
+                                                <h5>Prince Sharma</h5>
+                                                <span>@princesharma16</span>
+                                            </div>
+                                        </div>
+                                        <p class="peek-bio">CS Undergrad at Manipal University | Backend Intern at Tata Motors | Spring Boot & Machine Learning Developer</p>
+                                        <div class="peek-stats">
+                                            <div class="peek-stat-item">
+                                                <span class="stat-count">500+</span>
+                                                <span class="stat-name">connections</span>
+                                            </div>
+                                            <div class="peek-stat-item">
+                                                <span class="stat-count">1</span>
+                                                <span class="stat-name">internship</span>
+                                            </div>
+                                        </div>
+                                        <div class="peek-footer">
+                                            <span class="peek-status-dot" style="background-color: var(--glow-blue); box-shadow: 0 0 6px var(--glow-blue);"></span> linkedin_verified_active
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
                 <!-- CONTACT WIDGET (FULL WIDTH BELOW SKILLS) -->
-                <section class="bento-card contact-widget" id="contact" style="grid-column: span 12; grid-row: span 4;">
+                <section class="bento-card contact-widget" id="contact">
                     <div class="card-inner">
                         <div>
                             <span class="eyebrow">// SECURE CONTACT LINK</span>

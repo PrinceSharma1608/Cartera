@@ -110,44 +110,36 @@ body.light-mode .glow-2 { opacity: 0.07; }
     100% { transform: translate(80px, 80px) scale(1.15); }
 }
 
-/* Main Layout Wrapper */
-.app-layout {
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
-
-@media (min-width: 1024px) {
-    .app-layout {
-        display: grid;
-        grid-template-columns: 280px 1fr;
-    }
-}
-
-/* 1. LEFT SIDEBAR PANEL */
-.sidebar {
-    background-color: var(--color-bg-deep);
+/* Sticky Top Navigation Bar Styling */
+.top-navbar {
+    position: sticky;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
     border-bottom: 1px solid var(--color-border);
-    padding: 2.2rem 1.8rem;
-    display: flex;
-    flex-direction: column;
-    gap: 1.2rem;
-    position: relative;
-    z-index: 10;
     transition: background-color 0.3s, border-color 0.3s;
 }
 
-@media (min-width: 1024px) {
-    .sidebar {
-        border-bottom: none;
-        border-right: 1px solid var(--color-border);
-        height: 100vh;
-        position: sticky;
-        top: 0;
-    }
+body.light-mode .top-navbar {
+    background: rgba(255, 255, 255, 0.9);
 }
 
-.sidebar-brand {
+.navbar-container {
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1rem 3.5rem; /* Spacious padding spreads items horizontally to screen edges */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.navbar-brand {
     display: flex;
     align-items: center;
     gap: 0.8rem;
@@ -169,28 +161,48 @@ body.light-mode .glow-2 { opacity: 0.07; }
     font-size: 1.2rem;
 }
 
-/* Profile Section in Sidebar */
-.profile-avatar-sec {
+.navbar-menu {
     display: flex;
-    flex-direction: row;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.navbar-menu .nav-item {
+    font-family: var(--font-mono);
+    color: var(--text-silver);
+    text-decoration: none;
+    font-size: 0.85rem;
+    padding: 0.5rem 0.9rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.navbar-menu .nav-item:hover {
+    color: var(--text-white);
+    background: rgba(16, 185, 129, 0.08);
+}
+
+.navbar-menu .nav-item.active {
+    background: rgba(16, 185, 129, 0.1);
+    border: 1px solid var(--glow-teal);
+    color: var(--text-white);
+}
+
+.navbar-actions {
+    display: flex;
     align-items: center;
     gap: 1rem;
-    background: rgba(0, 18, 51, 0.4);
-    border: 1px solid var(--color-border);
-    padding: 0.8rem;
-    border-radius: 12px;
 }
 
-body.light-mode .profile-avatar-sec {
-    background: rgba(0, 18, 51, 0.03);
-}
-
-@media (min-width: 1024px) {
-    .profile-avatar-sec {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-    }
+/* App Layout centered structure */
+.app-layout {
+    width: 100%;
+    min-height: 100vh;
+    display: block;
 }
 
 .avatar-ring {
@@ -237,26 +249,34 @@ body.light-mode .profile-avatar-sec {
     text-transform: uppercase;
 }
 
-/* Quick Contacts Sidebar Widget */
-.sidebar-contacts {
-    display: flex;
-    flex-direction: column;
-    gap: 0.9rem; /* Increased from 0.6rem for spacing */
-    background: rgba(15, 23, 42, 0.35);
-    border: 1px solid var(--color-border);
-    padding: 1.2rem; /* Increased from 0.9rem for spaciousness */
-    border-radius: 12px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+/* Contact Channels Grid (New Card Specifics) */
+.contact-info-widget {
+    overflow: visible !important; /* Prevents vertical clipping of upward hover cards */
+    position: relative;
+    z-index: 5;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s, border-color 0.3s, z-index 0s;
 }
 
-body.light-mode .sidebar-contacts {
-    background: rgba(255, 255, 255, 0.9);
-    box-shadow: 0 4px 15px rgba(148, 163, 184, 0.08);
+.contact-info-widget:hover {
+    z-index: 200 !important;
+}
+
+.contact-channels-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.2rem; /* Increased gap for spaciousness */
+    margin-top: 1.2rem;
+}
+
+@media (min-width: 768px) {
+    .contact-channels-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
 
 .contact-link {
     color: var(--text-silver);
-    font-size: 0.82rem; /* Slightly larger text for readability */
+    font-size: 1.05rem; /* Substantially larger font size */
     font-family: var(--font-mono);
     text-decoration: none;
     transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
@@ -266,10 +286,10 @@ body.light-mode .sidebar-contacts {
     display: flex; /* Flex aligned icon and text */
     align-items: center;
     width: 100%;
-    padding: 0.65rem 0.85rem; /* Spacious padding inside link */
+    padding: 1.25rem 1.75rem; /* Substantially larger padding for bigger boxes */
     background: rgba(15, 23, 42, 0.55);
-    border: 1px solid rgba(56, 189, 248, 0.08);
-    border-radius: 8px;
+    border: 1px solid rgba(56, 189, 248, 0.1);
+    border-radius: 16px; /* Smoother corner rounding */
 }
 
 body.light-mode .contact-link {
@@ -279,10 +299,12 @@ body.light-mode .contact-link {
 
 .contact-link:hover {
     color: var(--text-white);
-    background: rgba(16, 185, 129, 0.08);
+    background: rgba(16, 185, 129, 0.1);
     border-color: var(--glow-teal);
-    transform: translateX(4px); /* Interactive shift */
-    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.08);
+    transform: translateY(-4px); /* Interactive lift higher on hover */
+    box-shadow: 
+        0 6px 20px rgba(16, 185, 129, 0.12),
+        0 0 10px rgba(16, 185, 129, 0.08);
 }
 
 body.light-mode .contact-link:hover {
@@ -293,7 +315,8 @@ body.light-mode .contact-link:hover {
 
 .contact-icon {
     color: var(--glow-teal);
-    margin-right: 0.5rem;
+    margin-right: 0.8rem;
+    font-size: 1.25rem; /* Bigger icons inside the boxes */
     font-weight: bold;
 }
 
@@ -318,8 +341,13 @@ body.light-mode .contact-link:hover {
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
     opacity: 0;
     pointer-events: none;
-    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     text-align: left;
+    
+    /* Position centered above the button */
+    bottom: calc(100% + 10px);
+    left: 50%;
+    transform: translate(-50%, 10px) scale(0.95);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .github-peek-card {
@@ -336,36 +364,31 @@ body.light-mode .linkedin-peek-card {
     box-shadow: 0 8px 24px rgba(148, 163, 184, 0.2);
 }
 
-/* Responsive Tooltip placements */
-@media (min-width: 1024px) {
-    .github-peek-card,
-    .linkedin-peek-card {
-        left: calc(100% + 15px);
-        top: 50%;
-        transform: translateY(-50%) scale(0.92);
-    }
-    
-    .github-link-container:hover .github-peek-card,
-    .linkedin-link-container:hover .linkedin-peek-card {
-        opacity: 1;
-        pointer-events: auto;
-        transform: translateY(-50%) scale(1);
-    }
+/* Upward Hover reveal */
+.github-link-container:hover .github-peek-card,
+.linkedin-link-container:hover .linkedin-peek-card {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, 0) scale(1);
 }
 
-@media (max-width: 1023px) {
-    .github-peek-card,
-    .linkedin-peek-card {
-        left: 50%;
-        top: calc(100% + 8px);
-        transform: translateX(-50%) scale(0.92);
+/* On desktop / multi-column, align to outer edges to prevent overlap and clipping */
+@media (min-width: 768px) {
+    .github-peek-card {
+        left: 0;
+        transform: translateY(10px) scale(0.95);
     }
-    
-    .github-link-container:hover .github-peek-card,
+    .github-link-container:hover .github-peek-card {
+        transform: translateY(0) scale(1);
+    }
+
+    .linkedin-peek-card {
+        left: auto;
+        right: 0;
+        transform: translateY(10px) scale(0.95);
+    }
     .linkedin-link-container:hover .linkedin-peek-card {
-        opacity: 1;
-        pointer-events: auto;
-        transform: translateX(-50%) scale(1);
+        transform: translateY(0) scale(1);
     }
 }
 
@@ -466,21 +489,7 @@ body.light-mode .linkedin-peek-card {
     display: inline-block;
 }
 
-/* Sidebar Navigation Items */
-.sidebar-nav {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-}
-
-@media (min-width: 1024px) {
-    .sidebar-nav {
-        flex-direction: column;
-        flex-wrap: nowrap;
-        margin-top: 0.5rem;
-    }
-}
+/* Top Navbar Navigation Items spacing */
 
 .nav-item {
     display: flex;
@@ -716,7 +725,19 @@ body.light-mode .dashboard-header {
     .experience-widget { grid-column: span 6; grid-row: span 4; }
     .credentials-widget { grid-column: span 6; grid-row: span 4; }
     .skills-inventory-widget { grid-column: span 12; grid-row: span 3; }
+    .contact-info-widget { grid-column: span 12; grid-row: span 3; }
     .contact-widget { grid-column: span 12; grid-row: span 4; }
+}
+
+@media (max-width: 1023px) {
+    .bento-grid {
+        grid-template-columns: 1fr !important;
+        grid-auto-rows: auto !important;
+    }
+    .bento-card {
+        grid-column: auto !important;
+        grid-row: auto !important;
+    }
 }
 
 /* Glassmorphism Cards: Enhanced Visibility & Contrast */
@@ -888,11 +909,11 @@ body.light-mode .bento-card:hover {
 
 /* High contrast primary buttons */
 .btn {
-    padding: 0.85rem 1.6rem;
-    border-radius: 8px;
+    padding: 1rem 2rem; /* Larger padding */
+    border-radius: 10px; /* Smoother corner rounding */
     font-family: var(--font-heading);
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.98rem; /* Larger font size */
     text-decoration: none;
     transition: all 0.3s ease;
     display: inline-flex;
@@ -1255,11 +1276,11 @@ body.light-mode .glorified-cert-card {
 .form-input, .form-textarea {
     background: rgba(0, 8, 20, 0.6);
     border: 1px solid var(--color-border);
-    border-radius: 8px;
-    padding: 0.75rem 1rem;
+    border-radius: 10px; /* Smoother corner rounding */
+    padding: 1rem 1.25rem; /* Larger padding for bigger boxes */
     color: var(--text-white);
     font-family: var(--font-body);
-    font-size: 0.9rem;
+    font-size: 0.98rem; /* Larger font size */
     outline: none;
     transition: all 0.3s ease;
 }
@@ -1417,4 +1438,164 @@ body.light-mode .icon-box:hover {
 @keyframes blink {
     0%, 100% { opacity: 1; }
     50% { opacity: 0; }
+}
+
+/* ==========================================================================
+   GLOBAL RESPONSIVENESS OVERHAUL (MOBILE & TABLET RESET)
+   ========================================================================== */
+
+/* 1. Tablet Viewports (768px to 1023px) */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .bento-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        grid-auto-rows: auto !important;
+    }
+    
+    .hero-widget { grid-column: span 2 !important; }
+    .skills-inventory-widget { grid-column: span 2 !important; }
+    .contact-info-widget { grid-column: span 2 !important; }
+    .contact-widget { grid-column: span 2 !important; }
+    
+    .contact-channels-grid {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 0.8rem !important;
+    }
+}
+
+/* 2. Mobile Viewports (Up to 767px) */
+@media (max-width: 767px) {
+    .main-content {
+        padding: 1rem 0.75rem !important;
+        gap: 1.2rem !important;
+    }
+    
+    .bento-grid {
+        grid-template-columns: 1fr !important;
+        grid-auto-rows: auto !important;
+        gap: 1.2rem !important;
+    }
+    
+    .bento-card {
+        padding: 1.4rem !important; /* Compact bento padding on mobile */
+        grid-column: auto !important;
+        grid-row: auto !important;
+    }
+    
+    /* Header Wrap for Actions on mobile */
+    .navbar-container {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 1rem !important;
+        padding: 1rem 1.2rem !important;
+    }
+    
+    .navbar-menu {
+        width: 100% !important;
+        justify-content: center !important;
+        gap: 0.5rem !important;
+        flex-wrap: wrap !important;
+    }
+    
+    .navbar-actions {
+        width: 100% !important;
+        justify-content: space-between !important;
+        flex-wrap: wrap !important;
+        gap: 0.8rem !important;
+    }
+    
+    .navbar-actions > * {
+        flex-grow: 1;
+        justify-content: center;
+    }
+    
+    /* Typography scale on mobile */
+    .hero-widget h1 {
+        font-size: 1.85rem !important;
+        line-height: 1.25 !important;
+    }
+    
+    .hero-widget .subtitle {
+        font-size: 0.95rem !important;
+        line-height: 1.5 !important;
+        margin-bottom: 1.5rem !important;
+    }
+    
+    /* Avatar Sizing in Hero on Mobile */
+    .hero-avatar-sec {
+        margin-bottom: 0.5rem !important;
+    }
+    
+    .hero-avatar-sec .avatar-ring {
+        width: 100px !important;
+        height: 100px !important;
+    }
+    
+    /* Compact grid layout for contacts to save vertical space */
+    .contact-channels-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 0.6rem !important;
+    }
+    
+    @media (min-width: 480px) {
+        .contact-channels-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+            gap: 0.8rem !important;
+        }
+    }
+    
+    /* Navbar links spread as navigation tabs on mobile */
+    .navbar-menu .nav-item {
+        flex: 1 1 auto !important;
+        justify-content: center !important;
+        font-size: 0.8rem !important;
+        padding: 0.6rem 0.8rem !important;
+    }
+    
+    /* Hide Hover Peek Cards on small screens to prevent viewport stretching */
+    .github-peek-card,
+    .linkedin-peek-card {
+        display: none !important;
+    }
+}
+
+/* 3. Extremely Small Mobile Viewports (Up to 479px) */
+@media (max-width: 479px) {
+    .hero-avatar-sec .avatar-ring {
+        width: 85px !important;
+        height: 85px !important;
+    }
+    
+    .hero-avatar-sec .avatar-text {
+        font-size: 1.6rem !important;
+    }
+    
+    .skills-icons-grid {
+        grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)) !important;
+        gap: 0.6rem !important;
+    }
+    
+    .icon-box {
+        padding: 0.8rem 0.5rem !important;
+        gap: 0.4rem !important;
+    }
+    
+    .icon-box span {
+        font-size: 0.7rem !important;
+    }
+    
+    .skill-icon-svg {
+        width: 24px !important;
+        height: 24px !important;
+    }
+    
+    .navbar-menu {
+        gap: 0.4rem !important;
+    }
+    
+    .nav-item {
+        padding: 0.5rem 0.6rem !important;
+        font-size: 0.78rem !important;
+    }
 }
