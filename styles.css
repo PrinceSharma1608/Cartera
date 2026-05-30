@@ -6,10 +6,10 @@
     --color-bg-deep: #0f172a;       /* Slate 900 */
     --color-bg-navy: #1e293b;       /* Slate 800 */
     --color-bg-card: rgba(15, 23, 42, 0.75); /* High-contrast slate glass card */
-    --color-border: rgba(56, 189, 248, 0.2);  /* Sky blue subtle borders */
+    --color-border: rgba(0, 255, 157, 0.16);  /* Neon green subtle borders */
     
     /* Custom Green & Blue Accent Mix */
-    --glow-teal: #10b981;          /* Emerald Green */
+    --glow-teal: #00ff9d;          /* Cyber Neon Green */
     --glow-blue: #38bdf8;          /* Sky Blue */
     --glow-magenta: #2563eb;       /* Cobalt Blue (Replaces magenta prompts) */
     --glow-indigo: #0369a1;        /* Deep Sky Blue */
@@ -61,8 +61,8 @@ body {
     
     /* Grid Overlay */
     background-image: 
-        linear-gradient(rgba(56, 189, 248, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
+        linear-gradient(rgba(0, 255, 157, 0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 157, 0.02) 1px, transparent 1px);
     background-size: 35px 35px;
     background-position: center;
 }
