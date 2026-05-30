@@ -297,24 +297,8 @@ body.light-mode .contact-link {
     border: 1px solid rgba(148, 163, 184, 0.12);
 }
 
-.contact-link:hover {
-    color: var(--text-white);
-    background: rgba(16, 185, 129, 0.1);
-    border-color: var(--glow-teal);
-    transform: translateY(-4px); /* Interactive lift higher on hover */
-    box-shadow: 
-        0 6px 20px rgba(16, 185, 129, 0.12),
-        0 0 10px rgba(16, 185, 129, 0.08);
-}
-
-body.light-mode .contact-link:hover {
-    color: var(--glow-teal);
-    background: rgba(16, 185, 129, 0.05);
-    border-color: var(--glow-teal);
-}
-
+/* Base contact icon rules */
 .contact-icon {
-    color: var(--glow-teal);
     margin-right: 0.8rem;
     display: inline-flex;
     align-items: center;
@@ -322,7 +306,105 @@ body.light-mode .contact-link:hover {
     flex-shrink: 0;
     width: 24px;
     height: 24px;
+    transition: color 0.3s ease;
 }
+
+/* Default state brand icon colors */
+.email-link .contact-icon,
+.phone-link .contact-icon {
+    color: var(--glow-teal);
+}
+
+.github-link .contact-icon {
+    color: var(--text-slate);
+}
+
+.linkedin-link .contact-icon {
+    color: var(--glow-blue);
+}
+
+/* Brand hover triggers */
+.contact-link:hover {
+    transform: translateY(-4px); /* Interactive lift higher on hover */
+}
+
+/* Email & Phone brand hover overrides (Teal theme) */
+.email-link:hover,
+.phone-link:hover {
+    color: var(--text-white);
+    background: rgba(16, 185, 129, 0.08);
+    border-color: var(--glow-teal);
+    box-shadow: 
+        0 6px 20px rgba(16, 185, 129, 0.1),
+        0 0 10px rgba(16, 185, 129, 0.05);
+}
+.email-link:hover .contact-icon,
+.phone-link:hover .contact-icon {
+    color: var(--glow-teal);
+}
+
+/* GitHub brand hover overrides */
+.github-link:hover {
+    color: var(--text-white);
+    background: rgba(255, 255, 255, 0.05);
+    border-color: var(--text-silver);
+    box-shadow: 
+        0 6px 20px rgba(255, 255, 255, 0.08),
+        0 0 10px rgba(255, 255, 255, 0.04);
+}
+.github-link:hover .contact-icon {
+    color: var(--text-white);
+}
+
+/* LinkedIn brand hover overrides */
+.linkedin-link:hover {
+    color: var(--text-white);
+    background: rgba(10, 102, 194, 0.08);
+    border-color: #0a66c2;
+    box-shadow: 
+        0 6px 20px rgba(10, 102, 194, 0.12),
+        0 0 10px rgba(10, 102, 194, 0.06);
+}
+.linkedin-link:hover .contact-icon {
+    color: #0a66c2;
+}
+
+/* Light mode overrides for contact links and icons */
+body.light-mode .github-link .contact-icon {
+    color: #64748b;
+}
+
+body.light-mode .linkedin-link .contact-icon {
+    color: #0284c7;
+}
+
+body.light-mode .email-link:hover,
+body.light-mode .phone-link:hover {
+    color: var(--glow-teal);
+    background: rgba(16, 185, 129, 0.05);
+    border-color: var(--glow-teal);
+}
+
+body.light-mode .github-link:hover {
+    color: #24292f;
+    background: rgba(36, 41, 47, 0.06);
+    border-color: #24292f;
+    box-shadow: 0 4px 12px rgba(36, 41, 47, 0.08);
+}
+body.light-mode .github-link:hover .contact-icon {
+    color: #24292f;
+}
+
+body.light-mode .linkedin-link:hover {
+    color: #0a66c2;
+    background: rgba(10, 102, 194, 0.05);
+    border-color: #0a66c2;
+    box-shadow: 0 4px 12px rgba(10, 102, 194, 0.1);
+}
+body.light-mode .linkedin-link:hover .contact-icon {
+    color: #0a66c2;
+}
+
 
 /* GitHub & LinkedIn Hover Peek Preview Card Style Rules */
 .github-link-container,
