@@ -300,12 +300,6 @@ function updateGitHubDOM(data) {
         githubAvatar.innerHTML = `<img src="${data.avatar_url}" alt="${data.name || data.login}">`;
     }
 
-    // 3. Update LinkedIn Hover Peek Avatar (using same live picture)
-    const linkedinAvatar = document.querySelector('.linkedin-peek-card .peek-avatar');
-    if (linkedinAvatar && data.avatar_url) {
-        linkedinAvatar.innerHTML = `<img src="${data.avatar_url}" alt="${data.name || data.login}">`;
-    }
-
     // 4. Update GitHub Hover Peek Name
     const githubName = document.querySelector('.github-peek-card .peek-user-info h5');
     if (githubName && data.name) {
