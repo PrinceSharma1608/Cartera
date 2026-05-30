@@ -286,7 +286,7 @@ function updateGitHubDOM(data) {
     // 1. Update Main Hero Avatar with high fidelity styling (replaces SVG placeholder)
     const avatarRing = document.querySelector('.hero-avatar-sec .avatar-ring');
     if (avatarRing && data.avatar_url) {
-        avatarRing.innerHTML = `<img src="${data.avatar_url}" alt="${data.name || data.login}" style="border: 2px solid var(--glow-teal); padding: 4px; border-radius: 50%; width: 100%; height: 100%; object-fit: cover; box-shadow: 0 0 15px rgba(16, 185, 129, 0.35);">`;
+        avatarRing.innerHTML = `<img src="${data.avatar_url}" alt="${data.name || data.login}" style="border: 2px solid var(--glow-teal); padding: 4px; border-radius: 16px; width: 100%; height: 100%; object-fit: cover; box-shadow: 0 0 15px rgba(16, 185, 129, 0.35);">`;
     }
 
     // 2. Update GitHub Hover Peek Avatar
