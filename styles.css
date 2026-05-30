@@ -647,7 +647,7 @@ body.light-mode .linkedin-peek-card {
 
 .resume-dropdown-container .dropdown-menu {
     position: absolute;
-    top: calc(100% + 5px); /* Opens downwards in header */
+    top: 100%; /* Opens downwards flush with header to prevent layout gaps and flickering */
     right: 0;
     left: auto;
     width: 130px;
@@ -670,16 +670,6 @@ body.light-mode .resume-dropdown-container .dropdown-menu {
     display: block;
 }
 
-/* Connect the 5px gap so dropdown doesn't close when moving cursor */
-.resume-dropdown-container .dropdown-menu::before {
-    content: '';
-    position: absolute;
-    top: -10px;
-    left: 0;
-    width: 100%;
-    height: 10px;
-    background: transparent;
-}
 
 .dropdown-item {
     display: block;
