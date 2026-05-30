@@ -316,8 +316,12 @@ body.light-mode .contact-link:hover {
 .contact-icon {
     color: var(--glow-teal);
     margin-right: 0.8rem;
-    font-size: 1.25rem; /* Bigger icons inside the boxes */
-    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
 }
 
 /* GitHub & LinkedIn Hover Peek Preview Card Style Rules */
@@ -1368,15 +1372,16 @@ body.light-mode .icon-box {
     transition: color 0.3s;
 }
 
-.skill-icon-svg {
+.skill-icon-img {
     width: 32px;
     height: 32px;
-    color: var(--text-slate);
-    transition: all 0.3s;
+    object-fit: contain;
+    filter: grayscale(100%) opacity(0.65);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-body.light-mode .skill-icon-svg {
-    color: var(--text-silver);
+body.light-mode .skill-icon-img {
+    filter: grayscale(100%) opacity(0.8);
 }
 
 /* Hover effects with specific tag colors */
@@ -1391,8 +1396,9 @@ body.light-mode .icon-box:hover {
     background: rgba(255, 255, 255, 1);
 }
 
-.icon-box:hover .skill-icon-svg {
-    color: var(--tag-color);
+.icon-box:hover .skill-icon-img {
+    filter: grayscale(0%) opacity(1) drop-shadow(0 0 8px var(--tag-color));
+    transform: scale(1.1);
 }
 
 .icon-box:hover span {
