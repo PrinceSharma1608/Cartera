@@ -61,8 +61,8 @@ body {
     
     /* Grid Overlay */
     background-image: 
-        linear-gradient(rgba(0, 255, 157, 0.02) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(0, 255, 157, 0.02) 1px, transparent 1px);
+        linear-gradient(rgba(0, 255, 157, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 157, 0.04) 1px, transparent 1px);
     background-size: 35px 35px;
     background-position: center;
 }
@@ -90,7 +90,7 @@ body.light-mode {
     background: radial-gradient(circle, var(--glow-teal) 0%, transparent 70%);
     top: -100px;
     left: -100px;
-    opacity: 0.1; /* Less prominent subtle green glow */
+    opacity: 0.28; /* Premium cyber neon green glow */
     animation: drift-glow 20s infinite alternate ease-in-out;
 }
 

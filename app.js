@@ -220,6 +220,11 @@ function initResumeDropdown() {
             container.classList.remove('open');
         }
     });
+
+    // Close dropdown when mouse leaves the container (prevents sticking on desktop after clicks)
+    container.addEventListener('mouseleave', () => {
+        container.classList.remove('open');
+    });
 }
 
 /* 8. Live GitHub API Profile Fetching & UI Integration */
