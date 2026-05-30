@@ -345,18 +345,6 @@ function initProjectNavigation() {
 
     taskManagerProject.addEventListener('click', (e) => {
         e.preventDefault();
-        
-        // 1. Change URL path to /projects
-        history.pushState(null, '', '/projects');
-        
-        // 2. After a brief delay (600ms), change URL path to /projects/task-manager
-        setTimeout(() => {
-            history.pushState(null, '', '/projects/task-manager');
-            
-            // 3. After another brief delay (600ms), redirect to the GitHub Pages site
-            setTimeout(() => {
-                window.location.href = 'https://princesharma1608.github.io/task-manager/';
-            }, 600);
-        }, 600);
+        window.location.href = 'https://princesharma1608.github.io/task-manager/';
     });
 }
