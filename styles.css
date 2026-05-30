@@ -1599,3 +1599,8 @@ body.light-mode .icon-box:hover {
         font-size: 0.78rem !important;
     }
 }
+
+/* Interactive Projects Styles */
+#task-manager-project {
+    cursor: pointer;
+}
