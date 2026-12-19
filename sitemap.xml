@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://princesharma.me/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://princesharma.me/assets/portrait.png</image:loc>
+      <image:title>Prince Sharma — Software &amp; ML Engineer</image:title>
+      <image:caption>Portrait of Prince Sharma, Computer Science undergraduate at Manipal University Jaipur and Software &amp; ML Engineer.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://princesharma.me/assets/og-image.png</image:loc>
+      <image:title>Prince Sharma Portfolio — princesharma.me</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://princesharma.me/assets/logo.png</image:loc>
+      <image:title>Prince Sharma &lt; PS /&gt; Logo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://princesharma.me/Resume_GMSH.pdf</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>

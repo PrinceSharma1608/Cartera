@@ -1,0 +1,21 @@
+{
+  "name": "Prince Sharma — Software & ML Engineer",
+  "short_name": "Prince Sharma",
+  "description": "Personal portfolio of Prince Sharma (princesharma.me), Software & ML Engineer at Manipal University Jaipur.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#eeeadf",
+  "theme_color": "#eeeadf",
+  "icons": [
+    {
+      "src": "assets/logo.svg?v=2",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "assets/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# robots.txt for https://princesharma.me
+User-agent: *
+Allow: /
+
+# Explicitly allow major search engines & image crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://princesharma.me/sitemap.xml
