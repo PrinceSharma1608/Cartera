@@ -2,19 +2,19 @@
    Prince Sharma — Minimalist Gallery Portfolio
    ============================================================ */
 :root {
-  /* Dusty antique parchment / warm lightest yellow-white palette */
-  --bg: #e6e1d3;
-  --bg-elevated: #efebe0;
-  --bg-subtle: #eae5d8;
-  --surface-pill: #dcd6c5;
-  --surface-note: #efebe0;
+  /* Lightened dusty antique parchment palette */
+  --bg: #eeeadf;
+  --bg-elevated: #f5f2ea;
+  --bg-subtle: #f1ede4;
+  --surface-pill: #e5e0d3;
+  --surface-note: #f5f2ea;
   --ink: #11100c;
   --ink-primary: #1f1d18;
   --ink-soft: #464238;
   --ink-muted: #615b4e;
   --ink-hover: #7a7363;
-  --bg-word: #c9c2b0;
-  --border: #c8c1ae;
+  --bg-word: #d1cbb9;
+  --border: #d2ccbc;
 
   /* Exact Novaire typography */
   --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -89,7 +89,7 @@ img {
 }
 
 .site-header.is-scrolled {
-  background-color: rgba(230, 225, 211, 0.88);
+  background-color: rgba(238, 234, 223, 0.88);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom-color: var(--border);
@@ -277,7 +277,7 @@ img {
   position: fixed;
   inset: 0;
   z-index: 35;
-  background-color: rgba(230, 225, 211, 0.96);
+  background-color: rgba(238, 234, 223, 0.96);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   display: flex;
@@ -397,10 +397,10 @@ img {
   pointer-events: none;
   background: linear-gradient(
     180deg,
-    rgba(230, 225, 211, 0) 0%,
-    rgba(230, 225, 211, 0.58) 42%,
-    rgba(230, 225, 211, 0.88) 78%,
-    rgba(230, 225, 211, 0.98) 100%
+    rgba(238, 234, 223, 0) 0%,
+    rgba(238, 234, 223, 0.58) 42%,
+    rgba(238, 234, 223, 0.88) 78%,
+    rgba(238, 234, 223, 0.98) 100%
   );
 }
 
