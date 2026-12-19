@@ -2,20 +2,34 @@
    Cartera / Prince Sharma — Minimalist Gallery Portfolio
    ============================================================ */
 :root {
-  --bg: #efefef;
-  --bg-elevated: #ffffff;
-  --surface-pill: rgba(229, 229, 229, 0.9);
-  --surface-note: #fafafa;
-  --ink: #0f0f0f;
-  --ink-soft: #3c3c3c;
-  --ink-muted: #686868;
+  /* Exact Novaire template color tokens */
+  --bg: #e9e9e9;
+  --bg-elevated: #f1f1f1;
+  --bg-subtle: #ededed;
+  --surface-pill: #e1e1e1;
+  --surface-note: #f1f1f1;
+  --ink: #000000;
+  --ink-primary: #171717;
+  --ink-soft: #444444;
+  --ink-muted: #5a5a5a;
+  --ink-hover: #717171;
   --bg-word: #cbcbcb;
-  --border: rgba(0, 0, 0, 0.08);
-  --font: 'Inter', 'Helvetica Neue', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --border: #cccccc;
+
+  /* Exact Novaire typography */
+  --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'DM Serif Display', Georgia, serif;
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
 
   --px: 0;
   --py: 0;
+}
+
+.serif-accent {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.015em;
 }
 
 *,
@@ -75,7 +89,7 @@ img {
 }
 
 .site-header.is-scrolled {
-  background-color: rgba(239, 239, 239, 0.86);
+  background-color: rgba(233, 233, 233, 0.88);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border-bottom-color: var(--border);
@@ -115,11 +129,15 @@ img {
 .nav-link {
   font-size: clamp(0.9rem, 1.02vw, 1.02rem);
   font-weight: 500;
-  letter-spacing: -0.015em;
-  color: #1f1f1f;
+  letter-spacing: -0.03em;
+  color: var(--ink-primary);
   position: relative;
   padding: 0.25rem 0;
-  transition: opacity 0.25s ease;
+  transition: color 0.25s ease;
+}
+
+.nav-link:hover {
+  color: var(--ink-hover);
 }
 
 .nav-link::after {
@@ -249,7 +267,7 @@ img {
   position: fixed;
   inset: 0;
   z-index: 35;
-  background-color: rgba(239, 239, 239, 0.96);
+  background-color: rgba(233, 233, 233, 0.96);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   display: flex;
@@ -322,8 +340,8 @@ img {
 
 .hero-bg-word {
   font-size: min(15.8vw, 28.5vh);
-  font-weight: 500;
-  letter-spacing: 0.015em;
+  font-weight: 600;
+  letter-spacing: -0.01em;
   line-height: 0.82;
   color: var(--bg-word);
   text-transform: uppercase;
@@ -369,10 +387,10 @@ img {
   pointer-events: none;
   background: linear-gradient(
     180deg,
-    rgba(239, 239, 239, 0) 0%,
-    rgba(239, 239, 239, 0.58) 42%,
-    rgba(239, 239, 239, 0.88) 78%,
-    rgba(239, 239, 239, 0.97) 100%
+    rgba(233, 233, 233, 0) 0%,
+    rgba(233, 233, 233, 0.58) 42%,
+    rgba(233, 233, 233, 0.88) 78%,
+    rgba(233, 233, 233, 0.98) 100%
   );
 }
 
@@ -455,17 +473,17 @@ img {
 .hero-name {
   font-size: min(12.8vw, 22.2vh);
   font-weight: 500;
-  letter-spacing: -0.045em;
-  line-height: 0.92;
+  letter-spacing: -0.055em;
+  line-height: 0.96;
   white-space: nowrap;
   user-select: none;
 
   background: linear-gradient(
     180deg,
-    #060606 0%,
-    #0f0f0f 36%,
-    #4f4f4f 76%,
-    #959595 100%
+    #000000 0%,
+    #171717 38%,
+    #5a5a5a 78%,
+    #9e9e9e 100%
   );
   -webkit-background-clip: text;
   background-clip: text;
@@ -936,13 +954,15 @@ img {
 }
 
 .cred-tile-mark {
-  font-size: clamp(3.2rem, 5vw, 4.4rem);
-  font-weight: 500;
-  letter-spacing: -0.045em;
-  line-height: 0.9;
-  margin: 1rem 0 0.85rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(3.3rem, 5.2vw, 4.5rem);
+  font-weight: 400;
+  letter-spacing: -0.03em;
+  line-height: 0.92;
+  margin: 0.95rem 0 0.85rem;
   user-select: none;
-  background: linear-gradient(180deg, #111111 0%, #8e8e8e 100%);
+  background: linear-gradient(180deg, #000000 0%, #878787 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -950,9 +970,13 @@ img {
 }
 
 .cred-tile-mark-sm {
-  font-size: clamp(2.6rem, 4.2vw, 3.6rem);
+  font-family: var(--font);
+  font-style: normal;
+  font-size: clamp(2.5rem, 4vw, 3.4rem);
+  font-weight: 500;
+  letter-spacing: -0.04em;
   color: transparent;
-  background: linear-gradient(180deg, #b8b8b8 0%, #dcdcdc 100%);
+  background: linear-gradient(180deg, #b4b4b4 0%, #d4d4d4 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
