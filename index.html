@@ -117,27 +117,13 @@
     <!-- 1. ABOUT ME -->
     <section class="section about-section" id="about">
       <div class="container">
-        <div class="section-head section-head-about">
+        <div class="section-head">
           <div>
             <p class="section-eyebrow">About Me</p>
             <h2 class="section-title about-heading">
               Hey, I’m Prince — I like building things that actually hold up in the real world.
             </h2>
           </div>
-          <a
-            href="Resume_GMSH.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn-resume"
-          >
-            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
-              <line x1="16" y1="13" x2="8" y2="13"/>
-              <line x1="16" y1="17" x2="8" y2="17"/>
-            </svg>
-            See Resume
-          </a>
         </div>
 
         <div class="about-body">
@@ -154,6 +140,23 @@
             Engineering Intern—learning what it takes to ship secure, production-grade
             software people rely on every day.
           </p>
+
+          <div class="about-actions">
+            <a
+              href="Resume_GMSH.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-resume"
+            >
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+              See Resume
+            </a>
+          </div>
 
           <div class="stats-row">
             <div class="stat-item">
@@ -366,39 +369,59 @@
           </div>
         </div>
 
-        <!-- 3C: Top Recognitions THIRD (3× Dean's List spotlight) -->
+        <!-- 3C: Top Recognitions THIRD (clean white tiles matching reference aesthetic) -->
         <div class="exp-sub-block" id="recognitions">
           <p class="section-eyebrow">Honors &amp; Certifications</p>
           <h3 class="sub-section-title">Top Recognitions</h3>
 
-          <div class="recognition-spotlight">
-            <div class="spotlight-badge" aria-hidden="true">3×</div>
-            <div class="spotlight-content">
-              <span class="spotlight-kicker">Highest Academic Distinction</span>
-              <h4>3× Dean’s List — Manipal University Jaipur</h4>
-              <p>
-                Awarded three consecutive times for academic excellence in Computer Science &amp;
-                Engineering, maintaining an <strong>8.80 CGPA</strong>.
-              </p>
-            </div>
-          </div>
+          <div class="creds-grid creds-grid-2">
+            <article class="cred-tile">
+              <div class="cred-tile-head">
+                <span class="cred-tile-index">01 · HONOR</span>
+                <span class="cred-tile-pill">3× Award</span>
+              </div>
+              <div class="cred-tile-mark" aria-hidden="true">3×</div>
+              <div class="cred-tile-body">
+                <h4>3× Dean’s List</h4>
+                <p>Manipal University Jaipur — Awarded three consecutive times for academic excellence in CSE with an <strong>8.80 CGPA</strong>.</p>
+              </div>
+            </article>
 
-          <div class="creds-grid creds-grid-3">
-            <div class="cred-card">
-              <span class="cred-eyebrow">Stanford · Coursera</span>
-              <h4>Machine Learning</h4>
-              <p>Taught by Andrew Ng — supervised learning, optimization, neural networks &amp; applied modeling.</p>
-            </div>
-            <div class="cred-card">
-              <span class="cred-eyebrow">NPTEL</span>
-              <h4>Design &amp; Analysis of Algorithms</h4>
-              <p>Algorithmic paradigms, graph theory, dynamic programming &amp; complexity analysis.</p>
-            </div>
-            <div class="cred-card">
-              <span class="cred-eyebrow">NPTEL</span>
-              <h4>DSA in Java</h4>
-              <p>Core data structures, trees, hashing, heaps &amp; problem solving implemented in Java.</p>
-            </div>
+            <article class="cred-tile">
+              <div class="cred-tile-head">
+                <span class="cred-tile-index">02 · STANFORD / COURSERA</span>
+                <span class="cred-tile-pill">Certified</span>
+              </div>
+              <div class="cred-tile-mark cred-tile-mark-sm" aria-hidden="true">ML</div>
+              <div class="cred-tile-body">
+                <h4>Machine Learning</h4>
+                <p>Taught by Andrew Ng — supervised learning, optimization, neural networks, and applied predictive modeling.</p>
+              </div>
+            </article>
+
+            <article class="cred-tile">
+              <div class="cred-tile-head">
+                <span class="cred-tile-index">03 · NPTEL</span>
+                <span class="cred-tile-pill">Certified</span>
+              </div>
+              <div class="cred-tile-mark cred-tile-mark-sm" aria-hidden="true">DAA</div>
+              <div class="cred-tile-body">
+                <h4>Design &amp; Analysis of Algorithms</h4>
+                <p>Algorithmic paradigms, graph theory, dynamic programming, greedy methods, and complexity analysis.</p>
+              </div>
+            </article>
+
+            <article class="cred-tile">
+              <div class="cred-tile-head">
+                <span class="cred-tile-index">04 · NPTEL</span>
+                <span class="cred-tile-pill">Certified</span>
+              </div>
+              <div class="cred-tile-mark cred-tile-mark-sm" aria-hidden="true">DSA</div>
+              <div class="cred-tile-body">
+                <h4>DSA in Java</h4>
+                <p>Core data structures, trees, graphs, hashing, heaps, and problem-solving implemented cleanly in Java.</p>
+              </div>
+            </article>
           </div>
         </div>
       </div>
