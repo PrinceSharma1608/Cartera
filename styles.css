@@ -108,11 +108,21 @@ img {
 
 .brand {
   justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
   font-size: clamp(1.05rem, 1.25vw, 1.25rem);
   font-weight: 500;
   letter-spacing: -0.025em;
   color: var(--ink);
   transition: opacity 0.2s ease;
+}
+
+.brand-mark {
+  display: block;
+  flex-shrink: 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(6, 18, 36, 0.16);
 }
 
 .brand:hover {

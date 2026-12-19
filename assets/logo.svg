@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="< PS /> logo">
+  <defs>
+    <!-- Rich dark navy blue background gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#122B54" />
+      <stop offset="50%" stop-color="#0B1E3D" />
+      <stop offset="100%" stop-color="#061224" />
+    </linearGradient>
+    <!-- Subtle top-left soft ambient highlight -->
+    <radialGradient id="glow" cx="28%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#274E8A" stop-opacity="0.48" />
+      <stop offset="60%" stop-color="#0B1E3D" stop-opacity="0" />
+    </radialGradient>
+    <!-- Refined ivory white ink gradient -->
+    <linearGradient id="ivoryGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCF9F2" />
+      <stop offset="100%" stop-color="#EFE7D6" />
+    </linearGradient>
+    <!-- Subtle inner hairline stroke -->
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F1E7" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#F6F1E7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#F6F1E7" stop-opacity="0.18" />
+    </linearGradient>
+    <!-- Gentle text depth shadow -->
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#020812" flood-opacity="0.45" />
+    </filter>
+  </defs>
+
+  <!-- Rounded square base -->
+  <rect x="0" y="0" width="512" height="512" rx="108" fill="url(#bgGrad)" />
+  <rect x="0" y="0" width="512" height="512" rx="108" fill="url(#glow)" />
+  <rect x="14" y="14" width="484" height="484" rx="95" fill="none" stroke="url(#rimGrad)" stroke-width="2.5" />
+
+  <!-- Crisp geometric < PS /> mark in warm ivory white -->
+  <g filter="url(#textShadow)">
+    <!-- Left angle bracket < -->
+    <path
+      d="M 112 206 L 62 256 L 112 306"
+      fill="none"
+      stroke="url(#ivoryGrad)"
+      stroke-width="21"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+
+    <!-- PS monogram -->
+    <text
+      x="220"
+      y="296"
+      text-anchor="middle"
+      font-family="'Inter', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+      font-size="140"
+      font-weight="700"
+      letter-spacing="-6"
+      fill="url(#ivoryGrad)"
+    >PS</text>
+
+    <!-- Forward slash / -->
+    <path
+      d="M 374 192 L 332 320"
+      fill="none"
+      stroke="url(#ivoryGrad)"
+      stroke-width="19"
+      stroke-linecap="round"
+    />
+
+    <!-- Right angle bracket > -->
+    <path
+      d="M 400 206 L 450 256 L 400 306"
+      fill="none"
+      stroke="url(#ivoryGrad)"
+      stroke-width="21"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+</svg>
