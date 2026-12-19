@@ -1,538 +1,525 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prince Sharma | Personal Portfolio</title>
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
-    <!-- Google Fonts: Outfit (Display) & Inter (Body) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prince Sharma — Software &amp; ML Engineer</title>
+  <meta
+    name="description"
+    content="Portfolio of Prince Sharma (Cartera / princesharma.me) — CS undergrad at Manipal University Jaipur (8.80 CGPA, 3× Dean's List), Backend Engineering Intern at Tata Motors, building resilient systems and ML products."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <!-- Ambient glowing backgrounds -->
-    <div class="ambient-glow glow-1"></div>
-    <div class="ambient-glow glow-2"></div>
+  <!-- Fixed Minimalist Navigation: About, Work, Experience, Contact -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand" aria-label="Cartera Home">Cartera</a>
 
-    <!-- Sticky Top Navigation Bar -->
-    <header class="top-navbar">
-        <div class="navbar-container">
-            <div class="navbar-brand">
-                <span class="brand-dot"></span>
-                <span class="brand-text">PRINCE SHARMA</span>
-            </div>
-            
-            <nav class="navbar-menu">
-                <a href="#hero-sec" class="nav-item active">
-                    <span class="nav-icon">▰</span> Home
-                </a>
-                <a href="#projects-sec" class="nav-item">
-                    <span class="nav-icon">▱</span> Projects
-                </a>
-                <a href="#full-skills-sec" class="nav-item">
-                    <span class="nav-icon">▱</span> Skills
-                </a>
-                <a href="#contact" class="nav-item">
-                    <span class="nav-icon">▱</span> Contact
-                </a>
-            </nav>
-            
-            <div class="navbar-actions">
-                <!-- Resume Dropdown Selector -->
-                <div class="resume-dropdown-container" id="resume-dropdown-container">
-                    <button class="resume-dropdown-trigger" id="resume-dropdown-btn">
-                        <span>📄 Resume</span>
-                        <span class="dropdown-arrow">▼</span>
-                    </button>
-                    <div class="dropdown-menu" id="resume-menu">
-                        <a href="resume.html" target="_blank" class="dropdown-item">👁 View</a>
-                        <a href="Resume_GMSH.pdf" download="Resume_GMSH.pdf" class="dropdown-item">↓ Download</a>
-                    </div>
-                </div>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#experience" class="nav-link">Experience</a>
+      </nav>
 
-                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
-                    <span class="toggle-icon">☀</span> Light Mode
-                </button>
-            </div>
-        </div>
-    </header>
-
-    <div class="app-layout">
-        <!-- MAIN CONTENT AREA -->
-        <div class="main-content">
-            <!-- Bento Dashboard Grid -->
-            <div class="bento-grid">
-                
-                <!-- Hero Widget -->
-                <section class="bento-card hero-widget" id="hero-sec">
-                    <div class="card-inner">
-                        <div class="hero-main-content">
-                            <div class="hero-text-content">
-                                <span class="eyebrow">// PORTFOLIO MANIFEST</span>
-                                <h1>Prince Sharma <br><span class="text-gradient">Backend & ML Developer</span></h1>
-                                <p class="subtitle">Computer Science undergraduate student at Manipal University. Specializing in secure backend microservices, database schemas, and <span id="typing-text"></span><span class="cursor">|</span></p>
-                            </div>
-                            
-                            <!-- Shifted Profile Photo from Sidebar -->
-                            <div class="hero-avatar-sec">
-                                <div class="avatar-ring">
-                                    <img src="profile_dp.jpg" alt="Prince Sharma" style="border: 2px solid var(--glow-teal); padding: 4px; border-radius: 16px; width: 100%; height: 100%; object-fit: cover; box-shadow: 0 0 15px rgba(16, 185, 129, 0.35);">
-                                </div>
-                            </div>
-                        </div>
-                        <div class="hero-actions">
-                            <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Academic Info / Education Widget -->
-                <section class="bento-card stats-widget">
-                    <div class="card-inner">
-                        <div>
-                            <span class="eyebrow">// EDUCATION & QUANTUM</span>
-                            
-                            <!-- University Entry with Logo -->
-                            <div class="edu-item-container">
-                                <div class="edu-logo-box">
-                                    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-                                        <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"/>
-                                    </svg>
-                                </div>
-                                <div class="edu-info-box">
-                                    <h3>Manipal University Jaipur</h3>
-                                    <p class="card-desc" style="margin-bottom: 0;">B.Tech in Computer Science & Engineering (2024 - 2028)</p>
-                                </div>
-                            </div>
-                            
-                            <!-- School Entry with Logo -->
-                            <div class="school-edu-details">
-                                <div class="school-item-container">
-                                    <div class="school-logo-box">
-                                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
-                                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
-                                        </svg>
-                                    </div>
-                                    <div class="edu-info-box">
-                                        <h4>St. Dominic Savio College</h4>
-                                        <p class="card-desc" style="font-size: 0.8rem; line-height: 1.5; color: var(--text-slate); margin-bottom: 0;">
-                                            Class X (ICSE): <strong style="color: var(--glow-teal);">94%</strong> <br>
-                                            Class XII (ISC): <strong style="color: var(--glow-blue);">82%</strong>
-                                        </p>
-                                    </div>
-                                </div>
-                            </div>
-                            
-                            <div class="stats-grid">
-                                <div class="stat-item">
-                                    <span class="stat-number" data-target="8.7">8.7</span>
-                                    <span class="stat-label">CGPA</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-number" data-target="2">2</span>
-                                    <span class="stat-label">Projects Deployed</span>
-                                </div>
-                                <div class="stat-item">
-                                    <span class="stat-number" data-target="5">5+</span>
-                                    <span class="stat-label">Projects Building</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Projects Widget -->
-                <section class="bento-card projects-widget" id="projects-sec">
-                    <div class="card-inner">
-                        <div>
-                            <span class="eyebrow">// REPOSITORIES</span>
-                            <h3>Featured Projects</h3>
-                            
-                            <div class="projects-list">
-                                <div class="project-item">
-                                    <div class="project-header">
-                                        <h4>Universal API Security System</h4>
-                                        <span class="project-tag" style="background: rgba(55,118,171,0.15); border-color: #3776ab; color: #3776ab;">Python</span>
-                                    </div>
-                                    <p>A proxy-layer solution designed to monitor and secure API traffic in real time. Made with Python libraries to apply anomaly detection and access controls.</p>
-                                    <div class="project-footer">
-                                        <span class="footer-stat">● Python, Security Shield</span>
-                                    </div>
-                                </div>
-
-                                <div class="project-item" id="task-manager-project">
-                                    <div class="project-header">
-                                        <h4>Smart Task Manager</h4>
-                                        <span class="project-tag">Java</span>
-                                    </div>
-                                    <p>Built a structured task manager to organize and prioritize items using deadline levels and task tracking modules.</p>
-                                    <div class="project-footer">
-                                        <span class="footer-stat">● Java, SQL Database</span>
-                                        <span class="footer-stat" style="color: var(--glow-teal); font-weight: bold; text-transform: uppercase; font-size: 0.72rem; letter-spacing: 0.5px;">Click to explore →</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Technical Skills Widget -->
-                <section class="bento-card skills-widget" id="skills-sec">
-                    <div class="card-inner">
-                        <div>
-                            <span class="eyebrow">// TECHNICAL STACK</span>
-                            <h3>Skill Metrics</h3>
-                            
-                            <div class="skills-matrix">
-                                <div class="skill-bar-container">
-                                    <div class="skill-info">
-                                        <span>Backend APIs & Databases</span>
-                                    </div>
-                                    <div class="skill-track">
-                                        <div class="skill-fill" style="width: 88%; background: var(--glow-teal); box-shadow: 0 0 10px var(--glow-teal);"></div>
-                                    </div>
-                                </div>
-
-                                <div class="skill-bar-container">
-                                    <div class="skill-info">
-                                        <span>Machine Learning (PyTorch)</span>
-                                    </div>
-                                    <div class="skill-track">
-                                        <div class="skill-fill" style="width: 80%; background: var(--glow-blue); box-shadow: 0 0 10px var(--glow-blue);"></div>
-                                    </div>
-                                </div>
-
-                                <div class="skill-bar-container">
-                                    <div class="skill-info">
-                                        <span>Containerization & Messaging</span>
-                                    </div>
-                                    <div class="skill-track">
-                                        <div class="skill-fill" style="width: 75%; background: var(--glow-magenta); box-shadow: 0 0 10px var(--glow-magenta);"></div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="skills-grid-chips">
-                                <span class="skill-chip">C / C++</span>
-                                <span class="skill-chip">Java</span>
-                                <span class="skill-chip">Python</span>
-                                <span class="skill-chip">Spring Boot</span>
-                                <span class="skill-chip">PostgreSQL</span>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- Experience Timeline -->
-                <section class="bento-card experience-widget">
-                    <div class="card-inner">
-                        <div>
-                            <span class="eyebrow">// EXPERIENCE LOG</span>
-                            <h3>Tata Motors</h3>
-                            <p class="role-title">Backend Engineering Intern | Lucknow (On-site) | May 2026 - Ongoing</p>
-                            
-                            <div class="timeline">
-                                <div class="timeline-event">
-                                    <span class="event-date">Secure Workflow Management</span>
-                                    <p>Developed a secure backend system using Spring Boot and PostgreSQL for managing industrial machine maintenance workflows.</p>
-                                </div>
-                                <div class="timeline-event">
-                                    <span class="event-date">Database Operations</span>
-                                    <p>Participated in backend planning, normalization decisions, and API security implementations.</p>
-                                </div>
-                                <div class="timeline-event">
-                                    <span class="event-date">Access Control</span>
-                                    <p>Implemented JWT-based authentication and role-based authorization filters.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- GLORIFIED CREDENTIALS WIDGET -->
-                <section class="bento-card credentials-widget" id="certs-sec">
-                    <div class="card-inner">
-                        <div>
-                            <span class="eyebrow">// SECURITY & COMPILER VERIFIED</span>
-                            <h3>Credentials & Badges</h3>
-                            
-                            <div class="glorified-certs-grid">
-                                <div class="glorified-cert-card" style="--cert-border: var(--glow-teal);">
-                                    <div class="cert-icon-badge">★</div>
-                                    <div class="cert-body">
-                                        <h5>Dean's List</h5>
-                                        <p>Academic Excellence (Sem I & II) • Manipal</p>
-                                    </div>
-                                </div>
-
-                                <div class="glorified-cert-card" style="--cert-border: var(--glow-blue);">
-                                    <div class="cert-icon-badge">🤖</div>
-                                    <div class="cert-body">
-                                        <h5>Machine Learning</h5>
-                                        <p>Stanford / Coursera • Andrew Ng</p>
-                                    </div>
-                                </div>
-
-                                <div class="glorified-cert-card" style="--cert-border: var(--glow-magenta);">
-                                    <div class="cert-icon-badge">📐</div>
-                                    <div class="cert-body">
-                                        <h5>Algorithms (NPTEL)</h5>
-                                        <p>Design & Analysis of Algorithms</p>
-                                    </div>
-                                </div>
-
-                                <div class="glorified-cert-card" style="--cert-border: var(--glow-blue);">
-                                    <div class="cert-icon-badge">☕</div>
-                                    <div class="cert-body">
-                                        <h5>DSA Java (NPTEL)</h5>
-                                        <p>Data Structures & Algorithms</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- COMPREHENSIVE SKILLSET INVENTORY WIDGET -->
-                <section class="bento-card skills-inventory-widget" id="full-skills-sec">
-                    <div class="card-inner">
-                        <div>
-                            <span class="eyebrow">// COMPREHENSIVE TOOLKIT</span>
-                            <h3>Developer Ecosystem</h3>
-                            <div class="skills-icons-grid">
-                                
-                                <div class="icon-box" style="--tag-color: #00599c;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" class="skill-icon-img">
-                                    <span>C++</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #ea2d2e;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" class="skill-icon-img">
-                                    <span>Java</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #3776ab;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" class="skill-icon-img">
-                                    <span>Python</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #6db33f;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" class="skill-icon-img">
-                                    <span>Spring Boot</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #6db33f;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Security" class="skill-icon-img">
-                                    <span>Spring Security</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #336791;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" class="skill-icon-img">
-                                    <span>PostgreSQL</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #d92b2f;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" class="skill-icon-img">
-                                    <span>Redis</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #47a248;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" class="skill-icon-img">
-                                    <span>MongoDB</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #ffffff;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" alt="Apache Kafka" class="skill-icon-img">
-                                    <span>Apache Kafka</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #2496ed;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" class="skill-icon-img">
-                                    <span>Docker</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #326ce5;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" class="skill-icon-img">
-                                    <span>Kubernetes</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #f05032;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" class="skill-icon-img">
-                                    <span>Git</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #ee4c2c;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" class="skill-icon-img">
-                                    <span>PyTorch</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #4d77cf;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" class="skill-icon-img">
-                                    <span>NumPy</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #150458;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" class="skill-icon-img">
-                                    <span>Pandas</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #f37626;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" class="skill-icon-img">
-                                    <span>Jupyter</span>
-                                </div>
-
-                                <div class="icon-box" style="--tag-color: #009688;">
-                                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" class="skill-icon-img">
-                                    <span>FastAPI</span>
-                                </div>
-
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- CONTACT INFO WIDGET (FULL WIDTH ABOVE CONTACT FORM) -->
-                <section class="bento-card contact-info-widget" id="contact-info">
-                    <div class="card-inner">
-                        <div>
-                            <span class="eyebrow">// DIRECT CHANNELS</span>
-                            <h3>Connect Workspace</h3>
-                            <p class="card-desc" style="margin-bottom: 1.2rem;">Reach out directly via email, phone, or connect with my professional networks.</p>
-                            
-                            <div class="contact-channels-grid">
-                                <a href="mailto:princesharma0816@gmail.com" class="contact-link email-link">
-                                    <span class="contact-icon">
-                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
-                                            <polyline points="22,6 12,13 2,6"/>
-                                        </svg>
-                                    </span> princesharma0816@gmail.com
-                                </a>
-                                <a href="tel:8707649551" class="contact-link phone-link">
-                                    <span class="contact-icon">
-                                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-                                        </svg>
-                                    </span> +91 87076 49551
-                                </a>
-                                
-                                <!-- GitHub Link Container with Hover Card -->
-                                <div class="github-link-container">
-                                    <a href="https://github.com/PrinceSharma1608" target="_blank" class="contact-link github-link">
-                                        <span class="contact-icon">
-                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-                                            </svg>
-                                        </span> GitHub Profile
-                                    </a>
-                                    
-                                    <!-- GitHub Profile Peek Preview Card -->
-                                    <div class="github-peek-card">
-                                        <div class="peek-header">
-                                            <div class="peek-avatar">PS</div>
-                                            <div class="peek-user-info">
-                                                <h5>Prince Sharma</h5>
-                                                <span>@PrinceSharma1608</span>
-                                            </div>
-                                        </div>
-                                        <p class="peek-bio">Actively building machine learning models and secure Spring Boot APIs.</p>
-                                        <div class="peek-stats">
-                                            <div class="peek-stat-item">
-                                                <span class="stat-count">24</span>
-                                                <span class="stat-name">repos</span>
-                                            </div>
-                                            <div class="peek-stat-item">
-                                                <span class="stat-count">--</span>
-                                                <span class="stat-name">followers</span>
-                                            </div>
-                                        </div>
-                                        <div class="peek-footer">
-                                            <span class="peek-status-dot"></span> github_verified_active
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <!-- LinkedIn Link Container with Hover Card -->
-                                <div class="linkedin-link-container">
-                                    <a href="https://linkedin.com/in/princesharma16" target="_blank" class="contact-link linkedin-link">
-                                        <span class="contact-icon">
-                                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-                                            </svg>
-                                        </span> LinkedIn Profile
-                                    </a>
-                                    
-                                    <!-- LinkedIn Profile Peek Preview Card -->
-                                    <div class="linkedin-peek-card">
-                                        <div class="peek-header">
-                                            <div class="peek-avatar"><img src="linkedin_dp.jpg" alt="Prince Sharma"></div>
-                                            <div class="peek-user-info">
-                                                <h5>Prince Sharma</h5>
-                                                <span>@princesharma16</span>
-                                            </div>
-                                        </div>
-                                        <p class="peek-bio">CS Undergrad at Manipal University | Backend Intern at Tata Motors | Spring Boot & Machine Learning Developer</p>
-                                        <div class="peek-stats">
-                                            <div class="peek-stat-item">
-                                                <span class="stat-count">500+</span>
-                                                <span class="stat-name">connections</span>
-                                            </div>
-                                            <div class="peek-stat-item">
-                                                <span class="stat-count">1</span>
-                                                <span class="stat-name">internship</span>
-                                            </div>
-                                        </div>
-                                        <div class="peek-footer">
-                                            <span class="peek-status-dot" style="background-color: var(--glow-blue); box-shadow: 0 0 6px var(--glow-blue);"></span> linkedin_verified_active
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <!-- CONTACT WIDGET (FULL WIDTH BELOW SKILLS) -->
-                <section class="bento-card contact-widget" id="contact">
-                    <div class="card-inner">
-                        <div>
-                            <span class="eyebrow">// SECURE CONTACT LINK</span>
-                            <h3>Transmit Message</h3>
-                            <form class="simple-contact-form" id="contact-form" action="https://formspree.io/f/xqejjonj" method="POST">
-                                <div class="form-group">
-                                    <label for="visitor-name" class="form-label">Name</label>
-                                    <input type="text" id="visitor-name" name="name" class="form-input" placeholder="Your Name" required autocomplete="off">
-                                </div>
-                                <div class="form-group">
-                                    <label for="visitor-email" class="form-label">Email Address</label>
-                                    <input type="email" id="visitor-email" name="email" class="form-input" placeholder="you@example.com" required autocomplete="off">
-                                </div>
-                                <div class="form-group">
-                                    <label for="visitor-msg" class="form-label">Message</label>
-                                    <textarea id="visitor-msg" name="message" class="form-textarea" placeholder="How can I help you?" required autocomplete="off"></textarea>
-                                </div>
-                                <button type="submit" class="btn btn-primary form-submit-btn">Send Message</button>
-                            </form>
-                            <div class="form-status-msg" id="form-output" style="display:none;"></div>
-                        </div>
-                    </div>
-                </section>
-
-            </div>
-
-            <!-- Footer -->
-            <footer class="main-footer">
-                <p>&copy; 2026 Prince Sharma. Designed by Prince, built by AI.</p>
-            </footer>
-        </div>
+      <div class="header-actions">
+        <a href="#contact" class="btn-contact" data-open-contact>Contact</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <script src="app.js"></script>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#work" class="mobile-link">Work</a>
+      <a href="#experience" class="mobile-link">Experience</a>
+      <a href="#contact" class="mobile-link mobile-cta" data-open-contact>Contact</a>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section — Faithful Layout, Full-Color Upright Portrait -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <!-- Floating Skill Pills: Left Arc -->
+      <div class="skill-arc skill-arc-left" aria-label="Backend engineering skills">
+        <button type="button" class="skill-pill pill-left-1" data-filter="Backend">
+          Spring Boot
+        </button>
+        <button type="button" class="skill-pill pill-left-2" data-filter="Full-Stack">
+          Java &amp; C++
+        </button>
+        <button type="button" class="skill-pill pill-left-3" data-filter="Backend">
+          PostgreSQL
+        </button>
+      </div>
+
+      <!-- Floating Skill Pills: Right Arc -->
+      <div class="skill-arc skill-arc-right" aria-label="AI and cloud skills">
+        <button type="button" class="skill-pill pill-right-1" data-filter="AI & ML">
+          Python &amp; ML
+        </button>
+        <button type="button" class="skill-pill pill-right-2" data-filter="Full-Stack">
+          TypeScript
+        </button>
+        <button type="button" class="skill-pill pill-right-3" data-filter="Backend">
+          Docker &amp; K8s
+        </button>
+      </div>
+
+      <!-- Layer 1: Giant Background Role Word -->
+      <div class="hero-bg-word-wrap" aria-hidden="true">
+        <p class="hero-bg-word">ENGINEER</p>
+      </div>
+
+      <!-- Layer 2: Centered Full-Color Upright Cutout Portrait -->
+      <div class="hero-portrait-wrap">
+        <img
+          src="assets/portrait.png"
+          alt="Full-color portrait of Prince Sharma"
+          class="hero-portrait"
+          width="726"
+          height="679"
+          decoding="async"
+        />
+      </div>
+
+      <!-- Subtle gallery fade scrim at bottom chest so name stays razor sharp over dark jacket -->
+      <div class="hero-bottom-scrim" aria-hidden="true"></div>
+
+      <!-- Layer 3 & 4: Foreground Gradient Name + Floating Tilted Pills -->
+      <div class="hero-foreground">
+        <div class="hero-name-stage">
+          <span class="floating-note note-left">Hello, my name is</span>
+          <span class="floating-note note-right">Let's work together!</span>
+          <h1 class="hero-name">Prince Sharma</h1>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. ABOUT ME -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-head section-head-about">
+          <div>
+            <p class="section-eyebrow">About Me</p>
+            <h2 class="section-title about-heading">
+              Hey, I’m Prince — I like building things that actually hold up in the real world.
+            </h2>
+          </div>
+          <a
+            href="Resume_GMSH.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-resume"
+          >
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+              <polyline points="14 2 14 8 20 8"/>
+              <line x1="16" y1="13" x2="8" y2="13"/>
+              <line x1="16" y1="17" x2="8" y2="17"/>
+            </svg>
+            See Resume
+          </a>
+        </div>
+
+        <div class="about-body">
+          <p class="about-copy">
+            I’m a Computer Science student at Manipal University Jaipur who gets genuinely
+            excited about turning messy ideas into clean, dependable software. Most days
+            you’ll find me architecting Spring Boot APIs, modeling data in PostgreSQL,
+            experimenting with Python and machine learning, or staying up a bit too late
+            polishing a side project until every detail clicks.
+          </p>
+          <p class="about-copy">
+            Alongside college (and keeping an <strong>8.80 CGPA</strong> on the Dean’s List
+            three times running), I’m interning at <strong>Tata Motors</strong> as a Backend
+            Engineering Intern—learning what it takes to ship secure, production-grade
+            software people rely on every day.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="stat-num">18+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">5</span>
+              <span class="stat-label">Enterprise-Grade Softwares</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">8.80</span>
+              <span class="stat-label">CGPA · 3× Dean’s List</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. WORK: LIVE GITHUB PROJECTS + TECH STACK WITH ORIGINAL ICONS -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Fetched Live from GitHub</p>
+            <h2 class="section-title">Work</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-chip is-active" data-project-filter="All">All</button>
+            <button type="button" class="filter-chip" data-project-filter="Full-Stack">Full-Stack</button>
+            <button type="button" class="filter-chip" data-project-filter="Backend">Backend</button>
+            <button type="button" class="filter-chip" data-project-filter="AI & ML">AI &amp; ML</button>
+            <button type="button" class="filter-chip" data-project-filter="Mobile">Mobile</button>
+          </div>
+        </div>
+
+        <p class="projects-status" id="projectsStatus" aria-live="polite">
+          Loading completed repositories from @PrinceSharma1608…
+        </p>
+
+        <div class="work-grid" id="workGrid"></div>
+
+        <div class="work-more">
+          <a
+            href="https://github.com/PrinceSharma1608?tab=repositories"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-outline"
+          >
+            Browse full profile on GitHub ↗
+          </a>
+        </div>
+
+        <!-- Tech Stack with Original Colored Brand Icons -->
+        <div class="stack-section" id="stack">
+          <div class="stack-head">
+            <p class="section-eyebrow">Tools &amp; Technologies</p>
+            <h3 class="stack-title">Tech Stack</h3>
+          </div>
+
+          <div class="tech-icons-grid">
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" loading="lazy" />
+              <span>C</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" loading="lazy" />
+              <span>C++</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" loading="lazy" />
+              <span>Java</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" loading="lazy" />
+              <span>Python</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" loading="lazy" />
+              <span>TypeScript</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy" />
+              <span>JavaScript</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" loading="lazy" />
+              <span>Kotlin</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" loading="lazy" />
+              <span>Spring Boot</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" loading="lazy" />
+              <span>FastAPI</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" loading="lazy" />
+              <span>React</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy" />
+              <span>Node.js</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy" />
+              <span>PostgreSQL</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" loading="lazy" />
+              <span>Redis</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" loading="lazy" />
+              <span>MongoDB</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" alt="Apache Kafka" loading="lazy" />
+              <span>Kafka</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" loading="lazy" />
+              <span>Docker</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" loading="lazy" />
+              <span>Kubernetes</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" loading="lazy" />
+              <span>PyTorch</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" loading="lazy" />
+              <span>NumPy</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" loading="lazy" />
+              <span>Pandas</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" loading="lazy" />
+              <span>Jupyter</span>
+            </div>
+            <div class="tech-card">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" loading="lazy" />
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EXPERIENCE → EDUCATION → TOP RECOGNITIONS -->
+    <section class="section experience-section" id="experience">
+      <div class="container">
+        <!-- 3A: Work Experience FIRST -->
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow">Career</p>
+            <h2 class="section-title">Work Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline-list">
+          <div class="timeline-row">
+            <span class="tl-date">May 2026 – Present</span>
+            <div class="tl-body">
+              <h3>Tata Motors <span class="tl-role">· Backend Engineering Intern</span></h3>
+              <p>
+                Working on-site in Lucknow building a secure backend platform using Spring Boot
+                and PostgreSQL for industrial machine maintenance workflows. Responsible for
+                database normalization, JWT authentication, role-based authorization filters, and
+                production API security hardening.
+              </p>
+            </div>
+            <span class="tl-tag">On-site · Lucknow</span>
+          </div>
+        </div>
+
+        <!-- 3B: Education SECOND -->
+        <div class="exp-sub-block" id="education">
+          <p class="section-eyebrow">Academic Background</p>
+          <h3 class="sub-section-title">Education</h3>
+
+          <div class="timeline-list">
+            <div class="timeline-row">
+              <span class="tl-date">2024 – 2028</span>
+              <div class="tl-body">
+                <h3>Manipal University Jaipur <span class="tl-role">· B.Tech in Computer Science &amp; Engineering</span></h3>
+                <p>
+                  Current CGPA: <strong>8.80 / 10</strong>. Consistently ranked among top performers
+                  and honored on the <strong>Dean’s List 3 times</strong> for academic excellence.
+                </p>
+              </div>
+              <span class="tl-tag">8.80 CGPA</span>
+            </div>
+
+            <div class="timeline-row">
+              <span class="tl-date">Schooling</span>
+              <div class="tl-body">
+                <h3>St. Dominic Savio College <span class="tl-role">· ICSE &amp; ISC</span></h3>
+                <p>
+                  Class X (ICSE): <strong>94%</strong> &nbsp;·&nbsp; Class XII (ISC): <strong>82%</strong>.
+                </p>
+              </div>
+              <span class="tl-tag">ICSE · ISC</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3C: Top Recognitions THIRD (3× Dean's List spotlight) -->
+        <div class="exp-sub-block" id="recognitions">
+          <p class="section-eyebrow">Honors &amp; Certifications</p>
+          <h3 class="sub-section-title">Top Recognitions</h3>
+
+          <div class="recognition-spotlight">
+            <div class="spotlight-badge" aria-hidden="true">3×</div>
+            <div class="spotlight-content">
+              <span class="spotlight-kicker">Highest Academic Distinction</span>
+              <h4>3× Dean’s List — Manipal University Jaipur</h4>
+              <p>
+                Awarded three consecutive times for academic excellence in Computer Science &amp;
+                Engineering, maintaining an <strong>8.80 CGPA</strong>.
+              </p>
+            </div>
+          </div>
+
+          <div class="creds-grid creds-grid-3">
+            <div class="cred-card">
+              <span class="cred-eyebrow">Stanford · Coursera</span>
+              <h4>Machine Learning</h4>
+              <p>Taught by Andrew Ng — supervised learning, optimization, neural networks &amp; applied modeling.</p>
+            </div>
+            <div class="cred-card">
+              <span class="cred-eyebrow">NPTEL</span>
+              <h4>Design &amp; Analysis of Algorithms</h4>
+              <p>Algorithmic paradigms, graph theory, dynamic programming &amp; complexity analysis.</p>
+            </div>
+            <div class="cred-card">
+              <span class="cred-eyebrow">NPTEL</span>
+              <h4>DSA in Java</h4>
+              <p>Core data structures, trees, hashing, heaps &amp; problem solving implemented in Java.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. CONTACT — GITHUB, LINKEDIN, GMAIL -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="section-eyebrow">Get in touch</p>
+        <h2 class="contact-headline">Let's work together!</h2>
+        <p class="contact-sub">
+          Open to software engineering internships, backend &amp; ML collaborations, or just talking code.
+        </p>
+
+        <div class="social-cards">
+          <a
+            href="https://github.com/PrinceSharma1608"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.6-2.66-.31-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.69.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+            </svg>
+            <div>
+              <strong>GitHub</strong>
+              <span>@PrinceSharma1608</span>
+            </div>
+          </a>
+
+          <a
+            href="https://linkedin.com/in/princesharma16"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-card"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="#0A66C2" aria-hidden="true">
+              <path d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5v-9h3v9zM6.5 8.73A1.75 1.75 0 1 1 6.5 5.23a1.75 1.75 0 0 1 0 3.5zM20 19h-3v-5.6c0-3.37-4-3.11-4 0V19h-3v-9h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/>
+            </svg>
+            <div>
+              <strong>LinkedIn</strong>
+              <span>/in/princesharma16</span>
+            </div>
+          </a>
+
+          <button
+            type="button"
+            class="social-card"
+            id="copyEmailBtn"
+            data-email="princesharma0816@gmail.com"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="3" stroke="#EA4335" stroke-width="2"/>
+              <path d="M2 7l10 7 10-7" stroke="#EA4335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <div>
+              <strong>Gmail</strong>
+              <span>princesharma0816@gmail.com</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="contact-actions">
+          <button type="button" class="btn-contact btn-contact-lg" data-open-contact>
+            Send a direct message
+          </button>
+          <a href="mailto:princesharma0816@gmail.com" class="btn-outline">
+            Open mail app
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="brand">Cartera</span>
+      <span class="footer-signature">My midnight runs on Algorithms</span>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="https://github.com/PrinceSharma1608" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Contact Modal (connected to Prince's Formspree endpoint) -->
+  <div class="modal-backdrop" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close contact dialog">×</button>
+      <p class="section-eyebrow">princesharma.me</p>
+      <h2 id="modalTitle" class="modal-title">Send a message</h2>
+      <form
+        id="contactForm"
+        class="contact-form"
+        action="https://formspree.io/f/xqejjonj"
+        method="POST"
+      >
+        <label class="field">
+          <span>Your name</span>
+          <input type="text" name="name" placeholder="Your name" required autocomplete="name" />
+        </label>
+        <label class="field">
+          <span>Email address</span>
+          <input type="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+        </label>
+        <label class="field">
+          <span>Message</span>
+          <textarea name="message" rows="4" placeholder="Tell me about the role, project, or idea..." required></textarea>
+        </label>
+        <button type="submit" class="btn-contact btn-contact-lg btn-full" id="contactSubmitBtn">
+          Send message
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Subtle Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
