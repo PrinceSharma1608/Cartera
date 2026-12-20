@@ -1109,7 +1109,7 @@ img {
   justify-content: center;
 }
 
-/* Tech Stack Grid with Original Brand Icons */
+/* Categorized Tech Stack with Original Brand Icons */
 .stack-section {
   margin-top: clamp(4rem, 7vw, 5.5rem);
   padding-top: clamp(3rem, 5vw, 4rem);
@@ -1126,19 +1126,43 @@ img {
   letter-spacing: -0.035em;
 }
 
-.tech-icons-grid {
+.stack-groups {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+}
+
+.stack-group {
   display: grid;
-  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-columns: 230px minmax(0, 1fr);
+  align-items: center;
+  gap: 1rem 2rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.stack-group-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+.tech-icons-grid {
+  display: flex;
+  flex-wrap: wrap;
   gap: 0.72rem;
 }
 
 .tech-card {
+  width: 102px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.62rem;
-  padding: 1.15rem 0.65rem;
+  gap: 0.56rem;
+  padding: 0.95rem 0.65rem;
   border-radius: 16px;
   background-color: var(--bg-elevated);
   border: 1px solid var(--border);
@@ -1821,8 +1845,8 @@ img {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .tech-icons-grid {
-    grid-template-columns: repeat(auto-fill, minmax(98px, 1fr));
+  .tech-card {
+    width: 96px;
   }
 
   .creds-grid-2 {
@@ -1915,6 +1939,11 @@ img {
     top: -28px;
     right: 0;
     font-size: 0.72rem;
+  }
+
+  .stack-group {
+    grid-template-columns: 1fr;
+    gap: 0.85rem;
   }
 
   .projects-showcase {
