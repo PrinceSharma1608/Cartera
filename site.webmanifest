@@ -4,8 +4,8 @@
   "description": "Personal portfolio of Prince Sharma (princesharma.me), Software & ML Engineer at Manipal University Jaipur.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#eeeadf",
-  "theme_color": "#eeeadf",
+  "background_color": "#e9eae9",
+  "theme_color": "#e9eae9",
   "icons": [
     {
       "src": "assets/logo.svg?v=2",

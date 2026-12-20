@@ -105,6 +105,53 @@
     });
   }
 
+  // Pointer-reactive background shade: #e9eae9 at center, subtly darker toward edges
+  if (!prefersReducedMotion && window.matchMedia('(pointer: fine)').matches) {
+    const CENTER_RGB = [233, 234, 233]; // #e9eae9 (original template color)
+    const EDGE_RGB = [215, 216, 215];   // #d7d8d7 (subtle shade darker outward)
+    let targetDist = 0;
+    let currentDist = 0;
+    let bgRafId = null;
+
+    function tickBg() {
+      currentDist += (targetDist - currentDist) * 0.08;
+      if (Math.abs(targetDist - currentDist) <= 0.002) {
+        currentDist = targetDist;
+      }
+      const r = Math.round(CENTER_RGB[0] + (EDGE_RGB[0] - CENTER_RGB[0]) * currentDist);
+      const g = Math.round(CENTER_RGB[1] + (EDGE_RGB[1] - CENTER_RGB[1]) * currentDist);
+      const b = Math.round(CENTER_RGB[2] + (EDGE_RGB[2] - CENTER_RGB[2]) * currentDist);
+      document.documentElement.style.setProperty('--bg-r', String(r));
+      document.documentElement.style.setProperty('--bg-g', String(g));
+      document.documentElement.style.setProperty('--bg-b', String(b));
+      if (currentDist !== targetDist) {
+        bgRafId = requestAnimationFrame(tickBg);
+      } else {
+        bgRafId = null;
+      }
+    }
+
+    const requestBgTick = () => {
+      if (bgRafId === null) bgRafId = requestAnimationFrame(tickBg);
+    };
+
+    window.addEventListener(
+      'pointermove',
+      (e) => {
+        const nx = (e.clientX / window.innerWidth - 0.5) * 2;
+        const ny = (e.clientY / window.innerHeight - 0.5) * 2;
+        targetDist = Math.min(1, Math.hypot(nx, ny));
+        requestBgTick();
+      },
+      { passive: true }
+    );
+
+    document.documentElement.addEventListener('pointerleave', () => {
+      targetDist = 0;
+      requestBgTick();
+    });
+  }
+
   // ============================================================
   // GitHub Live Project Fetcher (all complete non-fork repos)
   // ============================================================
