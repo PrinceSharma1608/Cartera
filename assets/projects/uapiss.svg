@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-label="Universal API Security System proxy architecture preview">
+  <rect width="800" height="460" fill="#e4e5e4"/>
+  <rect x="48" y="38" width="704" height="384" rx="18" fill="#f6f6f5" stroke="#c8c9c8" stroke-width="1.5"/>
+  <line x1="48" y1="84" x2="752" y2="84" stroke="#dddddd" stroke-width="1.5"/>
+  <text x="72" y="66" font-family="Inter,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#111111" letter-spacing="-0.02em">UAPISS · Universal API Security System</text>
+  <rect x="614" y="51" width="118" height="22" rx="11" fill="#171717"/>
+  <text x="673" y="65.5" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="500" fill="#ffffff" text-anchor="middle">Proxy Active</text>
+  <!-- Flow Diagram -->
+  <g stroke="#9b9c9b" stroke-width="1.8" stroke-dasharray="5 5" fill="none">
+    <path d="M234 198 L302 198"/>
+    <path d="M498 198 L566 198"/>
+  </g>
+  <!-- Clients -->
+  <rect x="78" y="138" width="156" height="120" rx="14" fill="#efefef" stroke="#d5d5d5"/>
+  <text x="156" y="166" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#5a5a5a" text-anchor="middle" letter-spacing="0.06em">INBOUND</text>
+  <rect x="102" y="182" width="108" height="20" rx="10" fill="#ffffff" stroke="#dadada"/>
+  <text x="156" y="195.5" font-family="Inter,system-ui,sans-serif" font-size="9" font-weight="600" fill="#222222" text-anchor="middle">GET /api/v1/users</text>
+  <rect x="102" y="212" width="108" height="20" rx="10" fill="#fae5e3"/>
+  <text x="156" y="225.5" font-family="Inter,system-ui,sans-serif" font-size="9" font-weight="600" fill="#b93226" text-anchor="middle">BURST 429 BLOCK</text>
+  <!-- Shield Gateway -->
+  <rect x="302" y="114" width="196" height="168" rx="18" fill="#171717"/>
+  <path d="M400 138 L424 148 V170 C424 186 413 198 400 204 C387 198 376 186 376 170 V148 Z" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M391 170 L398 177 L410 163" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="232" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" fill="#ffffff" text-anchor="middle">Security Proxy</text>
+  <text x="400" y="252" font-family="Inter,system-ui,sans-serif" font-size="9.5" fill="#b0b0b0" text-anchor="middle">Anomaly · Auth · Rate Limit</text>
+  <!-- Upstream -->
+  <rect x="566" y="138" width="156" height="120" rx="14" fill="#ffffff" stroke="#d5d5d5"/>
+  <text x="644" y="166" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#5a5a5a" text-anchor="middle" letter-spacing="0.06em">UPSTREAM</text>
+  <circle cx="600" cy="196" r="5" fill="#1b7f46"/>
+  <text x="614" y="200" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="600" fill="#111111">API Cluster</text>
+  <circle cx="600" cy="224" r="5" fill="#1b7f46"/>
+  <text x="614" y="228" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="600" fill="#111111">0.9% Dropped</text>
+  <!-- Traffic Sparkline -->
+  <rect x="78" y="304" width="644" height="94" rx="14" fill="#ffffff" stroke="#dadada"/>
+  <text x="102" y="330" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#5a5a5a" letter-spacing="0.06em">REAL-TIME REQUEST STREAM</text>
+  <path d="M102 374 L152 368 L200 370 L248 352 L296 364 L344 338 L392 360 L440 356 L488 346 L536 364 L584 358 L632 342 L696 360" fill="none" stroke="#111111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="344" cy="338" r="5" fill="#d9483b"/>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-label="MUJ Atlantic placement portal preview">
+  <rect width="800" height="460" fill="#e4e5e4"/>
+  <!-- Window -->
+  <rect x="48" y="38" width="704" height="384" rx="18" fill="#f6f6f5" stroke="#c8c9c8" stroke-width="1.5"/>
+  <!-- Top bar -->
+  <line x1="48" y1="84" x2="752" y2="84" stroke="#dddddd" stroke-width="1.5"/>
+  <circle cx="76" cy="61" r="5" fill="#cfcfcf"/>
+  <circle cx="94" cy="61" r="5" fill="#cfcfcf"/>
+  <circle cx="112" cy="61" r="5" fill="#cfcfcf"/>
+  <rect x="270" y="51" width="260" height="20" rx="10" fill="#eaebea"/>
+  <text x="400" y="65" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="500" fill="#6b6b6b" text-anchor="middle">atlantic-red.vercel.app</text>
+  <!-- Sidebar -->
+  <line x1="208" y1="84" x2="208" y2="422" stroke="#e2e2e2" stroke-width="1.5"/>
+  <rect x="70" y="106" width="114" height="14" rx="4" fill="#171717"/>
+  <text x="78" y="117" font-family="Inter,system-ui,sans-serif" font-size="8.5" font-weight="700" fill="#ffffff" letter-spacing="0.06em">MUJ ATLANTIC</text>
+  <rect x="70" y="140" width="116" height="28" rx="8" fill="#e8e9e8"/>
+  <circle cx="85" cy="154" r="4" fill="#171717"/>
+  <rect x="97" y="150" width="60" height="8" rx="4" fill="#3a3a3a"/>
+  <circle cx="85" cy="188" r="4" fill="#b8b8b8"/>
+  <rect x="97" y="184" width="54" height="8" rx="4" fill="#b8b8b8"/>
+  <circle cx="85" cy="218" r="4" fill="#b8b8b8"/>
+  <rect x="97" y="214" width="68" height="8" rx="4" fill="#b8b8b8"/>
+  <circle cx="85" cy="248" r="4" fill="#b8b8b8"/>
+  <rect x="97" y="244" width="46" height="8" rx="4" fill="#b8b8b8"/>
+  <rect x="70" y="362" width="116" height="40" rx="10" fill="#efefef" stroke="#dedede"/>
+  <rect x="82" y="374" width="56" height="7" rx="3.5" fill="#4a4a4a"/>
+  <rect x="82" y="387" width="84" height="6" rx="3" fill="#bcbcbc"/>
+  <!-- Main header -->
+  <text x="234" y="122" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="600" fill="#111111" letter-spacing="-0.03em">Placement Drives</text>
+  <rect x="626" y="103" width="98" height="28" rx="14" fill="#111111"/>
+  <text x="675" y="121" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="500" fill="#ffffff" text-anchor="middle">Active Season</text>
+  <!-- KPI Strip -->
+  <rect x="234" y="146" width="154" height="68" rx="12" fill="#efefef" stroke="#dedede"/>
+  <text x="250" y="168" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="500" fill="#6b6b6b">OPEN DRIVES</text>
+  <text x="250" y="198" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="600" fill="#111111" letter-spacing="-0.04em">24</text>
+  <rect x="402" y="146" width="154" height="68" rx="12" fill="#efefef" stroke="#dedede"/>
+  <text x="418" y="168" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="500" fill="#6b6b6b">SHORTLISTED</text>
+  <text x="418" y="198" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="600" fill="#111111" letter-spacing="-0.04em">08</text>
+  <rect x="570" y="146" width="154" height="68" rx="12" fill="#efefef" stroke="#dedede"/>
+  <text x="586" y="168" font-family="Inter,system-ui,sans-serif" font-size="10" font-weight="500" fill="#6b6b6b">UPCOMING OA</text>
+  <text x="586" y="198" font-family="Inter,system-ui,sans-serif" font-size="24" font-weight="600" fill="#111111" letter-spacing="-0.04em">03</text>
+  <!-- Drive Rows -->
+  <rect x="234" y="232" width="490" height="50" rx="12" fill="#ffffff" stroke="#dedede"/>
+  <rect x="250" y="245" width="24" height="24" rx="7" fill="#171717"/>
+  <rect x="286" y="248" width="110" height="8" rx="4" fill="#222222"/>
+  <rect x="286" y="261" width="160" height="6" rx="3" fill="#b4b4b4"/>
+  <rect x="634" y="246" width="74" height="22" rx="11" fill="#e6e7e6"/>
+  <text x="671" y="260.5" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#222222" text-anchor="middle">Eligible</text>
+
+  <rect x="234" y="294" width="490" height="50" rx="12" fill="#ffffff" stroke="#dedede"/>
+  <rect x="250" y="307" width="24" height="24" rx="7" fill="#6f6f6f"/>
+  <rect x="286" y="310" width="96" height="8" rx="4" fill="#222222"/>
+  <rect x="286" y="323" width="142" height="6" rx="3" fill="#b4b4b4"/>
+  <rect x="622" y="308" width="86" height="22" rx="11" fill="#171717"/>
+  <text x="665" y="322.5" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#ffffff" text-anchor="middle">Shortlisted</text>
+
+  <rect x="234" y="356" width="490" height="50" rx="12" fill="#ffffff" stroke="#dedede"/>
+  <rect x="250" y="369" width="24" height="24" rx="7" fill="#a8a8a8"/>
+  <rect x="286" y="372" width="128" height="8" rx="4" fill="#222222"/>
+  <rect x="286" y="385" width="120" height="6" rx="3" fill="#b4b4b4"/>
+  <rect x="634" y="370" width="74" height="22" rx="11" fill="#e6e7e6"/>
+  <text x="671" y="384.5" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#222222" text-anchor="middle">OA Ready</text>
+</svg>

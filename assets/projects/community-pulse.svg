@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460" role="img" aria-label="CommunityPulse crisis coordination command center preview">
+  <rect width="800" height="460" fill="#e4e5e4"/>
+  <rect x="48" y="38" width="704" height="384" rx="18" fill="#f6f6f5" stroke="#c8c9c8" stroke-width="1.5"/>
+  <!-- Header -->
+  <line x1="48" y1="84" x2="752" y2="84" stroke="#dddddd" stroke-width="1.5"/>
+  <circle cx="76" cy="61" r="5" fill="#171717"/>
+  <text x="90" y="65" font-family="Inter,system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#111111" letter-spacing="-0.02em">CommunityPulse · Command Center</text>
+  <rect x="598" y="50" width="132" height="22" rx="11" fill="#171717"/>
+  <text x="664" y="64.5" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="500" fill="#ffffff" text-anchor="middle">Gemini 2.0 Flash</text>
+  <!-- Map Canvas -->
+  <rect x="68" y="102" width="444" height="300" rx="14" fill="#eaebea" stroke="#d5d6d5"/>
+  <!-- Subtle map grid roads -->
+  <g stroke="#d7d8d7" stroke-width="1.2" fill="none">
+    <path d="M68 170 L512 152"/>
+    <path d="M68 250 L512 274"/>
+    <path d="M68 332 L512 318"/>
+    <path d="M168 102 L148 402"/>
+    <path d="M294 102 L316 402"/>
+    <path d="M418 102 L396 402"/>
+  </g>
+  <!-- Heatmap pulse rings -->
+  <circle cx="242" cy="222" r="78" fill="#111111" fill-opacity="0.06"/>
+  <circle cx="242" cy="222" r="48" fill="#111111" fill-opacity="0.09"/>
+  <circle cx="242" cy="222" r="22" fill="#d9483b" fill-opacity="0.22"/>
+  <circle cx="242" cy="222" r="7" fill="#d9483b"/>
+  <circle cx="388" cy="296" r="52" fill="#111111" fill-opacity="0.05"/>
+  <circle cx="388" cy="296" r="26" fill="#d9483b" fill-opacity="0.16"/>
+  <circle cx="388" cy="296" r="5.5" fill="#171717"/>
+  <circle cx="152" cy="316" r="30" fill="#111111" fill-opacity="0.07"/>
+  <circle cx="152" cy="316" r="4.5" fill="#171717"/>
+  <!-- Map label pill -->
+  <rect x="86" y="118" width="118" height="24" rx="12" fill="#ffffff" stroke="#d5d6d5"/>
+  <circle cx="101" cy="130" r="3.5" fill="#d9483b"/>
+  <text x="112" y="133.5" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#111111">Live Leaflet Map</text>
+  <!-- Right Incident Feed -->
+  <text x="532" y="118" font-family="Inter,system-ui,sans-serif" font-size="10.5" font-weight="600" fill="#5a5a5a" letter-spacing="0.06em">INCIDENT TRIAGE</text>
+  <rect x="532" y="132" width="198" height="76" rx="12" fill="#ffffff" stroke="#dadada"/>
+  <rect x="546" y="146" width="54" height="17" rx="8.5" fill="#fae5e3"/>
+  <text x="573" y="157.5" font-family="Inter,system-ui,sans-serif" font-size="8.5" font-weight="700" fill="#b93226" text-anchor="middle">HIGH</text>
+  <rect x="546" y="172" width="144" height="7.5" rx="3.75" fill="#222222"/>
+  <rect x="546" y="186" width="112" height="6" rx="3" fill="#b5b5b5"/>
+
+  <rect x="532" y="220" width="198" height="76" rx="12" fill="#ffffff" stroke="#dadada"/>
+  <rect x="546" y="234" width="64" height="17" rx="8.5" fill="#e8e9e8"/>
+  <text x="578" y="245.5" font-family="Inter,system-ui,sans-serif" font-size="8.5" font-weight="700" fill="#333333" text-anchor="middle">VERIFIED</text>
+  <rect x="546" y="260" width="132" height="7.5" rx="3.75" fill="#222222"/>
+  <rect x="546" y="274" width="152" height="6" rx="3" fill="#b5b5b5"/>
+
+  <rect x="532" y="308" width="198" height="94" rx="12" fill="#171717"/>
+  <text x="548" y="330" font-family="Inter,system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#a8a8a8" letter-spacing="0.06em">AI SUMMARY</text>
+  <rect x="548" y="344" width="160" height="6" rx="3" fill="#f1f1f1"/>
+  <rect x="548" y="358" width="140" height="6" rx="3" fill="#9a9a9a"/>
+  <rect x="548" y="372" width="108" height="6" rx="3" fill="#707070"/>
+</svg>

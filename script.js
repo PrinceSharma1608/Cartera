@@ -8,38 +8,37 @@
   const closeModalBtn = document.getElementById('closeModalBtn');
   const contactForm = document.getElementById('contactForm');
   const copyEmailBtn = document.getElementById('copyEmailBtn');
+  const instaBtn = document.getElementById('instaBtn');
+  const leetcodeBtn = document.getElementById('leetcodeBtn');
   const footerLocation = document.getElementById('footerLocation');
   const toastEl = document.getElementById('toast');
-  const workGrid = document.getElementById('workGrid');
+  const projectsList = document.getElementById('projectsList');
+  const projectNestedCard = document.getElementById('projectNestedCard');
+  const stageBubblesLeft = document.getElementById('stageBubblesLeft');
+  const stageBubblesRight = document.getElementById('stageBubblesRight');
+  const nestedImage = document.getElementById('nestedImage');
+  const nestedCategory = document.getElementById('nestedCategory');
+  const nestedTitle = document.getElementById('nestedTitle');
+  const nestedDesc = document.getElementById('nestedDesc');
+  const nestedGithub = document.getElementById('nestedGithub');
+  const nestedLive = document.getElementById('nestedLive');
+  const nestedMeta = document.getElementById('nestedMeta');
   const projectsStatus = document.getElementById('projectsStatus');
   const filterChips = document.querySelectorAll('.filter-chip');
 
   let currentFilter = 'All';
+  let allProjects = [];
+  let activeProjectId = '';
   let toastTimer = null;
 
   function showToast(message) {
     if (!toastEl) return;
-    toastEl.dataset.source = '';
     toastEl.textContent = message;
     toastEl.classList.add('is-visible');
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       toastEl.classList.remove('is-visible');
     }, 2800);
-  }
-
-  function showPersistentToast(message, source) {
-    if (!toastEl) return;
-    clearTimeout(toastTimer);
-    toastEl.dataset.source = source;
-    toastEl.textContent = message;
-    toastEl.classList.add('is-visible');
-  }
-
-  function hidePersistentToast(source) {
-    if (!toastEl || toastEl.dataset.source !== source) return;
-    toastEl.classList.remove('is-visible');
-    toastEl.dataset.source = '';
   }
 
   // Frosted header on scroll
@@ -153,144 +152,139 @@
   }
 
   // ============================================================
-  // GitHub Live Project Fetcher (all complete non-fork repos)
+  // GitHub Live Project Fetcher — 10 Unified Projects
+  // Merges paired frontend + backend repositories into single projects
   // ============================================================
   const GITHUB_USER = 'PrinceSharma1608';
 
-  const REPO_META = {
-    atlantic: {
+  const PROJECT_SPECS = [
+    {
+      id: 'muj-atlantic',
+      repos: ['atlantic'],
+      primaryRepo: 'atlantic',
       title: 'MUJ Atlantic',
       category: 'Full-Stack',
-      summary: 'Manipal University Jaipur’s all-in-one placement portal built in TypeScript.',
+      image: 'assets/projects/muj-atlantic.svg',
+      summary:
+        'Manipal University Jaipur’s all-in-one placement portal built in TypeScript with Python utilities and PostgreSQL storage for drive updates, preparation, and tracking.',
+      stack: ['TypeScript', 'React', 'PostgreSQL', 'Python', 'CSS', 'Vercel'],
       live: 'https://atlantic-red.vercel.app',
-      priority: 1,
     },
-    naturaPulse: {
+    {
+      id: 'community-pulse',
+      repos: ['naturaPulse'],
+      primaryRepo: 'naturaPulse',
       title: 'CommunityPulse',
       category: 'AI & ML',
-      summary: 'Multimodal crisis coordination & emergency response command center powered by Gemini 2.0 Flash and live Leaflet heatmaps.',
-      priority: 2,
+      image: 'assets/projects/community-pulse.svg',
+      summary:
+        'Multimodal crisis coordination and emergency response command center powered by Gemini 2.0 Flash with live Leaflet incident heatmaps and AI triage.',
+      stack: ['Gemini 2.0', 'React', 'TypeScript', 'Node.js', 'Leaflet', 'CSS'],
+      live: '',
     },
-    tradeFoxBx: {
-      title: 'TradeFox Backend',
-      category: 'Backend',
-      summary: 'Java backend service powering the TradeFox trading platform APIs and core workflows.',
-      live: 'https://tradefoxf.vercel.app',
-      priority: 3,
-    },
-    tradefoxF: {
-      title: 'TradeFox Frontend',
+    {
+      id: 'tradefox',
+      repos: ['tradefoxF', 'tradeFoxBx'],
+      primaryRepo: 'tradefoxF',
+      title: 'TradeFox',
       category: 'Full-Stack',
-      summary: 'Live JavaScript web interface for the TradeFox trading platform.',
+      image: 'assets/projects/tradefox.svg',
+      summary:
+        'Full-stack paper trading terminal uniting a Spring Boot & PostgreSQL backend with a Groww-inspired web interface for simulated trading and persistent portfolios.',
+      stack: ['Spring Boot', 'Java', 'PostgreSQL', 'JavaScript', 'HTML & CSS', 'Vercel'],
       live: 'https://tradefoxf.vercel.app',
-      priority: 4,
+      extraRepoLabel: 'Backend repo',
+      extraRepoName: 'tradeFoxBx',
     },
-    aisc: {
+    {
+      id: 'jishu-hozen',
+      repos: ['Jishu', 'Hozen'],
+      primaryRepo: 'Jishu',
+      title: 'Jishu Hozen',
+      category: 'Full-Stack',
+      image: 'assets/projects/jishu-hozen.svg',
+      summary:
+        'Tata Motors Lucknow autonomous maintenance portal uniting the Java Spring Boot backend (Hozen) with a responsive React & Vite floor dashboard (Jishu).',
+      stack: ['Spring Boot', 'Java', 'React', 'Vite', 'JavaScript', 'Vercel'],
+      live: 'https://laung-five.vercel.app',
+      extraRepoLabel: 'Backend repo',
+      extraRepoName: 'Hozen',
+    },
+    {
+      id: 'chess-arena',
+      repos: ['aisc'],
+      primaryRepo: 'aisc',
       title: 'Chess Arena',
       category: 'AI & ML',
-      summary: 'Pygame desktop chess arena with Stockfish integration and a custom Minimax search visualizer.',
-      priority: 5,
+      image: 'assets/projects/chess-arena.svg',
+      summary:
+        'Desktop chess arena built with Pygame, python-chess, and bundled Stockfish featuring Easy, Medium, and Hard depth modes alongside a Minimax search visualizer.',
+      stack: ['Python', 'Pygame', 'Stockfish', 'python-chess', 'Minimax', 'Search AI'],
+      live: '',
     },
-    aurum: {
+    {
+      id: 'aurum',
+      repos: ['aurum'],
+      primaryRepo: 'aurum',
       title: 'Aurum',
       category: 'AI & ML',
-      summary: 'Predictive analytics Streamlit app estimating used device prices from trained regression notebooks.',
-      priority: 6,
+      image: 'assets/projects/aurum.svg',
+      summary:
+        'Predictive analytics Streamlit application estimating used smartphone prices from regression models trained and evaluated inside Jupyter notebooks.',
+      stack: ['Python', 'Streamlit', 'Jupyter', 'Regression', 'Pandas', 'Scikit-Learn'],
+      live: '',
     },
-    UAPISS: {
-      title: 'Universal API Security',
+    {
+      id: 'uapiss',
+      repos: ['UAPISS'],
+      primaryRepo: 'UAPISS',
+      title: 'UAPISS',
       category: 'Backend',
-      summary: 'Proxy-layer security system monitoring API traffic in real time with anomaly detection and access controls.',
-      priority: 7,
+      image: 'assets/projects/uapiss.svg',
+      summary:
+        'Universal API Security System — a proxy-layer security gateway monitoring live API traffic with anomaly detection, request inspection, and access controls.',
+      stack: ['Python', 'API Proxy', 'Security', 'Rate Limit', 'Telemetry', 'Auth'],
+      live: '',
     },
-    PrepMate: {
+    {
+      id: 'prepmate',
+      repos: ['PrepMate'],
+      primaryRepo: 'PrepMate',
       title: 'PrepMate',
       category: 'Mobile',
-      summary: 'Native Android study and placement preparation companion app written in Kotlin.',
-      priority: 8,
+      image: 'assets/projects/prepmate.svg',
+      summary:
+        'Native Android companion app written in Kotlin for organizing study roadmaps, daily revision goals, and placement preparation workflows.',
+      stack: ['Kotlin', 'Android', 'Material UI', 'XML', 'Study Tracker', 'Mobile'],
+      live: '',
     },
-    sharetxtB: {
-      title: 'ShareTXT Backend',
-      category: 'Backend',
-      summary: 'Java backend service handling storage and delivery for the ShareTXT web app.',
-      priority: 9,
-    },
-    sharetxtF: {
-      title: 'ShareTXT Frontend',
+    {
+      id: 'sharetxt',
+      repos: ['sharetxtF', 'sharetxtB'],
+      primaryRepo: 'sharetxtF',
+      title: 'ShareTXT',
       category: 'Full-Stack',
-      summary: 'Minimalist web frontend for fast text snippet sharing.',
-      priority: 10,
+      image: 'assets/projects/sharetxt.svg',
+      summary:
+        'Minimalist text-snippet sharing platform uniting a Java backend storage service with a clean, fast browser interface to create, view, and share notes.',
+      stack: ['Java', 'REST API', 'JavaScript', 'HTML', 'CSS', 'Snippets'],
+      live: '',
+      extraRepoLabel: 'Backend repo',
+      extraRepoName: 'sharetxtB',
     },
-    Hozen: {
-      title: 'Hozen (Jishu Hozen)',
-      category: 'Backend',
-      summary: 'Java backend application built for industrial Jishu Hozen maintenance workflows.',
-      priority: 11,
-    },
-    Jishu: {
-      title: 'Jishu Web App',
-      category: 'Full-Stack',
-      summary: 'Deployed JavaScript web companion for Jishu maintenance tracking.',
-      live: 'https://laung-five.vercel.app',
-      priority: 12,
-    },
-    'task-manager': {
+    {
+      id: 'task-manager',
+      repos: ['task-manager'],
+      primaryRepo: 'task-manager',
       title: 'Smart Task Manager',
       category: 'Full-Stack',
-      summary: 'Personal task manager to organize and prioritize daily tasks by deadlines and urgency.',
-      priority: 13,
+      image: 'assets/projects/task-manager.svg',
+      summary:
+        'Lightweight personal task manager designed to organize, filter, and prioritize daily assignments by deadlines and urgency.',
+      stack: ['JavaScript', 'HTML', 'CSS', 'DOM State', 'LocalStorage', 'Productivity'],
+      live: '',
     },
-    Cartera: {
-      title: 'Cartera',
-      category: 'Full-Stack',
-      summary: 'Original personal portfolio site for princesharma.me with bento layout and interactive resume.',
-      priority: 14,
-    },
-    aaluPoori: {
-      title: 'aaluPoori',
-      category: 'Backend',
-      summary: 'Java application project with community star on GitHub.',
-      priority: 15,
-    },
-    forgeTrack: {
-      title: 'ForgeTrack',
-      category: 'Full-Stack',
-      summary: 'Web tracking interface built with HTML, CSS, and clean browser interactions.',
-      priority: 16,
-    },
-    PBL: {
-      title: 'PBL-2 Homepage',
-      category: 'Full-Stack',
-      summary: 'Academic project-based learning (PBL-2) web homepage.',
-      priority: 17,
-    },
-  };
-
-  // Fallback list in case GitHub API is offline or rate-limited
-  const FALLBACK_REPOS = Object.entries(REPO_META).map(([name, meta]) => ({
-    name,
-    description: meta.summary,
-    language:
-      meta.category === 'AI & ML' ? 'Python'
-        : meta.category === 'Mobile' ? 'Kotlin'
-          : meta.category === 'Backend' ? 'Java'
-            : 'TypeScript',
-    stargazers_count: ['aisc', 'Cartera', 'aaluPoori'].includes(name) ? 1 : 0,
-    fork: false,
-    homepage: meta.live || null,
-    html_url: `https://github.com/${GITHUB_USER}/${name}`,
-  }));
-
-  function inferCategory(repo) {
-    const meta = REPO_META[repo.name];
-    if (meta?.category) return meta.category;
-    const lang = (repo.language || '').toLowerCase();
-    const desc = (repo.description || '').toLowerCase();
-    if (lang === 'kotlin' || desc.includes('android') || desc.includes('mobile')) return 'Mobile';
-    if (lang === 'jupyter notebook' || desc.includes('ml') || desc.includes('ai') || desc.includes('predict')) return 'AI & ML';
-    if (lang === 'java' || lang === 'python' || desc.includes('backend') || desc.includes('api')) return 'Backend';
-    return 'Full-Stack';
-  }
+  ];
 
   function escapeHtml(value) {
     return String(value ?? '')
@@ -301,58 +295,169 @@
       .replaceAll("'", '&#39;');
   }
 
-  function renderRepos(repos, sourceLabel) {
-    if (!workGrid) return;
+  function buildUnifiedProjects(rawRepos) {
+    const byName = new Map();
+    if (Array.isArray(rawRepos)) {
+      rawRepos.forEach((r) => {
+        if (r && !r.fork && !r.archived && r.name) {
+          byName.set(r.name, r);
+        }
+      });
+    }
 
-    const complete = repos
-      .filter((r) => !r.fork && !r.archived && r.name !== 'pblPulse')
-      .map((r) => {
-        const meta = REPO_META[r.name] || {};
-        return {
-          name: r.name,
-          title: meta.title || r.name,
-          summary: meta.summary || r.description || 'Completed repository published on GitHub.',
-          language: r.language || 'Code',
-          category: inferCategory(r),
-          live: meta.live || (r.homepage && /^https?:\/\//i.test(r.homepage) ? r.homepage : ''),
-          url: r.html_url || `https://github.com/${GITHUB_USER}/${r.name}`,
-          stars: Number(r.stargazers_count || 0),
-          priority: meta.priority ?? 50,
-        };
-      })
-      .sort((a, b) => a.priority - b.priority || b.stars - a.stars);
+    return PROJECT_SPECS.slice(0, 10).map((spec) => {
+      const matched = spec.repos.map((n) => byName.get(n)).filter(Boolean);
+      const primary = byName.get(spec.primaryRepo) || matched[0] || {};
+      const liveFromApi = matched
+        .map((r) => r.homepage)
+        .find((u) => typeof u === 'string' && /^https?:\/\//i.test(u));
+      const stars = matched.reduce((sum, r) => sum + Number(r.stargazers_count || 0), 0);
 
-    workGrid.innerHTML = complete
+      return {
+        id: spec.id,
+        title: spec.title,
+        category: spec.category,
+        image: spec.image,
+        summary: spec.summary,
+        stack: spec.stack,
+        githubUrl: primary.html_url || `https://github.com/${GITHUB_USER}/${spec.primaryRepo}`,
+        liveUrl: liveFromApi || spec.live || '',
+        extraRepoLabel: spec.extraRepoLabel || '',
+        extraRepoUrl: spec.extraRepoName ? `https://github.com/${GITHUB_USER}/${spec.extraRepoName}` : '',
+        stars,
+        repoCount: spec.repos.length,
+      };
+    });
+  }
+
+  function renderBubbles(container, items) {
+    if (!container) return;
+    container.innerHTML = items
+      .map((label) => `<span class="tech-bubble">${escapeHtml(label)}</span>`)
+      .join('');
+  }
+
+  function selectProject(projectId, animate = true) {
+    const project = allProjects.find((p) => p.id === projectId);
+    if (!project) return;
+    activeProjectId = project.id;
+
+    document.querySelectorAll('.project-list-card').forEach((card) => {
+      const isSelected = card.dataset.projectId === project.id;
+      card.classList.toggle('is-active', isSelected);
+      card.setAttribute('aria-selected', String(isSelected));
+    });
+
+    const applyContent = () => {
+      if (nestedImage) {
+        nestedImage.src = project.image;
+        nestedImage.alt = `${project.title} interface preview`;
+      }
+      if (nestedCategory) nestedCategory.textContent = project.category;
+      if (nestedTitle) nestedTitle.textContent = project.title;
+      if (nestedDesc) nestedDesc.textContent = project.summary;
+      if (nestedGithub) {
+        nestedGithub.href = project.githubUrl;
+        nestedGithub.setAttribute('aria-label', `Open ${project.title} on GitHub`);
+      }
+
+      if (nestedLive) {
+        if (project.liveUrl) {
+          nestedLive.classList.remove('is-disabled');
+          nestedLive.setAttribute('href', project.liveUrl);
+          nestedLive.setAttribute('target', '_blank');
+          nestedLive.setAttribute('rel', 'noopener noreferrer');
+          nestedLive.removeAttribute('aria-disabled');
+          nestedLive.setAttribute('aria-label', `Open ${project.title} live demo`);
+          nestedLive.innerHTML = '<span>Live</span><span class="arrow-glyph" aria-hidden="true">↗</span>';
+        } else {
+          nestedLive.classList.add('is-disabled');
+          nestedLive.removeAttribute('href');
+          nestedLive.removeAttribute('target');
+          nestedLive.removeAttribute('rel');
+          nestedLive.setAttribute('aria-disabled', 'true');
+          nestedLive.setAttribute('aria-label', `${project.title} has no live deployment`);
+          nestedLive.innerHTML = '<span>Local</span><span class="arrow-glyph" aria-hidden="true">↗</span>';
+        }
+      }
+
+      if (nestedMeta) {
+        const parts = [];
+        if (project.repoCount > 1 && project.extraRepoUrl) {
+          parts.push(`<span>Unified frontend &amp; backend</span>`);
+          parts.push(
+            `<a href="${escapeHtml(project.extraRepoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(project.extraRepoLabel)} ↗</a>`
+          );
+        }
+        if (project.stars > 0) {
+          parts.push(`<span>★ ${project.stars}</span>`);
+        }
+        nestedMeta.innerHTML = parts.join('');
+      }
+
+      const leftItems = project.stack.slice(0, 3);
+      const rightItems = project.stack.slice(3, 6);
+      renderBubbles(stageBubblesLeft, leftItems);
+      renderBubbles(stageBubblesRight, rightItems);
+    };
+
+    if (!animate || prefersReducedMotion || !projectNestedCard) {
+      applyContent();
+      return;
+    }
+
+    projectNestedCard.classList.add('is-swapping');
+    setTimeout(() => {
+      applyContent();
+      projectNestedCard.classList.remove('is-swapping');
+    }, 90);
+  }
+
+  function renderProjectList(projects, sourceLabel) {
+    if (!projectsList) return;
+    allProjects = projects;
+
+    projectsList.innerHTML = allProjects
       .map(
-        (repo) => `
-        <article class="repo-card" data-category="${escapeHtml(repo.category)}">
-          <div>
-            <div class="repo-top">
-              <span class="repo-lang">${escapeHtml(repo.language)}</span>
-              ${repo.live ? '<span class="repo-badge-live">Live</span>' : `<span class="repo-lang">${escapeHtml(repo.category)}</span>`}
-            </div>
-            <h3>${escapeHtml(repo.title)}</h3>
-            <p>${escapeHtml(repo.summary)}</p>
-          </div>
-          <div class="repo-bottom">
-            <div class="work-links">
-              ${repo.live ? `<a href="${escapeHtml(repo.live)}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>` : ''}
-              <a href="${escapeHtml(repo.url)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            </div>
-            ${repo.stars > 0 ? `<span class="repo-stars">★ ${repo.stars}</span>` : ''}
-          </div>
-        </article>`
+        (p, idx) => `
+        <button
+          type="button"
+          class="project-list-card${idx === 0 ? ' is-active' : ''}"
+          role="tab"
+          aria-selected="${idx === 0 ? 'true' : 'false'}"
+          data-project-id="${escapeHtml(p.id)}"
+          data-category="${escapeHtml(p.category)}"
+        >
+          <span class="plc-left">
+            <span class="plc-index">${String(idx + 1).padStart(2, '0')}</span>
+            <span class="plc-title">${escapeHtml(p.title)}</span>
+          </span>
+          <span class="plc-arrow" aria-hidden="true">→</span>
+        </button>`
       )
       .join('');
 
+    projectsList.querySelectorAll('.project-list-card').forEach((card) => {
+      const id = card.dataset.projectId || '';
+      card.addEventListener('mouseenter', () => {
+        if (activeProjectId !== id) selectProject(id, true);
+      });
+      card.addEventListener('focus', () => {
+        if (activeProjectId !== id) selectProject(id, true);
+      });
+      card.addEventListener('click', () => {
+        selectProject(id, true);
+      });
+    });
+
     if (projectsStatus) {
-      projectsStatus.textContent = `Showing ${complete.length} completed repositories from @${GITHUB_USER}${sourceLabel}.`;
+      projectsStatus.textContent = `Showing ${allProjects.length} unified projects from @${GITHUB_USER}${sourceLabel} — paired frontend & backend repos merged.`;
     }
 
-    applyFilter(currentFilter);
+    applyFilter(currentFilter, false);
   }
 
-  function applyFilter(category) {
+  function applyFilter(category, animate = true) {
     const valid = ['All', 'Full-Stack', 'Backend', 'AI & ML', 'Mobile'];
     currentFilter = valid.includes(category) ? category : 'All';
 
@@ -360,10 +465,23 @@
       chip.classList.toggle('is-active', chip.dataset.projectFilter === currentFilter);
     });
 
-    document.querySelectorAll('.repo-card').forEach((card) => {
+    let firstVisibleId = '';
+    let activeStillVisible = false;
+
+    document.querySelectorAll('.project-list-card').forEach((card) => {
       const match = currentFilter === 'All' || card.dataset.category === currentFilter;
       card.classList.toggle('is-hidden', !match);
+      if (match) {
+        if (!firstVisibleId) firstVisibleId = card.dataset.projectId || '';
+        if (card.dataset.projectId === activeProjectId) activeStillVisible = true;
+      }
     });
+
+    if (!activeStillVisible && firstVisibleId) {
+      selectProject(firstVisibleId, animate);
+    } else if (activeProjectId) {
+      selectProject(activeProjectId, false);
+    }
   }
 
   filterChips.forEach((chip) => {
@@ -388,9 +506,9 @@
       if (!res.ok) throw new Error(`GitHub API ${res.status}`);
       const data = await res.json();
       if (!Array.isArray(data) || data.length === 0) throw new Error('Empty repo list');
-      renderRepos(data, ' (synced live)');
+      renderProjectList(buildUnifiedProjects(data), ' (synced live)');
     } catch {
-      renderRepos(FALLBACK_REPOS, ' (cached snapshot)');
+      renderProjectList(buildUnifiedProjects([]), ' (cached snapshot)');
     }
   }
 
@@ -478,23 +596,52 @@
     }
   });
 
-  // Footer location hover/focus/tap toast
-  const LOCATION_TOAST = 'Currently residing in Jaipur';
-  footerLocation?.addEventListener('mouseenter', () => {
-    showPersistentToast(LOCATION_TOAST, 'location');
+  // Instagram popup toggle on click (also shows on hover/focus via CSS)
+  function setInstaOpen(open) {
+    if (!instaBtn) return;
+    instaBtn.classList.toggle('is-open', open);
+    instaBtn.setAttribute('aria-expanded', String(open));
+  }
+
+  instaBtn?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setInstaOpen(!instaBtn.classList.contains('is-open'));
   });
-  footerLocation?.addEventListener('mouseleave', () => {
-    hidePersistentToast('location');
-  });
-  footerLocation?.addEventListener('focus', () => {
-    showPersistentToast(LOCATION_TOAST, 'location');
-  });
-  footerLocation?.addEventListener('blur', () => {
-    hidePersistentToast('location');
-  });
-  footerLocation?.addEventListener('click', () => {
-    if (!window.matchMedia('(hover: hover)').matches) {
-      showToast(LOCATION_TOAST);
+
+  document.addEventListener('click', (e) => {
+    if (instaBtn && !instaBtn.contains(e.target)) {
+      setInstaOpen(false);
     }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') setInstaOpen(false);
+  });
+
+  // Temporary notice until LeetCode handle is supplied
+  leetcodeBtn?.addEventListener('click', () => {
+    showToast('LeetCode profile link coming soon.');
+  });
+
+  // Footer location popup toggle on click (also shows on hover/focus via CSS)
+  function setLocationOpen(open) {
+    if (!footerLocation) return;
+    footerLocation.classList.toggle('is-open', open);
+    footerLocation.setAttribute('aria-expanded', String(open));
+  }
+
+  footerLocation?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    setLocationOpen(!footerLocation.classList.contains('is-open'));
+  });
+
+  document.addEventListener('click', (e) => {
+    if (footerLocation && !footerLocation.contains(e.target)) {
+      setLocationOpen(false);
+    }
+  });
+
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') setLocationOpen(false);
   });
 })();

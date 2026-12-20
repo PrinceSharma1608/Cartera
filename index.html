@@ -290,7 +290,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=e9eae9-dynamic" />
+  <link rel="stylesheet" href="styles.css?v=recommendation-v2" />
 </head>
 <body>
   <a href="#about" class="skip-link">Skip to content</a>
@@ -462,13 +462,13 @@
       </div>
     </section>
 
-    <!-- 2. WORK: LIVE GITHUB PROJECTS + TECH STACK WITH ORIGINAL ICONS -->
+    <!-- 2. PROJECTS: 10 UNIFIED GITHUB PROJECTS + SHOWCASE + TECH STACK -->
     <section class="section work-section" id="work">
       <div class="container">
         <div class="section-head">
           <div>
             <p class="section-eyebrow">Fetched Live from GitHub</p>
-            <h2 class="section-title">Work</h2>
+            <h2 class="section-title">Projects</h2>
           </div>
           <div class="filter-bar" role="tablist" aria-label="Filter projects">
             <button type="button" class="filter-chip is-active" data-project-filter="All">All</button>
@@ -480,10 +480,72 @@
         </div>
 
         <p class="projects-status" id="projectsStatus" aria-live="polite">
-          Loading completed repositories from @PrinceSharma1608…
+          Loading unified projects from @PrinceSharma1608…
         </p>
 
-        <div class="work-grid" id="workGrid"></div>
+        <div class="projects-showcase" id="projectsShowcase">
+          <!-- LHS: 10 horizontally stacked project cards (~25% width) -->
+          <div class="projects-list" id="projectsList" role="tablist" aria-label="Project list"></div>
+
+          <!-- RHS: Single outer card containing nested preview card + flanking elliptical tech bubbles -->
+          <div class="project-stage" id="projectStage" aria-live="polite">
+            <div class="stage-bubbles stage-bubbles-left" id="stageBubblesLeft" aria-label="Tech stack"></div>
+
+            <article class="project-nested-card" id="projectNestedCard">
+              <div class="nested-media">
+                <img
+                  id="nestedImage"
+                  src="assets/projects/muj-atlantic.svg"
+                  alt="MUJ Atlantic preview"
+                  width="800"
+                  height="460"
+                  decoding="async"
+                />
+              </div>
+              <div class="nested-body">
+                <div class="nested-head">
+                  <div class="nested-title-wrap">
+                    <span class="repo-lang" id="nestedCategory">Full-Stack</span>
+                    <h3 id="nestedTitle">MUJ Atlantic</h3>
+                  </div>
+                  <div class="nested-arrows" id="nestedArrows">
+                    <a
+                      id="nestedGithub"
+                      class="arrow-btn"
+                      href="https://github.com/PrinceSharma1608/atlantic"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Open GitHub repository"
+                    >
+                      <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.6-2.66-.31-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.69.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+                      </svg>
+                      <span>GitHub</span>
+                      <span class="arrow-glyph" aria-hidden="true">↗</span>
+                    </a>
+                    <a
+                      id="nestedLive"
+                      class="arrow-btn arrow-btn-live"
+                      href="https://atlantic-red.vercel.app"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Open live demo"
+                    >
+                      <span>Live</span>
+                      <span class="arrow-glyph" aria-hidden="true">↗</span>
+                    </a>
+                  </div>
+                </div>
+                <p class="nested-desc" id="nestedDesc">
+                  Manipal University Jaipur’s all-in-one placement portal built in TypeScript with Python utilities and PostgreSQL storage for drive updates, preparation, and tracking.
+                </p>
+                <div class="nested-meta" id="nestedMeta"></div>
+              </div>
+            </article>
+
+            <div class="stage-bubbles stage-bubbles-right" id="stageBubblesRight" aria-label="Additional tech stack"></div>
+          </div>
+        </div>
         <noscript>
           <div class="work-grid">
             <article class="repo-card">
@@ -499,30 +561,9 @@
             </article>
             <article class="repo-card">
               <h3>TradeFox</h3>
-              <p>Full-stack trading platform pairing a Java backend with a JavaScript web frontend.</p>
+              <p>Full-stack paper trading terminal pairing a Spring Boot backend with a web frontend.</p>
               <a href="https://tradefoxf.vercel.app">Live Demo</a> ·
-              <a href="https://github.com/PrinceSharma1608/tradeFoxBx">Backend</a> ·
-              <a href="https://github.com/PrinceSharma1608/tradefoxF">Frontend</a>
-            </article>
-            <article class="repo-card">
-              <h3>Chess Arena</h3>
-              <p>Pygame desktop chess arena with Stockfish integration and a custom Minimax search visualizer.</p>
-              <a href="https://github.com/PrinceSharma1608/aisc">GitHub</a>
-            </article>
-            <article class="repo-card">
-              <h3>Aurum</h3>
-              <p>Predictive analytics Streamlit app estimating used device prices from trained regression notebooks.</p>
-              <a href="https://github.com/PrinceSharma1608/aurum">GitHub</a>
-            </article>
-            <article class="repo-card">
-              <h3>Universal API Security System</h3>
-              <p>Proxy-layer security system monitoring API traffic in real time with anomaly detection and access controls.</p>
-              <a href="https://github.com/PrinceSharma1608/UAPISS">GitHub</a>
-            </article>
-            <article class="repo-card">
-              <h3>PrepMate</h3>
-              <p>Native Android study and placement preparation companion app written in Kotlin.</p>
-              <a href="https://github.com/PrinceSharma1608/PrepMate">GitHub</a>
+              <a href="https://github.com/PrinceSharma1608/tradefoxF">GitHub</a>
             </article>
           </div>
         </noscript>
@@ -666,6 +707,47 @@
           </div>
         </div>
 
+        <!-- 3A-ii: Mentor Recommendation -->
+        <div class="exp-sub-block" id="recommendations">
+          <p class="section-eyebrow">LinkedIn Recommendation</p>
+          <h3 class="sub-section-title">Words from People I’ve Worked With</h3>
+
+          <figure class="recommendation-card">
+            <span class="rec-quote-mark" aria-hidden="true">“</span>
+            <blockquote class="rec-quote">
+              <p>
+                I had the opportunity to mentor Prince during his internship @Tata Motors and I was really impressed by his ownership, curiosity, and willingness to go beyond his assigned responsibilities. He worked on developing the backend system for one of our application proof-of-concept projects, and the outcome was very good. What stood out even more was his initiative to independently design and develop a frontend application to make it a complete end-to-end project, even though this was not part of his assigned task.
+              </p>
+              <p>
+                His proactive approach, ability to learn independently, and focus on delivering a complete solution were truly commendable. The final project came out really well and demonstrated his technical capabilities, creativity, and willingness to take ownership.
+              </p>
+            </blockquote>
+            <figcaption class="rec-footer">
+             
+              <div class="rec-author-wrap">
+                <div class="rec-author">
+                  <strong>Yash Joshi</strong>
+                  <span>Senior Manager, Tata Motors</span>
+                </div>
+                <a
+                  href="https://www.linkedin.com/in/princesharma16/details/recommendations/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="arrow-btn arrow-btn-live"
+                  aria-label="View Yash Joshi's recommendation on LinkedIn"
+                  title="View on LinkedIn"
+                >
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
+                    <path d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5v-9h3v9zM6.5 8.73A1.75 1.75 0 1 1 6.5 5.23a1.75 1.75 0 0 1 0 3.5zM20 19h-3v-5.6c0-3.37-4-3.11-4 0V19h-3v-9h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                  <span class="arrow-glyph" aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+
         <!-- 3B: Education SECOND -->
         <div class="exp-sub-block" id="education">
           <p class="section-eyebrow">Academic Background</p>
@@ -755,10 +837,10 @@
       </div>
     </section>
 
-    <!-- 4. CONTACT — GITHUB, LINKEDIN, GMAIL -->
+    <!-- 4. SOCIAL LINKS & CONTACTS -->
     <section class="section contact-section" id="contact">
       <div class="container contact-inner">
-        <p class="section-eyebrow">Get in touch</p>
+        <p class="section-eyebrow">Social Links &amp; Contacts</p>
         <h2 class="contact-headline">Let's <em class="serif-accent">work</em> together!</h2>
         <p class="contact-sub">
           Open to software engineering internships, backend &amp; ML collaborations, or just talking code.
@@ -797,16 +879,63 @@
 
           <button
             type="button"
+            class="social-card social-card-insta"
+            id="instaBtn"
+            aria-describedby="instaPopup"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" width="23" height="23" aria-hidden="true">
+              <defs>
+                <linearGradient id="igGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#FFDD55"/>
+                  <stop offset="50%" stop-color="#FF543E"/>
+                  <stop offset="100%" stop-color="#C837AB"/>
+                </linearGradient>
+              </defs>
+              <rect x="2" y="2" width="20" height="20" rx="5.5" fill="url(#igGrad)"/>
+              <rect x="5.5" y="5.5" width="13" height="13" rx="3.8" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+              <circle cx="12" cy="12" r="3.1" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+              <circle cx="16.1" cy="7.9" r="1.05" fill="#ffffff"/>
+            </svg>
+            <div>
+              <strong>Instagram</strong>
+              <span></span>
+            </div>
+            <span class="insta-popup" id="instaPopup" role="tooltip">
+              Currently quitted Insta :)
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="social-card"
+            id="leetcodeBtn"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path fill="#FFA116" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0z"/>
+              <path fill="#171717" d="M10.614 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z"/>
+            </svg>
+            <div>
+              <strong>LeetCode</strong>
+              <span>PrinceSharma16</span>
+            </div>
+          </button>
+
+          <button
+            type="button"
             class="social-card"
             id="copyEmailBtn"
             data-email="princesharma0816@gmail.com"
           >
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="3" stroke="#EA4335" stroke-width="2"/>
-              <path d="M2 7l10 7 10-7" stroke="#EA4335" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true">
+              <path fill="#4285F4" d="M2 18.2V8.8l3.5 2.6v8.1H3.3A1.3 1.3 0 0 1 2 18.2Z"/>
+              <path fill="#34A853" d="M18.5 19.5h2.2a1.3 1.3 0 0 0 1.3-1.3V8.8l-3.5 2.6v8.1Z"/>
+              <path fill="#FBBC04" d="M18.5 11.4V4.9l1.2-.9A1.9 1.9 0 0 1 22 5.5v3.3l-3.5 2.6Z"/>
+              <path fill="#EA4335" d="M5.5 11.4V4.9L12 9.7l6.5-4.8v6.5L12 16.2l-6.5-4.8Z"/>
+              <path fill="#C5221F" d="M2 8.8V5.5a1.9 1.9 0 0 1 2.3-1.5l1.2.9v6.5L2 8.8Z"/>
             </svg>
             <div>
-              <strong>Gmail</strong>
+              <strong>Email</strong>
               <span>princesharma0816@gmail.com</span>
             </div>
           </button>
@@ -816,9 +945,6 @@
           <button type="button" class="btn-contact btn-contact-lg" data-open-contact>
             Send a direct message
           </button>
-          <a href="mailto:princesharma0816@gmail.com" class="btn-outline">
-            Open mail app
-          </a>
         </div>
       </div>
     </section>
@@ -839,13 +965,17 @@
         type="button"
         class="footer-location"
         id="footerLocation"
-        aria-label="Jaipur, Rajasthan — Currently residing in Jaipur"
+        aria-describedby="locationPopup"
+        aria-expanded="false"
       >
         <svg class="footer-pin" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
           <circle cx="12" cy="10" r="3" />
         </svg>
         <span>Jaipur, Rajasthan</span>
+        <span class="location-popup" id="locationPopup" role="tooltip">
+          Currently residing in Jaipur
+        </span>
       </button>
     </div>
   </footer>
@@ -884,6 +1014,6 @@
   <!-- Subtle Toast Feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=e9eae9-dynamic"></script>
+  <script src="script.js?v=projects-showcase-v1"></script>
 </body>
 </html>
