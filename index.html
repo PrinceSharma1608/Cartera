@@ -7,12 +7,23 @@
   <link rel="canonical" href="https://princesharma.me/" />
   <link rel="alternate" hreflang="en" href="https://princesharma.me/" />
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs" href="/llms.txt" />
+  <link rel="author" href="https://princesharma.me/#person" />
+  <link rel="author" type="text/plain" href="/humans.txt" />
   <link rel="manifest" href="site.webmanifest" />
   <link rel="me" href="https://github.com/PrinceSharma1608" />
   <link rel="me" href="https://linkedin.com/in/princesharma16" />
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=2" />
   <link rel="icon" type="image/png" sizes="512x512" href="assets/logo.png" />
   <link rel="apple-touch-icon" href="assets/logo.png" />
+
+  <!-- Preload LCP hero portrait & warm up external origins -->
+  <link rel="preload" as="image" href="assets/portrait.png" fetchpriority="high" />
+  <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+  <link rel="dns-prefetch" href="//fonts.gstatic.com" />
+  <link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
+  <link rel="dns-prefetch" href="//api.github.com" />
+  <link rel="dns-prefetch" href="//formspree.io" />
 
   <!-- Core SEO Meta -->
   <meta
@@ -26,7 +37,11 @@
   <meta name="author" content="Prince Sharma" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow, max-image-preview:large" />
-  <meta name="theme-color" content="#eeeadf" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="application-name" content="Prince Sharma" />
+  <meta name="apple-mobile-web-app-title" content="Prince Sharma" />
+  <meta name="theme-color" content="#e9eae9" />
 
   <!-- Open Graph (LinkedIn, WhatsApp, Discord, Slack, Facebook) -->
   <meta property="og:type" content="profile" />
@@ -77,11 +92,22 @@
         "email": "mailto:princesharma0816@gmail.com",
         "jobTitle": "Software & Machine Learning Engineer",
         "description": "Computer Science undergraduate at Manipal University Jaipur (8.80 CGPA) and former Backend Engineering Intern at Tata Motors, specializing in Java, Spring Boot, PostgreSQL, Python, TypeScript, and Machine Learning.",
-        "alumniOf": {
-          "@type": "CollegeOrUniversity",
-          "name": "Manipal University Jaipur",
-          "url": "https://jaipur.manipal.edu/"
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "Manipal University Jaipur",
+            "url": "https://jaipur.manipal.edu/"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "name": "St. Dominic Savio College"
+          }
+        ],
+        "nationality": {
+          "@type": "Country",
+          "name": "India"
         },
+        "knowsLanguage": ["English", "Hindi"],
         "knowsAbout": [
           "Java",
           "C++",
@@ -103,6 +129,12 @@
           "Backend Engineering",
           "Data Structures and Algorithms"
         ],
+        "subjectOf": {
+          "@type": "DigitalDocument",
+          "name": "Prince Sharma Resume (PDF)",
+          "url": "https://princesharma.me/Resume_GMSH.pdf",
+          "encodingFormat": "application/pdf"
+        },
         "hasCredential": [
           {
             "@type": "EducationalOccupationalCredential",
@@ -123,8 +155,7 @@
         "award": "3× Dean's List — Manipal University Jaipur",
         "sameAs": [
           "https://github.com/PrinceSharma1608",
-          "https://linkedin.com/in/princesharma16",
-          "https://princesharma.me/"
+          "https://linkedin.com/in/princesharma16"
         ]
       },
       {
@@ -141,10 +172,21 @@
         "@id": "https://princesharma.me/#profilepage",
         "url": "https://princesharma.me/",
         "name": "Prince Sharma — Software & ML Engineer",
-        "dateModified": "2026-12-19",
+        "dateModified": "2026-12-20",
         "isPartOf": { "@id": "https://princesharma.me/#website" },
         "about": { "@id": "https://princesharma.me/#person" },
         "mainEntity": { "@id": "https://princesharma.me/#person" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://princesharma.me/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://princesharma.me/" },
+          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://princesharma.me/#about" },
+          { "@type": "ListItem", "position": 3, "name": "Work", "item": "https://princesharma.me/#work" },
+          { "@type": "ListItem", "position": 4, "name": "Experience", "item": "https://princesharma.me/#experience" },
+          { "@type": "ListItem", "position": 5, "name": "Contact", "item": "https://princesharma.me/#contact" }
+        ]
       },
       {
         "@type": "ItemList",
@@ -154,44 +196,88 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "MUJ Atlantic",
-            "url": "https://atlantic-red.vercel.app"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "MUJ Atlantic",
+              "description": "Manipal University Jaipur's all-in-one placement portal.",
+              "programmingLanguage": "TypeScript",
+              "url": "https://atlantic-red.vercel.app",
+              "codeRepository": "https://github.com/PrinceSharma1608/atlantic",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "CommunityPulse",
-            "url": "https://github.com/PrinceSharma1608/naturaPulse"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "CommunityPulse",
+              "description": "Multimodal crisis coordination and emergency response command center powered by Gemini 2.0 Flash and Leaflet heatmaps.",
+              "programmingLanguage": "TypeScript",
+              "codeRepository": "https://github.com/PrinceSharma1608/naturaPulse",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "TradeFox",
-            "url": "https://tradefoxf.vercel.app"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "TradeFox",
+              "description": "Full-stack trading platform pairing a Java backend with a JavaScript frontend.",
+              "programmingLanguage": ["Java", "JavaScript"],
+              "url": "https://tradefoxf.vercel.app",
+              "codeRepository": "https://github.com/PrinceSharma1608/tradeFoxBx",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
           },
           {
             "@type": "ListItem",
             "position": 4,
-            "name": "Chess Arena",
-            "url": "https://github.com/PrinceSharma1608/aisc"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Chess Arena",
+              "description": "Pygame desktop chess arena with Stockfish integration and a custom Minimax search visualizer.",
+              "programmingLanguage": "Python",
+              "codeRepository": "https://github.com/PrinceSharma1608/aisc",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
           },
           {
             "@type": "ListItem",
             "position": 5,
-            "name": "Aurum",
-            "url": "https://github.com/PrinceSharma1608/aurum"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Aurum",
+              "description": "Predictive analytics Streamlit app estimating used device prices from trained regression notebooks.",
+              "programmingLanguage": "Python",
+              "codeRepository": "https://github.com/PrinceSharma1608/aurum",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
           },
           {
             "@type": "ListItem",
             "position": 6,
-            "name": "Universal API Security System",
-            "url": "https://github.com/PrinceSharma1608/UAPISS"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Universal API Security System",
+              "description": "Proxy-layer API security system for real-time traffic monitoring, anomaly detection, and access control.",
+              "programmingLanguage": "Python",
+              "codeRepository": "https://github.com/PrinceSharma1608/UAPISS",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
           },
           {
             "@type": "ListItem",
             "position": 7,
-            "name": "PrepMate",
-            "url": "https://github.com/PrinceSharma1608/PrepMate"
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "PrepMate",
+              "description": "Native Android study and placement preparation companion app written in Kotlin.",
+              "programmingLanguage": "Kotlin",
+              "codeRepository": "https://github.com/PrinceSharma1608/PrepMate",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
           }
         ]
       }
@@ -204,9 +290,10 @@
     href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=parchment-light" />
+  <link rel="stylesheet" href="styles.css?v=e9eae9-dynamic" />
 </head>
 <body>
+  <a href="#about" class="skip-link">Skip to content</a>
   <!-- Fixed Minimalist Navigation: About, Work, Experience, Contact -->
   <header class="site-header" id="siteHeader">
     <div class="header-inner">
@@ -248,7 +335,7 @@
     </nav>
   </div>
 
-  <main id="top">
+  <main id="top" aria-label="Prince Sharma portfolio content">
     <!-- Hero Section — Faithful Layout, Full-Color Upright Portrait -->
     <section class="hero" id="hero" aria-label="Introduction">
       <!-- Floating Skill Pills: Left Arc -->
@@ -460,91 +547,91 @@
 
           <div class="tech-icons-grid">
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" width="34" height="34" loading="lazy" decoding="async" />
               <span>C</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="34" height="34" loading="lazy" decoding="async" />
               <span>C++</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="34" height="34" loading="lazy" decoding="async" />
               <span>Java</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="34" height="34" loading="lazy" decoding="async" />
               <span>Python</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="34" height="34" loading="lazy" decoding="async" />
               <span>TypeScript</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="34" height="34" loading="lazy" decoding="async" />
               <span>JavaScript</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" alt="Kotlin" width="34" height="34" loading="lazy" decoding="async" />
               <span>Kotlin</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" width="34" height="34" loading="lazy" decoding="async" />
               <span>Spring Boot</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="34" height="34" loading="lazy" decoding="async" />
               <span>FastAPI</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="34" height="34" loading="lazy" decoding="async" />
               <span>React</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="34" height="34" loading="lazy" decoding="async" />
               <span>Node.js</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="34" height="34" loading="lazy" decoding="async" />
               <span>PostgreSQL</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg" alt="Redis" width="34" height="34" loading="lazy" decoding="async" />
               <span>Redis</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="34" height="34" loading="lazy" decoding="async" />
               <span>MongoDB</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" alt="Apache Kafka" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" alt="Apache Kafka" width="34" height="34" loading="lazy" decoding="async" />
               <span>Kafka</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="34" height="34" loading="lazy" decoding="async" />
               <span>Docker</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="34" height="34" loading="lazy" decoding="async" />
               <span>Kubernetes</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="34" height="34" loading="lazy" decoding="async" />
               <span>PyTorch</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" width="34" height="34" loading="lazy" decoding="async" />
               <span>NumPy</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" width="34" height="34" loading="lazy" decoding="async" />
               <span>Pandas</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" width="34" height="34" loading="lazy" decoding="async" />
               <span>Jupyter</span>
             </div>
             <div class="tech-card">
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" loading="lazy" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="34" height="34" loading="lazy" decoding="async" />
               <span>Git</span>
             </div>
           </div>
@@ -619,12 +706,12 @@
             <article class="cred-tile">
               <div class="cred-tile-head">
                 <span class="cred-tile-index">01 · HONOR</span>
-                <span class="cred-tile-pill">3× Award</span>
+                <span class="cred-tile-pill"> Award</span>
               </div>
-              <div class="cred-tile-mark" aria-hidden="true">3×</div>
+              <div class="cred-tile-mark" aria-hidden="true">Dean's List</div>
               <div class="cred-tile-body">
-                <h4>3× Dean’s List</h4>
-                <p>Manipal University Jaipur — Awarded three consecutive times for academic excellence in CSE with an <strong>8.80 CGPA</strong>.</p>
+                <h4>3× Dean’s List Awardee</h4>
+                <p>Manipal University Jaipur — Awarded three consecutive times for academic excellence in Computer Science.</p>
               </div>
             </article>
 
@@ -633,7 +720,7 @@
                 <span class="cred-tile-index">02 · STANFORD / COURSERA</span>
                 <span class="cred-tile-pill">Certified</span>
               </div>
-              <div class="cred-tile-mark cred-tile-mark-sm" aria-hidden="true">ML</div>
+              <div class="cred-tile-mark cred-tile-mark-sm" aria-hidden="true">M L</div>
               <div class="cred-tile-body">
                 <h4>Machine Learning</h4>
                 <p>Taught by Andrew Ng — supervised learning, optimization, neural networks, and applied predictive modeling.</p>
@@ -738,17 +825,28 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <span class="brand">
-        <img src="assets/logo.svg?v=2" alt="PS" class="brand-mark" width="34" height="34" />
-      </span>
-      <span class="footer-signature">My midnight runs on Algorithms</span>
-      <div class="footer-links">
-        <a href="#about">About</a>
-        <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="https://github.com/PrinceSharma1608" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <div class="footer-inner">
+      <div class="footer-camels" aria-hidden="true">
+        <svg class="camel camel-sm" viewBox="0 0 76 60" width="30" height="24" fill="currentColor">
+          <path d="M72.8 11.4 C72.2 10.1 70.6 9.5 68.8 9.2 L65.5 8.6 C64.2 7.5 62.7 7.1 61.5 7.5 C61.2 5.9 60.4 5.1 59.7 5.3 C59.1 5.5 58.9 6.8 59.1 8.1 C57.8 8.9 56.8 10.4 55.8 12.6 C54.1 16.4 51.8 21.8 48.2 22.8 C45.8 23.4 44.2 22.2 42.3 20.6 C39.5 18.2 37.8 11.5 31.2 11.5 C24.6 11.5 22.4 18.2 18.4 20.8 C15.8 22.4 13.8 23.6 12.2 26.2 C10.6 28.8 9.9 32.5 9.2 35.6 C8.7 36.7 8.8 37.9 9.7 38.2 C10.6 38.4 11.3 37.2 11.2 35.8 C11.7 33.4 12.4 30.8 13.4 29.2 L13.8 29.6 C14.1 33.2 13.3 37.8 12.2 41.8 C11.3 45.2 11.9 50.8 11.3 56.8 L10.6 58.8 C10.4 59.5 10.8 60 11.6 60 L14.8 60 C15.5 60 15.8 59.4 15.4 58.6 L14.2 56.8 C14.4 51.6 14.3 46.2 15.1 42.6 C15.9 39.2 17.5 36.1 18.6 34.4 C19.8 36.6 20.2 39.6 20.1 42.5 C19.9 46.6 19.6 52.2 19.2 56.8 L18.5 58.8 C18.3 59.5 18.8 60 19.5 60 L22.8 60 C23.5 60 23.8 59.4 23.4 58.6 L22.2 56.8 C22.5 52.1 22.9 46.5 23.2 42.4 C23.5 38.4 23.8 35.5 25.1 33.4 C28.2 34.2 33.2 34.4 37.8 33.6 C39.4 33.3 40.6 33.2 41.4 34.6 C41.9 38.5 41.5 44.2 40.8 49.4 L40.1 56.8 L39.3 58.8 C39.1 59.5 39.6 60 40.3 60 L43.6 60 C44.3 60 44.6 59.4 44.2 58.6 L43.1 56.8 C43.8 51.4 44.5 45.2 44.9 40.6 C45.2 37.4 45.5 35.2 46.3 33.8 C47.3 35.8 47.9 38.8 48.2 42.2 L48.9 56.8 L48.2 58.8 C48.0 59.5 48.5 60 49.2 60 L52.5 60 C53.2 60 53.5 59.4 53.1 58.6 L51.9 56.8 C51.6 50.8 51.3 45.2 51.1 40.8 C50.9 36.8 50.7 33.8 51.4 32.1 C53.2 31.8 54.9 31.6 56.6 30.8 C59.8 29.2 61.9 25.2 63.4 20.6 C64.2 18.0 64.9 15.6 66.2 14.8 C67.7 14.5 69.6 14.4 71.1 13.9 C72.3 13.4 73.2 12.4 72.8 11.4 Z" />
+        </svg>
+        <svg class="camel camel-lg" viewBox="0 0 76 60" width="42" height="33" fill="currentColor">
+          <path d="M72.8 11.4 C72.2 10.1 70.6 9.5 68.8 9.2 L65.5 8.6 C64.2 7.5 62.7 7.1 61.5 7.5 C61.2 5.9 60.4 5.1 59.7 5.3 C59.1 5.5 58.9 6.8 59.1 8.1 C57.8 8.9 56.8 10.4 55.8 12.6 C54.1 16.4 51.8 21.8 48.2 22.8 C45.8 23.4 44.2 22.2 42.3 20.6 C39.5 18.2 37.8 11.5 31.2 11.5 C24.6 11.5 22.4 18.2 18.4 20.8 C15.8 22.4 13.8 23.6 12.2 26.2 C10.6 28.8 9.9 32.5 9.2 35.6 C8.7 36.7 8.8 37.9 9.7 38.2 C10.6 38.4 11.3 37.2 11.2 35.8 C11.7 33.4 12.4 30.8 13.4 29.2 L13.8 29.6 C14.1 33.2 13.5 37.4 12.9 41.2 C12.4 44.6 11.4 50.8 10.4 56.8 L9.6 58.8 C9.4 59.5 9.9 60 10.6 60 L13.9 60 C14.6 60 14.9 59.4 14.5 58.6 L13.4 56.8 C14.3 51.4 15.2 45.8 16.1 42.2 C16.9 39.0 18.0 36.0 19.1 34.4 C20.1 36.6 20.8 39.6 21.1 42.6 C21.5 46.8 22.1 52.2 22.5 56.8 L21.8 58.8 C21.6 59.5 22.1 60 22.8 60 L26.1 60 C26.8 60 27.1 59.4 26.7 58.6 L25.5 56.8 C25.2 52.0 24.8 46.4 24.5 42.4 C24.3 38.4 24.2 35.5 25.4 33.4 C28.4 34.2 33.2 34.4 37.8 33.6 C39.4 33.3 40.5 33.2 41.2 34.6 C41.4 38.6 40.6 44.4 39.6 49.4 L38.4 56.8 L37.6 58.8 C37.4 59.5 37.9 60 38.6 60 L41.9 60 C42.6 60 42.9 59.4 42.5 58.6 L41.4 56.8 C42.4 51.4 43.6 45.4 44.4 40.8 C44.9 37.6 45.4 35.2 46.3 33.8 C47.5 35.8 48.5 38.8 49.3 42.2 L51.4 56.8 L50.7 58.8 C50.5 59.5 51.0 60 51.7 60 L55.0 60 C55.7 60 56.0 59.4 55.6 58.6 L54.4 56.8 C53.4 50.8 52.4 45.2 51.8 40.8 C51.2 36.8 50.9 33.8 51.4 32.1 C53.2 31.8 54.9 31.6 56.6 30.8 C59.8 29.2 61.9 25.2 63.4 20.6 C64.2 18.0 64.9 15.6 66.2 14.8 C67.7 14.5 69.6 14.4 71.1 13.9 C72.3 13.4 73.2 12.4 72.8 11.4 Z" />
+        </svg>
       </div>
+      <span class="footer-signature">My midnights run on algorithms</span>
+      <button
+        type="button"
+        class="footer-location"
+        id="footerLocation"
+        aria-label="Jaipur, Rajasthan — Currently residing in Jaipur"
+      >
+        <svg class="footer-pin" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        <span>Jaipur, Rajasthan</span>
+      </button>
     </div>
   </footer>
 
@@ -786,6 +884,6 @@
   <!-- Subtle Toast Feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=e9eae9-dynamic"></script>
 </body>
 </html>

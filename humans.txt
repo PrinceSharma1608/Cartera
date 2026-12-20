@@ -1,0 +1,14 @@
+/* TEAM */
+  Owner & Engineer: Prince Sharma
+  Site: https://princesharma.me/
+  GitHub: https://github.com/PrinceSharma1608
+  LinkedIn: https://linkedin.com/in/princesharma16
+  Contact: princesharma0816@gmail.com
+  Location: India
+
+/* SITE */
+  Last update: 2026/12/20
+  Language: English
+  Standards: HTML5, CSS3, ES2022, JSON-LD, Open Graph, Sitemap XML
+  Fonts: Inter, DM Serif Display
+  Hosted: GitHub Pages

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found — Prince Sharma</title>
+  <meta name="robots" content="noindex, follow" />
+  <meta name="theme-color" content="#e9eae9" />
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg?v=2" />
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/styles.css?v=footer-jaipur-3" />
+  <style>
+    .not-found {
+      min-height: 100svh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      gap: 1rem;
+    }
+    .nf-code {
+      font-size: clamp(5rem, 16vw, 10rem);
+      font-weight: 600;
+      letter-spacing: -0.055em;
+      line-height: 0.9;
+      color: var(--bg-word);
+      user-select: none;
+    }
+    .nf-title {
+      font-size: clamp(1.75rem, 3.6vw, 2.6rem);
+      font-weight: 500;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+    }
+    .nf-copy {
+      max-width: 44ch;
+      color: var(--ink-soft);
+      font-size: 1rem;
+      margin-bottom: 0.8rem;
+    }
+    .nf-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="not-found">
+    <a href="/" aria-label="Prince Sharma Home">
+      <img src="/assets/logo.svg?v=2" alt="PS" class="brand-mark" width="52" height="52" />
+    </a>
+    <p class="nf-code" aria-hidden="true">404</p>
+    <h1 class="nf-title">This page went <em class="serif-accent">missing.</em></h1>
+    <p class="nf-copy">
+      The link you followed may be outdated or mistyped. Head back to Prince Sharma’s portfolio to explore projects, experience, and contact info.
+    </p>
+    <div class="nf-actions">
+      <a href="/" class="btn-contact">Back to Home</a>
+      <a href="/#work" class="btn-outline">View Projects</a>
+    </div>
+  </main>
+</body>
+</html>

@@ -12,4 +12,6 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+# AI & LLM Discovery: https://princesharma.me/llms.txt
+# Humans: https://princesharma.me/humans.txt
 Sitemap: https://princesharma.me/sitemap.xml

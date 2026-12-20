@@ -1,0 +1,29 @@
+# Prince Sharma
+
+> Official personal portfolio of Prince Sharma (`princesharma.me`) — Software & Machine Learning Engineer, Computer Science & Engineering undergraduate at Manipal University Jaipur (8.80 CGPA), and former Backend Engineering Intern at Tata Motors (May 2026 – July 2026).
+
+## Primary Links
+- Portfolio Website: https://princesharma.me/
+- Resume (PDF): https://princesharma.me/Resume_GMSH.pdf
+- GitHub: https://github.com/PrinceSharma1608
+- LinkedIn: https://linkedin.com/in/princesharma16
+- Email: mailto:princesharma0816@gmail.com
+
+## Background
+- **Education:** B.Tech in Computer Science & Engineering, Manipal University Jaipur (2024 – 2028), 8.80 CGPA.
+- **Schooling:** St. Dominic Savio College — Class X (ICSE): 94%, Class XII (ISC): 82%.
+- **Work Experience:** Backend Engineering Intern, Tata Motors, Lucknow (On-site, May 2026 – July 2026). Built a secure backend platform using Spring Boot and PostgreSQL for industrial machine maintenance workflows, covering database normalization, JWT authentication, RBAC filters, and API security hardening.
+- **Recognitions & Certifications:** 3× Dean's List (Manipal University Jaipur), Machine Learning Specialization (Stanford University / Coursera, Andrew Ng), Design & Analysis of Algorithms (NPTEL), Data Structures & Algorithms in Java (NPTEL).
+- **Interests Beyond Code:** Economics, global affairs, finance, the stock market, and emerging innovations.
+
+## Selected Projects
+- [MUJ Atlantic](https://atlantic-red.vercel.app): Manipal University Jaipur's all-in-one placement portal (TypeScript). Repo: https://github.com/PrinceSharma1608/atlantic
+- [CommunityPulse](https://github.com/PrinceSharma1608/naturaPulse): Multimodal crisis coordination & emergency response command center powered by Gemini 2.0 Flash and live Leaflet heatmaps (TypeScript).
+- [TradeFox](https://tradefoxf.vercel.app): Full-stack trading platform pairing a Java backend (https://github.com/PrinceSharma1608/tradeFoxBx) with a JavaScript frontend (https://github.com/PrinceSharma1608/tradefoxF).
+- [Chess Arena](https://github.com/PrinceSharma1608/aisc): Pygame desktop chess arena with Stockfish integration and a custom Minimax search visualizer (Python).
+- [Aurum](https://github.com/PrinceSharma1608/aurum): Predictive analytics Streamlit app estimating used device prices from trained regression notebooks (Python / Jupyter).
+- [Universal API Security System](https://github.com/PrinceSharma1608/UAPISS): Proxy-layer API security system for real-time traffic monitoring, anomaly detection, and access control (Python).
+- [PrepMate](https://github.com/PrinceSharma1608/PrepMate): Native Android study and placement preparation companion app (Kotlin).
+
+## Technical Stack
+C, C++, Java, Python, TypeScript, JavaScript, Kotlin, Spring Boot, FastAPI, React, Node.js, PostgreSQL, Redis, MongoDB, Apache Kafka, Docker, Kubernetes, PyTorch, NumPy, Pandas, Jupyter, Git.

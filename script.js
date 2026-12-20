@@ -8,6 +8,7 @@
   const closeModalBtn = document.getElementById('closeModalBtn');
   const contactForm = document.getElementById('contactForm');
   const copyEmailBtn = document.getElementById('copyEmailBtn');
+  const footerLocation = document.getElementById('footerLocation');
   const toastEl = document.getElementById('toast');
   const workGrid = document.getElementById('workGrid');
   const projectsStatus = document.getElementById('projectsStatus');
@@ -18,12 +19,27 @@
 
   function showToast(message) {
     if (!toastEl) return;
+    toastEl.dataset.source = '';
     toastEl.textContent = message;
     toastEl.classList.add('is-visible');
     clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       toastEl.classList.remove('is-visible');
     }, 2800);
+  }
+
+  function showPersistentToast(message, source) {
+    if (!toastEl) return;
+    clearTimeout(toastTimer);
+    toastEl.dataset.source = source;
+    toastEl.textContent = message;
+    toastEl.classList.add('is-visible');
+  }
+
+  function hidePersistentToast(source) {
+    if (!toastEl || toastEl.dataset.source !== source) return;
+    toastEl.classList.remove('is-visible');
+    toastEl.dataset.source = '';
   }
 
   // Frosted header on scroll
@@ -412,6 +428,26 @@
       showToast(`Copied ${email}`);
     } catch {
       showToast(email);
+    }
+  });
+
+  // Footer location hover/focus/tap toast
+  const LOCATION_TOAST = 'Currently residing in Jaipur';
+  footerLocation?.addEventListener('mouseenter', () => {
+    showPersistentToast(LOCATION_TOAST, 'location');
+  });
+  footerLocation?.addEventListener('mouseleave', () => {
+    hidePersistentToast('location');
+  });
+  footerLocation?.addEventListener('focus', () => {
+    showPersistentToast(LOCATION_TOAST, 'location');
+  });
+  footerLocation?.addEventListener('blur', () => {
+    hidePersistentToast('location');
+  });
+  footerLocation?.addEventListener('click', () => {
+    if (!window.matchMedia('(hover: hover)').matches) {
+      showToast(LOCATION_TOAST);
     }
   });
 })();
