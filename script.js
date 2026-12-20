@@ -432,7 +432,6 @@
             <span class="plc-index">${String(idx + 1).padStart(2, '0')}</span>
             <span class="plc-title">${escapeHtml(p.title)}</span>
           </span>
-          <span class="plc-arrow" aria-hidden="true">→</span>
         </button>`
       )
       .join('');

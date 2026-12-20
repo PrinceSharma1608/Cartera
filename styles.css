@@ -571,9 +571,9 @@ img {
    ============================================================ */
 .container {
   width: 100%;
-  max-width: 1320px;
+  max-width: 1600px;
   margin: 0 auto;
-  padding: 0 clamp(1.4rem, 5vw, 3.5rem);
+  padding: 0 clamp(1.5rem, 4.5vw, 4.25rem);
 }
 
 .section {
@@ -712,9 +712,9 @@ img {
    ============================================================ */
 .projects-showcase {
   display: grid;
-  grid-template-columns: 25% minmax(0, 1fr);
-  gap: 1.35rem;
-  align-items: stretch;
+  grid-template-columns: minmax(220px, 23%) minmax(0, 1fr);
+  gap: clamp(1.25rem, 2.5vw, 2.4rem);
+  align-items: center;
 }
 
 .projects-list {
@@ -727,9 +727,8 @@ img {
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 0.7rem;
-  padding: 0.74rem 1rem;
+  justify-content: flex-start;
+  padding: 0.78rem 1.05rem;
   min-height: 48px;
   border-radius: 14px;
   background-color: var(--bg-elevated);
@@ -789,36 +788,17 @@ img {
   text-overflow: ellipsis;
 }
 
-.plc-arrow {
-  font-size: 0.85rem;
-  color: var(--ink-muted);
-  flex-shrink: 0;
-  opacity: 0.5;
-  transition: transform 0.22s var(--ease-out), opacity 0.2s ease, color 0.2s ease;
-}
-
-.project-list-card:hover .plc-arrow,
-.project-list-card.is-active .plc-arrow {
-  opacity: 1;
-  transform: translateX(2px);
-}
-
-.project-list-card.is-active .plc-arrow {
-  color: #ffffff;
-}
-
-/* Outer Showcase Card */
+/* Open RHS Showcase Stage (no outer card boundary) */
 .project-stage {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(96px, 128px) minmax(0, 1fr) minmax(96px, 128px);
+  grid-template-columns: minmax(104px, 140px) minmax(0, 1fr) minmax(104px, 140px);
   align-items: center;
-  gap: clamp(0.75rem, 1.3vw, 1.25rem);
-  padding: clamp(1.35rem, 2.5vw, 2.15rem) clamp(0.95rem, 1.7vw, 1.45rem);
-  border-radius: 26px;
-  background-color: var(--bg-subtle);
-  border: 1px solid var(--border);
-  overflow: hidden;
+  gap: clamp(0.85rem, 1.8vw, 1.65rem);
+  padding: 0;
+  background: transparent;
+  border: none;
+  overflow: visible;
 }
 
 /* Flanking Elliptical Tech-Stack Bubbles (matching Hero .skill-pill arcs) */
@@ -1146,43 +1126,19 @@ img {
   letter-spacing: -0.035em;
 }
 
-.stack-groups {
-  display: flex;
-  flex-direction: column;
-  border-top: 1px solid var(--border);
-}
-
-.stack-group {
-  display: grid;
-  grid-template-columns: 205px minmax(0, 1fr);
-  align-items: center;
-  gap: 1rem 2rem;
-  padding: 1.25rem 0;
-  border-bottom: 1px solid var(--border);
-}
-
-.stack-group-label {
-  font-size: 0.78rem;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--ink-muted);
-}
-
 .tech-icons-grid {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
   gap: 0.72rem;
 }
 
 .tech-card {
-  width: 102px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 0.56rem;
-  padding: 0.95rem 0.65rem;
+  gap: 0.62rem;
+  padding: 1.15rem 0.65rem;
   border-radius: 16px;
   background-color: var(--bg-elevated);
   border: 1px solid var(--border);
@@ -1865,8 +1821,8 @@ img {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .tech-card {
-    width: 96px;
+  .tech-icons-grid {
+    grid-template-columns: repeat(auto-fill, minmax(98px, 1fr));
   }
 
   .creds-grid-2 {
@@ -1959,11 +1915,6 @@ img {
     top: -28px;
     right: 0;
     font-size: 0.72rem;
-  }
-
-  .stack-group {
-    grid-template-columns: 1fr;
-    gap: 0.85rem;
   }
 
   .projects-showcase {
