@@ -1,19 +1,19 @@
 {
-  "name": "Prince Sharma — Software & ML Engineer",
+  "name": "Prince Sharma | Software & Machine Learning Engineer",
   "short_name": "Prince Sharma",
-  "description": "Personal portfolio of Prince Sharma (princesharma.me), Software & ML Engineer at Manipal University Jaipur.",
+  "description": "Prince Sharma builds Spring Boot APIs and machine learning models. Explore his projects, Tata Motors internship, and work at Manipal University Jaipur (MUJ).",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#e9eae9",
   "theme_color": "#e9eae9",
   "icons": [
     {
-      "src": "assets/logo.svg?v=2",
+      "src": "/assets/logo.svg",
       "sizes": "any",
       "type": "image/svg+xml"
     },
     {
-      "src": "assets/logo.png",
+      "src": "/assets/logo.png",
       "sizes": "512x512",
       "type": "image/png"
     }
