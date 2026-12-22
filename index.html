@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="assets/logo.png" />
 
   <!-- Preload LCP hero portrait & warm up external origins -->
-  <link rel="preload" as="image" href="assets/portrait.png" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/portrait.png?v=2" fetchpriority="high" />
   <link rel="dns-prefetch" href="//fonts.googleapis.com" />
   <link rel="dns-prefetch" href="//fonts.gstatic.com" />
   <link rel="dns-prefetch" href="//cdn.jsdelivr.net" />
@@ -290,7 +290,7 @@
     href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=stack-categorized" />
+  <link rel="stylesheet" href="styles.css?v=project-gallery" />
 </head>
 <body>
   <a href="#about" class="skip-link">Skip to content</a>
@@ -409,22 +409,22 @@
 
         <div class="about-body">
           <p class="about-copy">
-            I’m a Computer Science student at Manipal University Jaipur who gets genuinely
-            excited about turning messy ideas into clean, dependable software. Most days
-            you’ll find me architecting Spring Boot APIs, modeling data in PostgreSQL,
-            experimenting with Python and machine learning, or staying up a bit too late
-            polishing a side project until every detail clicks.
+            I study Computer Science at Manipal University Jaipur. Lately, I’ve been
+            building and fine-tuning large language models (LLMs) and training machine learning
+            models. I also design APIs with Spring Boot and model data in
+            PostgreSQL. <br> My biggest weakness? Thinking “one last tweak” to a side project
+            will only take five minutes.
           </p>
           <p class="about-copy">
-            Alongside college (where I maintain an <strong>8.80 CGPA</strong>), I completed
-            an internship at <strong>Tata Motors</strong> as a Backend Engineering Intern
-            from May to July 2026—learning what it takes to ship secure, production-grade
-            software people rely on every day.
+            From May to July 2026, I worked as a Backend Engineering Intern at
+            <strong>Tata Motors</strong>. That’s where I learned what it takes to ship
+            secure, reliable software that people count on every day.
           </p>
           <p class="about-copy">
-            Beyond technology, I have a keen interest in economics, global affairs, finance,
-            the stock market, and emerging innovations. I believe that understanding the world
-            beyond computer science is equally important to building technology that makes a difference.
+            Away from the keyboard, I follow economics, global affairs, and financial markets.
+            I’m fascinated by how a policy decision can move a stock overnight, or how a new
+            technology can reshape an industry over a decade. Following those shifts helps
+            me decide what’s worth building next.
           </p>
 
           <div class="about-actions">
@@ -492,15 +492,26 @@
             <div class="stage-bubbles stage-bubbles-left" id="stageBubblesLeft" aria-label="Tech stack"></div>
 
             <article class="project-nested-card" id="projectNestedCard">
-              <div class="nested-media">
+              <div class="nested-media" aria-live="off">
                 <img
                   id="nestedImage"
-                  src="assets/projects/muj-atlantic.svg"
+                  src="assets/projects/muj-atlantic.webp"
                   alt="MUJ Atlantic preview"
                   width="800"
                   height="460"
                   decoding="async"
                 />
+              </div>
+              <div class="gallery-controls" role="group" aria-label="Project screenshots" aria-live="off" hidden>
+                <span class="gallery-caption"></span>
+                <button type="button" class="gallery-toggle" aria-label="Pause slideshow">
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path d="M3 2h3v12H3zm7 0h3v12h-3z" />
+                  </svg>
+                </button>
+                <button type="button" class="gallery-prev" aria-label="Previous screenshot">‹</button>
+                <span class="gallery-count"></span>
+                <button type="button" class="gallery-next" aria-label="Next screenshot">›</button>
               </div>
               <div class="nested-body">
                 <div class="nested-head">
@@ -1051,6 +1062,6 @@
   <!-- Subtle Toast Feedback -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js?v=projects-wide"></script>
+  <script src="script.js?v=project-gallery"></script>
 </body>
 </html>

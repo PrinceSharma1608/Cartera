@@ -630,6 +630,7 @@ img {
 }
 
 .stats-row {
+  text-align: center;
   margin-top: 2.5rem;
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -875,10 +876,45 @@ img {
 }
 
 .nested-media img {
+  touch-action: pan-y pinch-zoom;
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+.gallery-controls:not([hidden]) {
+  display: flex;
+  align-items: center;
+  padding: 2px 0.65rem 2px 1.25rem;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.gallery-caption {
+  flex: 1;
+  margin-right: 0.5rem;
+}
+
+.gallery-controls button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font: 24px/1 Arial, sans-serif;
+  color: var(--ink-primary);
+}
+
+.gallery-controls button:is(:hover, :focus-visible) {
+  background: var(--surface-pill);
+}
+
+.gallery-count {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
 
 .nested-body {

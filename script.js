@@ -164,7 +164,11 @@
       primaryRepo: 'atlantic',
       title: 'MUJ Atlantic',
       category: 'Full-Stack',
-      image: 'assets/projects/muj-atlantic.svg',
+      slides: [
+        ['muj-atlantic.webp', 'Student login'],
+        ['muj-atlantic-signup.webp', 'Account setup'],
+        ['muj-atlantic-reset.webp', 'Password reset'],
+      ],
       summary:
         'Manipal University Jaipur’s all-in-one placement portal built in TypeScript with Python utilities and PostgreSQL storage for drive updates, preparation, and tracking.',
       stack: ['TypeScript', 'React', 'PostgreSQL', 'Python', 'CSS', 'Vercel'],
@@ -176,7 +180,11 @@
       primaryRepo: 'naturaPulse',
       title: 'CommunityPulse',
       category: 'AI & ML',
-      image: 'assets/projects/community-pulse.svg',
+      slides: [
+        ['community-pulse.webp', 'Emergency reporting'],
+        ['community-pulse-track.webp', 'Report tracking'],
+        ['community-pulse-safety.webp', 'Safety resources'],
+      ],
       summary:
         'Multimodal crisis coordination and emergency response command center powered by Gemini 2.0 Flash with live Leaflet incident heatmaps and AI triage.',
       stack: ['Gemini 2.0', 'React', 'TypeScript', 'Node.js', 'Leaflet', 'CSS'],
@@ -188,7 +196,11 @@
       primaryRepo: 'tradefoxF',
       title: 'TradeFox',
       category: 'Full-Stack',
-      image: 'assets/projects/tradefox.svg',
+      slides: [
+        ['tradefox.webp', 'Trading account login'],
+        ['tradefox-signup.webp', 'Create an account'],
+        ['tradefox-dark.webp', 'Dark mode'],
+      ],
       summary:
         'Full-stack paper trading terminal uniting a Spring Boot & PostgreSQL backend with a Groww-inspired web interface for simulated trading and persistent portfolios.',
       stack: ['Spring Boot', 'Java', 'PostgreSQL', 'JavaScript', 'HTML & CSS', 'Vercel'],
@@ -202,7 +214,12 @@
       primaryRepo: 'Jishu',
       title: 'Jishu Hozen',
       category: 'Full-Stack',
-      image: 'assets/projects/jishu-hozen.svg',
+      slides: [
+        ['jishu-hozen.webp', 'Assembly line'],
+        ['jishu-hozen-plant2.webp', 'Production floor'],
+        ['jishu-hozen-plant3.webp', 'Robotic assembly'],
+        ['jishu-hozen-plant4.webp', 'Truck assembly'],
+      ],
       summary:
         'Tata Motors Lucknow autonomous maintenance portal uniting the Java Spring Boot backend (Hozen) with a responsive React & Vite floor dashboard (Jishu).',
       stack: ['Spring Boot', 'Java', 'React', 'Vite', 'JavaScript', 'Vercel'],
@@ -216,7 +233,12 @@
       primaryRepo: 'aisc',
       title: 'Chess Arena',
       category: 'AI & ML',
-      image: 'assets/projects/chess-arena.svg',
+      slides: [
+        ['chess-arena.webp', 'Play with Stockfish'],
+        ['chess-arena-compare.webp', 'Algorithm comparison'],
+        ['chess-arena-difficulty.webp', 'Difficulty settings'],
+        ['chess-arena-menu.webp', 'Main menu'],
+      ],
       summary:
         'Desktop chess arena built with Pygame, python-chess, and bundled Stockfish featuring Easy, Medium, and Hard depth modes alongside a Minimax search visualizer.',
       stack: ['Python', 'Pygame', 'Stockfish', 'python-chess', 'Minimax', 'Search AI'],
@@ -228,7 +250,7 @@
       primaryRepo: 'aurum',
       title: 'Aurum',
       category: 'AI & ML',
-      image: 'assets/projects/aurum.svg',
+      slides: [['aurum.svg', 'Project preview']],
       summary:
         'Predictive analytics Streamlit application estimating used smartphone prices from regression models trained and evaluated inside Jupyter notebooks.',
       stack: ['Python', 'Streamlit', 'Jupyter', 'Regression', 'Pandas', 'Scikit-Learn'],
@@ -240,7 +262,7 @@
       primaryRepo: 'UAPISS',
       title: 'UAPISS',
       category: 'Backend',
-      image: 'assets/projects/uapiss.svg',
+      slides: [['uapiss.svg', 'Project preview']],
       summary:
         'Universal API Security System — a proxy-layer security gateway monitoring live API traffic with anomaly detection, request inspection, and access controls.',
       stack: ['Python', 'API Proxy', 'Security', 'Rate Limit', 'Telemetry', 'Auth'],
@@ -252,7 +274,7 @@
       primaryRepo: 'PrepMate',
       title: 'PrepMate',
       category: 'Mobile',
-      image: 'assets/projects/prepmate.svg',
+      slides: [['prepmate.svg', 'Project preview']],
       summary:
         'Native Android companion app written in Kotlin for organizing study roadmaps, daily revision goals, and placement preparation workflows.',
       stack: ['Kotlin', 'Android', 'Material UI', 'XML', 'Study Tracker', 'Mobile'],
@@ -264,7 +286,11 @@
       primaryRepo: 'sharetxtF',
       title: 'ShareTXT',
       category: 'Full-Stack',
-      image: 'assets/projects/sharetxt.svg',
+      slides: [
+        ['sharetxt.webp', 'Transfer options'],
+        ['sharetxt-send.webp', 'Send text'],
+        ['sharetxt-receive.webp', 'Receive text'],
+      ],
       summary:
         'Minimalist text-snippet sharing platform uniting a Java backend storage service with a clean, fast browser interface to create, view, and share notes.',
       stack: ['Java', 'REST API', 'JavaScript', 'HTML', 'CSS', 'Snippets'],
@@ -278,7 +304,11 @@
       primaryRepo: 'task-manager',
       title: 'Smart Task Manager',
       category: 'Full-Stack',
-      image: 'assets/projects/task-manager.svg',
+      slides: [
+        ['task-manager.webp', 'Active tasks'],
+        ['task-manager-new.webp', 'New task'],
+        ['task-manager-priority.webp', 'High priority'],
+      ],
       summary:
         'Lightweight personal task manager designed to organize, filter, and prioritize daily assignments by deadlines and urgency.',
       stack: ['JavaScript', 'HTML', 'CSS', 'DOM State', 'LocalStorage', 'Productivity'],
@@ -317,7 +347,7 @@
         id: spec.id,
         title: spec.title,
         category: spec.category,
-        image: spec.image,
+        slides: spec.slides,
         summary: spec.summary,
         stack: spec.stack,
         githubUrl: primary.html_url || `https://github.com/${GITHUB_USER}/${spec.primaryRepo}`,
@@ -337,10 +367,68 @@
       .join('');
   }
 
+  const gallery = document.querySelector('.gallery-controls');
+  const toggle = gallery.querySelector('.gallery-toggle');
+  let currentProject;
+  let slideIndex = 0;
+  let slideTimer;
+  let swapTimer;
+  let paused = prefersReducedMotion;
+  let inView = false;
+
+  function scheduleSlide() {
+    clearTimeout(slideTimer);
+    if (!paused && inView && !document.hidden && !gallery.hidden) {
+      slideTimer = setTimeout(() => showSlide(slideIndex + 1), 5000);
+    }
+  }
+
+  function showSlide(index) {
+    const { slides, title } = currentProject;
+    slideIndex = (index + slides.length) % slides.length;
+    const [file, caption] = slides[slideIndex];
+    nestedImage.src = 'assets/projects/' + file;
+    nestedImage.alt = title + ' — ' + caption;
+    gallery.hidden = slides.length < 2;
+    gallery.querySelector('.gallery-caption').textContent = caption;
+    gallery.querySelector('.gallery-count').textContent = (slideIndex + 1) + ' / ' + slides.length;
+    scheduleSlide();
+  }
+
+  function setPaused(value) {
+    paused = value;
+    toggle.setAttribute('aria-label', paused ? 'Play slideshow' : 'Pause slideshow');
+    toggle.querySelector('path').setAttribute('d', paused ? 'M4 2l10 6-10 6z' : 'M3 2h3v12H3zm7 0h3v12h-3z');
+    scheduleSlide();
+  }
+
+  setPaused(paused);
+  toggle.addEventListener('click', () => setPaused(!paused));
+  gallery.querySelector('.gallery-prev').addEventListener('click', () => showSlide(slideIndex - 1));
+  gallery.querySelector('.gallery-next').addEventListener('click', () => showSlide(slideIndex + 1));
+  document.addEventListener('visibilitychange', scheduleSlide);
+  new IntersectionObserver(([entry]) => {
+    inView = entry.intersectionRatio >= 0.5;
+    scheduleSlide();
+  }, { threshold: 0.5 }).observe(nestedImage);
+
+  let touchStart;
+  nestedImage.addEventListener('touchstart', (event) => {
+    touchStart = event.touches.length === 1 ? event.touches[0] : null;
+  }, { passive: true });
+  nestedImage.addEventListener('touchend', (event) => {
+    if (!touchStart || gallery.hidden) return;
+    const dx = event.changedTouches[0].clientX - touchStart.clientX;
+    const dy = event.changedTouches[0].clientY - touchStart.clientY;
+    if (Math.abs(dx) > Math.max(40, Math.abs(dy))) showSlide(slideIndex + (dx < 0 ? 1 : -1));
+  });
+
   function selectProject(projectId, animate = true) {
     const project = allProjects.find((p) => p.id === projectId);
     if (!project) return;
     activeProjectId = project.id;
+    clearTimeout(swapTimer);
+    clearTimeout(slideTimer);
 
     document.querySelectorAll('.project-list-card').forEach((card) => {
       const isSelected = card.dataset.projectId === project.id;
@@ -349,10 +437,9 @@
     });
 
     const applyContent = () => {
-      if (nestedImage) {
-        nestedImage.src = project.image;
-        nestedImage.alt = `${project.title} interface preview`;
-      }
+      currentProject = project;
+      showSlide(0);
+      projectNestedCard?.classList.remove('is-swapping');
       if (nestedCategory) nestedCategory.textContent = project.category;
       if (nestedTitle) nestedTitle.textContent = project.title;
       if (nestedDesc) nestedDesc.textContent = project.summary;
@@ -407,10 +494,7 @@
     }
 
     projectNestedCard.classList.add('is-swapping');
-    setTimeout(() => {
-      applyContent();
-      projectNestedCard.classList.remove('is-swapping');
-    }, 90);
+    swapTimer = setTimeout(applyContent, 90);
   }
 
   function renderProjectList(projects, sourceLabel) {
