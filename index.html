@@ -69,7 +69,7 @@
   <meta name="twitter:image" content="https://princesharma.me/assets/og-image.png" />
   <meta name="twitter:image:alt" content="Prince Sharma — Software &amp; ML Engineer" />
 
-  <!-- Structured Data (JSON-LD @graph for Google Knowledge Panel & Rich Results) -->
+  <!-- Public profile and project metadata -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -78,12 +78,18 @@
         "@type": "Person",
         "@id": "https://princesharma.me/#person",
         "name": "Prince Sharma",
-        "alternateName": ["PrinceSharma1608", "princesharma16", "Prínce Sharma"],
+        "alternateName": [
+          "PrinceSharma1608",
+          "princesharma16",
+          "Prínce Sharma"
+        ],
         "url": "https://princesharma.me/",
         "image": {
           "@type": "ImageObject",
           "url": "https://princesharma.me/assets/portrait.png",
-          "caption": "Prince Sharma — Software & ML Engineer"
+          "caption": "Prince Sharma — Software & ML Engineer",
+          "@id": "https://princesharma.me/#portrait",
+          "contentUrl": "https://princesharma.me/assets/portrait.png"
         },
         "email": "mailto:princesharma0816@gmail.com",
         "mainEntityOfPage": { "@id": "https://princesharma.me/#profilepage" },
@@ -105,7 +111,10 @@
           "@type": "Country",
           "name": "India"
         },
-        "knowsLanguage": ["English", "Hindi"],
+        "knowsLanguage": [
+          "English",
+          "Hindi"
+        ],
         "knowsAbout": [
           "Java",
           "C++",
@@ -125,7 +134,11 @@
           "React",
           "Node.js",
           "Backend Engineering",
-          "Data Structures and Algorithms"
+          "Data Structures and Algorithms",
+          "Large language models",
+          "Regression analysis",
+          "Android development",
+          "REST APIs"
         ],
         "subjectOf": {
           "@type": "DigitalDocument",
@@ -137,17 +150,26 @@
           {
             "@type": "EducationalOccupationalCredential",
             "name": "Machine Learning Specialization",
-            "recognizedBy": { "@type": "Organization", "name": "Stanford University / Coursera" }
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Stanford University / Coursera"
+            }
           },
           {
             "@type": "EducationalOccupationalCredential",
             "name": "Design and Analysis of Algorithms",
-            "recognizedBy": { "@type": "Organization", "name": "NPTEL" }
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "NPTEL"
+            }
           },
           {
             "@type": "EducationalOccupationalCredential",
             "name": "Data Structures and Algorithms in Java",
-            "recognizedBy": { "@type": "Organization", "name": "NPTEL" }
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "NPTEL"
+            }
           }
         ],
         "award": "3× Dean's List — Manipal University Jaipur",
@@ -175,7 +197,18 @@
         "dateModified": "2026-12-22",
         "isPartOf": { "@id": "https://princesharma.me/#website" },
         "about": { "@id": "https://princesharma.me/#person" },
-        "mainEntity": { "@id": "https://princesharma.me/#person" }
+        "mainEntity": { "@id": "https://princesharma.me/#person" },
+        "primaryImageOfPage": { "@id": "https://princesharma.me/#portrait" },
+        "mentions": [
+          { "@id": "https://princesharma.me/#projects" },
+          {
+            "@type": "Organization",
+            "name": "Tata Motors",
+            "url": "https://www.tatamotors.com/"
+          }
+        ],
+        "inLanguage": "en",
+        "author": { "@id": "https://princesharma.me/#person" }
       },
       {
         "@type": "ItemList",
@@ -188,8 +221,9 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "MUJ Atlantic",
-              "description": "Manipal University Jaipur's all-in-one placement portal.",
+              "description": "Track placement drives, applications and preparation at Manipal University Jaipur.",
               "programmingLanguage": "TypeScript",
+              "keywords": "TypeScript, React, PostgreSQL, Python",
               "codeRepository": "https://github.com/PrinceSharma1608/atlantic",
               "author": { "@id": "https://princesharma.me/#person" }
             }
@@ -200,8 +234,9 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "CommunityPulse",
-              "description": "Multimodal crisis coordination and emergency response command center powered by Gemini 2.0 Flash and Leaflet heatmaps.",
+              "description": "Map emergency reports and prioritize incidents for volunteer response teams.",
               "programmingLanguage": "TypeScript",
+              "keywords": "TypeScript, Gemini, Leaflet, React",
               "codeRepository": "https://github.com/PrinceSharma1608/naturaPulse",
               "author": { "@id": "https://princesharma.me/#person" }
             }
@@ -212,9 +247,16 @@
             "item": {
               "@type": "SoftwareSourceCode",
               "name": "TradeFox",
-              "description": "Full-stack trading platform pairing a Java backend with a JavaScript frontend.",
-              "programmingLanguage": ["Java", "JavaScript"],
-              "codeRepository": "https://github.com/PrinceSharma1608/tradeFoxBx",
+              "description": "Practice stock trading with virtual funds, watchlists and simulated portfolios.",
+              "programmingLanguage": [
+                "JavaScript",
+                "Java"
+              ],
+              "keywords": "JavaScript, Java, Spring Boot, PostgreSQL",
+              "codeRepository": [
+                "https://github.com/PrinceSharma1608/tradefoxF",
+                "https://github.com/PrinceSharma1608/tradeFoxBx"
+              ],
               "author": { "@id": "https://princesharma.me/#person" }
             }
           },
@@ -223,10 +265,17 @@
             "position": 4,
             "item": {
               "@type": "SoftwareSourceCode",
-              "name": "Chess Arena",
-              "description": "Pygame desktop chess arena with Stockfish integration and a custom Minimax search visualizer.",
-              "programmingLanguage": "Python",
-              "codeRepository": "https://github.com/PrinceSharma1608/aisc",
+              "name": "Jishu Hozen",
+              "description": "Manage equipment checks and maintenance schedules on the factory floor.",
+              "programmingLanguage": [
+                "JavaScript",
+                "Java"
+              ],
+              "keywords": "JavaScript, Java, Spring Boot, React, Vite",
+              "codeRepository": [
+                "https://github.com/PrinceSharma1608/Jishu",
+                "https://github.com/PrinceSharma1608/Hozen"
+              ],
               "author": { "@id": "https://princesharma.me/#person" }
             }
           },
@@ -235,10 +284,11 @@
             "position": 5,
             "item": {
               "@type": "SoftwareSourceCode",
-              "name": "Aurum",
-              "description": "Predictive analytics Streamlit app estimating used device prices from trained regression notebooks.",
+              "name": "Chess Arena",
+              "description": "Play against Stockfish and compare Minimax search with alpha-beta pruning.",
               "programmingLanguage": "Python",
-              "codeRepository": "https://github.com/PrinceSharma1608/aurum",
+              "keywords": "Python, Pygame, Stockfish",
+              "codeRepository": "https://github.com/PrinceSharma1608/aisc",
               "author": { "@id": "https://princesharma.me/#person" }
             }
           },
@@ -247,10 +297,11 @@
             "position": 6,
             "item": {
               "@type": "SoftwareSourceCode",
-              "name": "Universal API Security System",
-              "description": "Proxy-layer API security system for real-time traffic monitoring, anomaly detection, and access control.",
+              "name": "Aurum",
+              "description": "Estimate a used phone’s resale price with a regression model.",
               "programmingLanguage": "Python",
-              "codeRepository": "https://github.com/PrinceSharma1608/UAPISS",
+              "keywords": "Python, Streamlit, Pandas, scikit-learn",
+              "codeRepository": "https://github.com/PrinceSharma1608/aurum",
               "author": { "@id": "https://princesharma.me/#person" }
             }
           },
@@ -259,14 +310,61 @@
             "position": 7,
             "item": {
               "@type": "SoftwareSourceCode",
+              "name": "UAPISS",
+              "description": "Inspect API requests, enforce rate limits and detect unusual traffic.",
+              "programmingLanguage": "Python",
+              "keywords": "Python, FastAPI, API security",
+              "codeRepository": "https://github.com/PrinceSharma1608/UAPISS",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+              "@type": "SoftwareSourceCode",
               "name": "PrepMate",
-              "description": "Native Android study and placement preparation companion app written in Kotlin.",
+              "description": "Practice computer science quizzes and review past attempts on Android.",
               "programmingLanguage": "Kotlin",
+              "keywords": "Kotlin, Android, Material Design",
               "codeRepository": "https://github.com/PrinceSharma1608/PrepMate",
               "author": { "@id": "https://princesharma.me/#person" }
             }
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "ShareTXT",
+              "description": "Transfer text snippets between devices using a temporary code.",
+              "programmingLanguage": [
+                "JavaScript",
+                "Java"
+              ],
+              "keywords": "JavaScript, Java, REST APIs",
+              "codeRepository": [
+                "https://github.com/PrinceSharma1608/sharetxtF",
+                "https://github.com/PrinceSharma1608/sharetxtB"
+              ],
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+              "@type": "SoftwareSourceCode",
+              "name": "Smart Task Manager",
+              "description": "Organize tasks by deadline, filter by priority and review completed work.",
+              "programmingLanguage": "JavaScript",
+              "keywords": "JavaScript, HTML, CSS, Local storage",
+              "codeRepository": "https://github.com/PrinceSharma1608/task-manager",
+              "author": { "@id": "https://princesharma.me/#person" }
+            }
           }
-        ]
+        ],
+        "numberOfItems": 10
       }
     ]
   }
@@ -277,7 +375,8 @@
     href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
     rel="stylesheet"
   />
-  <link rel="stylesheet" href="styles.css?v=profile-links" />
+  <link rel="stylesheet" href="styles.css?v=project-index" />
+  <noscript><style>.projects-showcase, .filter-bar { display: none; }</style></noscript>
 </head>
 <body>
   <a href="#about" class="skip-link">Skip to content</a>
@@ -456,7 +555,7 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="section-eyebrow">Fetched Live from GitHub</p>
+            <p class="section-eyebrow">Software &amp; machine learning</p>
             <h2 class="section-title">Projects</h2>
           </div>
           <div class="filter-bar" role="tablist" aria-label="Filter projects">
@@ -469,7 +568,7 @@
         </div>
 
         <p class="projects-status" id="projectsStatus" aria-live="polite">
-          Loading unified projects from @PrinceSharma1608…
+          Explore Prince Sharma’s backend, machine learning, web and Android projects.
         </p>
 
         <div class="projects-showcase" id="projectsShowcase">
@@ -546,27 +645,71 @@
             <div class="stage-bubbles stage-bubbles-right" id="stageBubblesRight" aria-label="Additional tech stack"></div>
           </div>
         </div>
-        <noscript>
-          <div class="work-grid">
-            <article class="repo-card">
+        <details class="project-index" id="projects">
+          <summary>All projects and source code</summary>
+          <ul>
+            <li>
               <h3>MUJ Atlantic</h3>
-              <p>Manipal University Jaipur’s all-in-one placement portal built in TypeScript by Prince Sharma.</p>
-              <a href="https://atlantic-red.vercel.app">Live Demo</a> ·
-              <a href="https://github.com/PrinceSharma1608/atlantic">GitHub</a>
-            </article>
-            <article class="repo-card">
+              <p>Track placement drives, applications and preparation at Manipal University Jaipur.</p>
+              <ul class="project-tags" aria-label="Technologies used for MUJ Atlantic"><li>TypeScript</li><li>React</li><li>PostgreSQL</li><li>Python</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/atlantic" aria-label="MUJ Atlantic source code on GitHub">Source code ↗</a></div>
+            </li>
+            <li>
               <h3>CommunityPulse</h3>
-              <p>Multimodal crisis coordination and emergency response platform powered by Gemini 2.0 Flash and Leaflet heatmaps.</p>
-              <a href="https://github.com/PrinceSharma1608/naturaPulse">GitHub</a>
-            </article>
-            <article class="repo-card">
+              <p>Map emergency reports and prioritize incidents for volunteer response teams.</p>
+              <ul class="project-tags" aria-label="Technologies used for CommunityPulse"><li>TypeScript</li><li>Gemini</li><li>Leaflet</li><li>React</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/naturaPulse" aria-label="CommunityPulse source code on GitHub">Source code ↗</a></div>
+            </li>
+            <li>
               <h3>TradeFox</h3>
-              <p>Full-stack paper trading terminal pairing a Spring Boot backend with a web frontend.</p>
-              <a href="https://tradefoxf.vercel.app">Live Demo</a> ·
-              <a href="https://github.com/PrinceSharma1608/tradefoxF">GitHub</a>
-            </article>
-          </div>
-        </noscript>
+              <p>Practice stock trading with virtual funds, watchlists and simulated portfolios.</p>
+              <ul class="project-tags" aria-label="Technologies used for TradeFox"><li>JavaScript</li><li>Java</li><li>Spring Boot</li><li>PostgreSQL</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/tradefoxF" aria-label="TradeFox frontend on GitHub">Frontend ↗</a> <a href="https://github.com/PrinceSharma1608/tradeFoxBx" aria-label="TradeFox backend on GitHub">Backend ↗</a></div>
+            </li>
+            <li>
+              <h3>Jishu Hozen</h3>
+              <p>Manage equipment checks and maintenance schedules on the factory floor.</p>
+              <ul class="project-tags" aria-label="Technologies used for Jishu Hozen"><li>JavaScript</li><li>Java</li><li>Spring Boot</li><li>React</li><li>Vite</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/Jishu" aria-label="Jishu Hozen frontend on GitHub">Frontend ↗</a> <a href="https://github.com/PrinceSharma1608/Hozen" aria-label="Jishu Hozen backend on GitHub">Backend ↗</a></div>
+            </li>
+            <li>
+              <h3>Chess Arena</h3>
+              <p>Play against Stockfish and compare Minimax search with alpha-beta pruning.</p>
+              <ul class="project-tags" aria-label="Technologies used for Chess Arena"><li>Python</li><li>Pygame</li><li>Stockfish</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/aisc" aria-label="Chess Arena source code on GitHub">Source code ↗</a></div>
+            </li>
+            <li>
+              <h3>Aurum</h3>
+              <p>Estimate a used phone’s resale price with a regression model.</p>
+              <ul class="project-tags" aria-label="Technologies used for Aurum"><li>Python</li><li>Streamlit</li><li>Pandas</li><li>scikit-learn</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/aurum" aria-label="Aurum source code on GitHub">Source code ↗</a></div>
+            </li>
+            <li>
+              <h3>UAPISS</h3>
+              <p>Inspect API requests, enforce rate limits and detect unusual traffic.</p>
+              <ul class="project-tags" aria-label="Technologies used for UAPISS"><li>Python</li><li>FastAPI</li><li>API security</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/UAPISS" aria-label="UAPISS source code on GitHub">Source code ↗</a></div>
+            </li>
+            <li>
+              <h3>PrepMate</h3>
+              <p>Practice computer science quizzes and review past attempts on Android.</p>
+              <ul class="project-tags" aria-label="Technologies used for PrepMate"><li>Kotlin</li><li>Android</li><li>Material Design</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/PrepMate" aria-label="PrepMate source code on GitHub">Source code ↗</a></div>
+            </li>
+            <li>
+              <h3>ShareTXT</h3>
+              <p>Transfer text snippets between devices using a temporary code.</p>
+              <ul class="project-tags" aria-label="Technologies used for ShareTXT"><li>JavaScript</li><li>Java</li><li>REST APIs</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/sharetxtF" aria-label="ShareTXT frontend on GitHub">Frontend ↗</a> <a href="https://github.com/PrinceSharma1608/sharetxtB" aria-label="ShareTXT backend on GitHub">Backend ↗</a></div>
+            </li>
+            <li>
+              <h3>Smart Task Manager</h3>
+              <p>Organize tasks by deadline, filter by priority and review completed work.</p>
+              <ul class="project-tags" aria-label="Technologies used for Smart Task Manager"><li>JavaScript</li><li>HTML</li><li>CSS</li><li>Local storage</li></ul>
+              <div><a href="https://github.com/PrinceSharma1608/task-manager" aria-label="Smart Task Manager source code on GitHub">Source code ↗</a></div>
+            </li>
+          </ul>
+        </details>
 
         <div class="work-more">
           <a
@@ -894,7 +1037,7 @@
               <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.03-1.42-4.03-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.31.76-1.6-2.66-.31-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.19.69.8.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
             </svg>
             <div>
-              <strong>GitHub</strong>
+              <strong>Prince Sharma on GitHub</strong>
               <span>@PrinceSharma1608</span>
             </div>
           </a>
@@ -909,7 +1052,7 @@
               <path d="M19 0H5C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8 19H5v-9h3v9zM6.5 8.73A1.75 1.75 0 1 1 6.5 5.23a1.75 1.75 0 0 1 0 3.5zM20 19h-3v-5.6c0-3.37-4-3.11-4 0V19h-3v-9h3v1.77c1.4-2.59 7-2.78 7 2.48V19z"/>
             </svg>
             <div>
-              <strong>LinkedIn</strong>
+              <strong>Prince Sharma on LinkedIn</strong>
               <span>/in/princesharma16</span>
             </div>
           </a>
